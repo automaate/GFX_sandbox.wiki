@@ -68,21 +68,22 @@ Every Graphical User Interface (GUI) involves some combination of three elements
 To manage all three elements, a modern graphics library uses parameterized data structures called widgets. Widgets may also be touch-interactive elements such as buttons, slider bars, or list wheel. Widgets are grouped into screens. Whether widgets are drawn in front or behind (the z-order) within the screen must be managed as well. (A goal of any well designed and organized GUI is to minimize pixel redraws that can occur when objects overlap).
 To build screens using widgets, a what-you-see-is-what-you-get (WYSIWIG) design tool is essential. The GUI design tool should provide a pixel-exact representation of screen objects and provide quick iterations of object edits.
 There are many dimensions to a good Graphical User Interface Design:
-* **Language ** – The GUI should support the user’s language.
-* **Graphics ** – The GUI should have a modern, fresh look and be simple, complete, easy to understand.
-* **Motion ** – When motion is used in the design, what does it signify? Is it merely for entertainment? Or does it provide additional
-* **information ** to the user?
+
+* **Language** – The GUI should support the user’s language.
+* **Graphics** – The GUI should have a modern, fresh look and be simple, complete, easy to understand.
+* **Motion** – When motion is used in the design, what does it signify? Is it merely for entertainment? Or does it provide additional
+* **information** to the user?
 * **Information Design** – What information is the GUI communicating to the user? Is this information easy-to-understand and use?
 * **Interface Design** – How can the user manipulate the interface to accomplish useful tasks?
 * **Interaction Design** – How does the underlying software/firmware respond to user inputs? Do these responses improve or detract from the user’s experience?
-* **Programming ** – How is the GUI implemented in the application? Is the implementation robust and error free?
+* **Programming** – How is the GUI implemented in the application? Is the implementation robust and error free?
 
 There are several trends in today’s User Interface designs that can help keep a GUI design modern and fresh looking:
 * **Seamless Interface** – Minimize screen transitions. Bring up needed content without changing the application’s display or showing a lot of redraws. (Supported by double buffering, layers, mask colors.)
 * **Typography** – Big font headlines in combination with smooth animation is trending. It provides an eye-catching design without using additional content. (Supported by flexible font management tools which minimize the memory footprint of fonts and strings.)
 * **Gradient Transitions** – Smooth transitions from one gradient background to another to signify a specific action provides a very engaging user experience. (Gradient widget available.)
 * **Custom Illustrations** – Quality illustrations (graphics) in a unique style brings a better user experience and can keep the user coming back for more. If the illustrations look interesting, then users will expect to find even more of interest behind the interface. (Flexible support for images in multiple formats. Image compression supported.)
-* **Video ** – Videos in a format that complements the look and feel of the GUI adds interest and can communicate complex ideas to the user. (Harmony 2 video demonstration examples. To be ported in future Harmony 3 release.) Strong Focus on the User Experience (UX) – Combine ease of use with a clean and convenient user interface. Don’t trade effectiveness for beauty. (Design iterations are fast and easy. User feedback can easily be added to any design.)
+* **Video** – Videos in a format that complements the look and feel of the GUI adds interest and can communicate complex ideas to the user. (Harmony 2 video demonstration examples. To be ported in future Harmony 3 release.) Strong Focus on the User Experience (UX) – Combine ease of use with a clean and convenient user interface. Don’t trade effectiveness for beauty. (Design iterations are fast and easy. User feedback can easily be added to any design.)
 * **Interaction** – Each interactive element in the design should provide immediate and smooth feedback to the user. (Event Management tool supports design of effective user interface.)
 * **Soothing Colors** – Give preference to a GUI palette with a calm pastel colors and avoid bright colors. (Flexible color schemes can be customized for a desired look and feel.)
 
