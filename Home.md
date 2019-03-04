@@ -4,7 +4,7 @@ This topic provides a brief overview of graphics and MPLAB Harmony support for g
 ### Description
 This distribution package contains a variety of graphics-related firmware projects that demonstrate the capabilities of the MPLAB Harmony Graphics.
 
-[star](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png)
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png)
 **Important!**
 The [gfx repository](https://github.com/Microchip-MPLAB-Harmony/gfx) repository contains the files for MPLAB Harmony Graphics quickstart applications, drivers, utilities and templates. The [gfx_apps repository](https://github.com/Microchip-MPLAB-Harmony/gfx_apps) contains the full support set of graphics applications.
 
