@@ -108,3 +108,8 @@ It supports color encoding schemes from 8 bits per pixel using an 8-bit global l
 Multiple widget Color Schemes are supporting, allowing easy and low overhead customization of the GUI’s look.
 Critical to building an effective GUI is managing application events, such as touches or swipes. The Event Manager tool supports events within the graphics stack and between the graphics stack and the application layer. In many cases, especially for events from one graphics widget to another, the Event Manager tool eliminates the need to write any code. In most other cases an event code template is built by the Event Manager that can be customized to fully implement the required GUI behavior.
 MPLAB Harmony Graphics provides a full set of graphical design elements (aka Widgets):
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
