@@ -147,12 +147,12 @@ It produces fast graphics on target (PIC32 or SAM) processors, minimizing the pr
 Unlike 3rd party graphics tools, it is deeply embedded and tightly coupled with the existing development tools (MPLAB X, Harmony, MPLAB Harmony Configurator).
 With 3rd party tools each step in the graphics development is outside of the development environment (e.g. MPLAB X) and the code must be assembled manually:
 
-## Image goes here
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20%203rd%20Party%20Design%20Flow.png)
 
 This process takes more time and is subject to user error because of the manual assembly of all the code developed by the tools outside of MPLAB X. Typically, the development of a graphical user interface (GUI) is a highly iterative process, requiring many loops through the process shown above before converging to the final GUI design. The faster the loop time of each iteration the faster the final design.
 All MPLAB Harmony Graphics tools are tightly integrated into the MPLAB X/Harmony/MPLAB Harmony Configurator tool suite. The only place for manual software changes is in the application code of the project, everything else is automated and free from user error:
 
-## Image goes here
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20Harmony%20Design%20Flow.png)
 
 The Aria Graphics Library is optimized to exploit MPLAB Harmony Graphics capabilities. It’s not a one-design-fits-all processors library, it is focused solely on PIC32 or SAM. Thus, it can take full advantage of PIC32 or SAM features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller when these features are available in the target processor.
 The available graphics application examples provide optimized graphics designs that wring the maximum graphics performance out of each target processor. Advanced Topics in the documentation discuss additional performance-enhancing techniques, such as “Draw Pipeline Options” and “Improving Touch Performance with Phantom Buttons”.
@@ -167,7 +167,7 @@ A brief description of how MPLAB Harmony Graphics works.
 ### Description
 Conceptually, MPLAB Harmony graphics can be partitioned into two parts: the development architecture and the application code architecture:
 
-### Image goes here
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
 
 During graphics development the MPLAB Harmony Graphics Composer (MHGC) suite is launched from the MPLAB Harmony
 Configurator (MHC). MHC supports the basic setup of the application’s code, including system clock setup, selection and configuration of drivers, and display setup (displays and display drivers). MHGC supports the design of the application’s graphics, including asset (fonts, strings, images) management. The setup of color schemes and widgets is supported by MHGC.
@@ -184,10 +184,14 @@ MHGC tools include:
 * Image Manager - Enabling palette, compression, format changes, and editing of images without external tools.
 * Resource Manager – Tabulated totals of memory usage for images, fonts and other elements used within the graphics design. These can be used to optimize a specific design to fit within a given device’s Flash memory.
 
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20App%20Code%20Architecture.png)
+
 Aria User Interface Library – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of “Widgets” or user interface elements. These consist of things like buttons, check-boxes, images, etc. This library also handles user interaction events for things like touch actions.
 For more information, see MPLAB Harmony Graphics Composer Suite > Aria User Interface Library.
 Graphics Utilities Library – This library is primarily responsible for managing and decoding assets such as images, fonts, and strings. It provides the means for interacting with asset data, complex data decoding, data decompression, and string asset look-up. It also abstractly handles accessing external memory sources during asset decoding.
 Hardware Abstraction Layer (HAL) – Provides a standard software interface between the Aria User Interface Library (or a future 3rd Party Graphics Library) and graphics hardware (Display Driver and Graphics Processing Unit (GPU)). The HAL supports graphics buffer management, the graphics render pipeline, and graphics primitive algorithms.
+
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20Aria%20Lib%20vs%203rd%20Party%20for%20HAL.png)
 
 The HAL supports a seamless integration of a Graphics Processing Unit (GPU) by via a standardized application interface that can switch between using a GPU for a hardware implementation of graphics primitives and a software implementation of the same primitives.
 For more information, see MPLAB Harmony Graphics Composer Suite >Hardware Abstraction Layer (HAL).
@@ -201,15 +205,30 @@ Example projects showing MPLAB Harmony Graphics in action.
 ### Description
 The aria_benchmark Demonstration
 This application presents frame update rate metrics on the various rendering operations in the Harmony graphics library.
+
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_benchmark%20screen.png)
+
 The aria_showcase Demonstration
 This demonstration provides a subset of capabilities offered by the Aria Graphics Library using Low-Cost Controllerless (LCC)
+
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_showcase%20screen.png)
+
 The aria_showcase_reloaded Demonstration
 This application showcases the circular and graphing widgets – arc, circular slider, circular gauge, pie chart, bar graph, line graph.
 These widgets are available and ready-to-use using the Harmony Graphics Composer suite.
+
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_showcase_reloaded%20screen.png)
+
 The aria_quickstart Demonstration
 This demonstration provides a touch-enabled starting point for Aria Graphics development.
+
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_quickstart%20screen.png)
+
 The aria_weather_forecast Demonstration
 This demonstration provides a practical single-layered single-buffered application using the Aria User Interface Library.
+
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_weather_forecast%20screen.png)
+
 ## ### Next Steps
 Recommendations for what to do next.
 ### Description
