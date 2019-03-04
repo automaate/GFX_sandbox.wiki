@@ -110,8 +110,7 @@ MPLAB Harmony Graphics provides a full set of graphical design elements (aka Wid
 | Widget  | Description | Application Example |
 | ------------- | ------------- |------------- |
 | Arc  | A graphical object in the shape of an arc.  | aria_showcase_reloaded|
-| Bar Graph| A graphing widget that shows data in categories using rectangular bars. | aria_showcase_reloaded
-aria_weather_forecast|
+| Bar Graph| A graphing widget that shows data in categories using rectangular bars. |aria_showcase_reloaded aria_weather_forecast|
 |Button | A selection box with Checked and Unchecked states, plus associated events. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
 |Check Box|A selection box with Checked and Unchecked states, plus associated events. aria_showcase_reloaded
 |Circle |A graphical object in the shape of a circle.||
