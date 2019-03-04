@@ -5,7 +5,7 @@ This topic provides a brief overview of graphics and MPLAB Harmony support for g
 This distribution package contains a variety of graphics-related firmware projects that demonstrate the capabilities of the MPLAB Harmony Graphics.
 
 **Important!**
-The **gfx **repository ONLY contains the files for MPLAB Harmony Graphics quickstart applications, drivers and
+The **gfx** repository ONLY contains the files for MPLAB Harmony Graphics quickstart applications, drivers and
 templates.
 
 Due to distribution streamlining, the MPLAB Harmony Graphics applications are split betweeen two repositories.
