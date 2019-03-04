@@ -4,9 +4,9 @@ This topic provides a brief overview of graphics and MPLAB Harmony support for g
 ### Description
 This distribution package contains a variety of graphics-related firmware projects that demonstrate the capabilities of the MPLAB Harmony Graphics.
 
+[star](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png)
 **Important!**
-The **gfx** repository ONLY contains the files for MPLAB Harmony Graphics quickstart applications, drivers and
-templates.
+The [gfx repository](https://github.com/Microchip-MPLAB-Harmony/gfx) repository contains the files for MPLAB Harmony Graphics quickstart applications, drivers, utilities and templates. The [gfx_apps repository](https://github.com/Microchip-MPLAB-Harmony/gfx_apps) contains the full support set of graphics applications.
 
 Due to distribution streamlining, the MPLAB Harmony Graphics applications are split betweeen two repositories.
 Quickstart applications, such as [aria_quickstart](https://bitbucket.microchip.com/projects/MH3/repos/gfx/browse/apps/aria_quickstart/firmware), can be found under the **apps folder** in Harmony **gfx** repository.
@@ -130,8 +130,7 @@ MPLAB Harmony Graphics provides a full set of graphical design elements (aka Wid
 |List| Allows making lists of text and image items. The list contents, number of items, and the sequence can be managed through its properties.||
 |Panel| A container widget that is a simpler alternative to DrawSurface as it does not have the DrawSurface callback feature.|aria_benchmark aria_showcase|
 |Pie Chart| A graphing widget that shows data entries as sectors in a circle. |aria_showcase_reloaded|
-|Progress Bar| Displays the progress pointer for an event being monitored through the "Value Changed"
-event in the Properties Editor.||
+|Progress Bar| Displays the progress pointer for an event being monitored through the "Value Changed" event in the Properties Editor.||
 |Radial Menu| A set of button widgets grouped together. Only one button in a group can be active. |aria_showcase|
 |Radio Button| A set of button widgets grouped together. Only one button in a group can be active. |aria_showcase|
 |Rectangle|The name says it all.||
@@ -163,7 +162,7 @@ No up front development costs or royalties!
 ### Description
 There are no up-front costs and MPLAB Harmony Graphics is royalty-free for use in all PIC32 products. Full source code is available in each release of MPLAB Harmony. There are no restrictions on user customization of this source code. Finally, it works with the free version of the XC32 compiler so no additional investment in compiler upgrades is needed.
 
-### ## ### How Does MPLAB Harmony Graphics Work?
+### How Does MPLAB Harmony Graphics Work?
 A brief description of how MPLAB Harmony Graphics works.
 ### Description
 Conceptually, MPLAB Harmony graphics can be partitioned into two parts: the development architecture and the application code architecture:
