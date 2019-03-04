@@ -106,16 +106,6 @@ MPLAB Harmony Graphics provides a full set of graphical design elements (aka Wid
 | Arc  | A graphical object in the shape of an arc.  | aria_showcase_reloaded|
 | Bar Graph| A graphing widget that shows data in categories using rectangular bars. | aria_showcase_reloaded,
 aria_weather_forecast|
-| Button|   | aria_showcase_reloaded|
-| Arc  |   | aria_showcase_reloaded|
-| Arc  |   | aria_showcase_reloaded|
-| Arc  |   | aria_showcase_reloaded|
-| Arc  |   | aria_showcase_reloaded|
-| Arc  |   | aria_showcase_reloaded|
-| Arc  |   | aria_showcase_reloaded|
-| Arc  |   | aria_showcase_reloaded|
-| Arc  |   | aria_showcase_reloaded|
-
 |Button |A selection box with Checked and Unchecked states, plus associated events. |aria_benchmark,aria_showcase,aria_quickstart,aria_weather_forecast|
 |Check Box|A selection box with Checked and Unchecked states, plus associated events. aria_showcase_reloaded
 Circle A graphical object in the shape of a circle.|
@@ -171,3 +161,80 @@ touch coordinates.|
 aria_showcase|
 |Window |A container widget like the Panel but has the customizable title bar.|
 
+### It's Fast
+It’s fast to market, minimizing development time. It produces very fast graphics on processors.
+### Description
+It produces fast graphics on target (PIC32 or SAM) processors, minimizing the processor resources and processing bandwidth dedicated to graphics. This provides smaller footprint designs and lowers BOM costs.
+Unlike 3rd party graphics tools, it is deeply embedded and tightly coupled with the existing development tools (MPLAB X, Harmony, MPLAB Harmony Configurator).
+With 3rd party tools each step in the graphics development is outside of the development environment (e.g. MPLAB X) and the code must be assembled manually:
+
+## Image goes here
+
+This process takes more time and is subject to user error because of the manual assembly of all the code developed by the tools outside of MPLAB X. Typically, the development of a graphical user interface (GUI) is a highly iterative process, requiring many loops through the process shown above before converging to the final GUI design. The faster the loop time of each iteration the faster the final design.
+All MPLAB Harmony Graphics tools are tightly integrated into the MPLAB X/Harmony/MPLAB Harmony Configurator tool suite. The only place for manual software changes is in the application code of the project, everything else is automated and free from user error:
+
+## Image goes here
+
+The Aria Graphics Library is optimized to exploit MPLAB Harmony Graphics capabilities. It’s not a one-design-fits-all processors library, it is focused solely on PIC32 or SAM. Thus, it can take full advantage of PIC32 or SAM features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller when these features are available in the target processor.
+The available graphics application examples provide optimized graphics designs that wring the maximum graphics performance out of each target processor. Advanced Topics in the documentation discuss additional performance-enhancing techniques, such as “Draw Pipeline Options” and “Improving Touch Performance with Phantom Buttons”.
+
+### It's Free
+No up front development costs or royalties!
+### Description
+There are no up-front costs and MPLAB Harmony Graphics is royalty-free for use in all PIC32 products. Full source code is available in each release of MPLAB Harmony. There are no restrictions on user customization of this source code. Finally, it works with the free version of the XC32 compiler so no additional investment in compiler upgrades is needed.
+
+### ## ### How Does MPLAB Harmony Graphics Work?
+A brief description of how MPLAB Harmony Graphics works.
+### Description
+Conceptually, MPLAB Harmony graphics can be partitioned into two parts: the development architecture and the application code architecture:
+
+### Image goes here
+
+During graphics development the MPLAB Harmony Graphics Composer (MHGC) suite is launched from the MPLAB Harmony
+Configurator (MHC). MHC supports the basic setup of the application’s code, including system clock setup, selection and configuration of drivers, and display setup (displays and display drivers). MHGC supports the design of the application’s graphics, including asset (fonts, strings, images) management. The setup of color schemes and widgets is supported by MHGC.
+The MPLAB Harmony Graphics Composer (MHGC) supports designing a graphical user interface (GUI) using a graphical drag
+and drop interface in the Screen Designer tool. MHGC configures all the code needed to initialize, configure, and manage an Aria library context. Then MHC can generate the code.
+MHGC tools include:
+* WYSIWYG GUI editor – Enables drag and drop capability to visualize the design.
+* Tree Manager – Enables the user to select the drawing priority and establish parent / child relationships so that objects (widgets)
+* can be grouped as desired.
+* Event Manager – Enables the user to customize the experience of touch and logical (application) events and to interact with
+* graphical attributes.
+* String and Font Managers – Used to input strings in multiple languages for potential reuse, and optimization of fonts and memory
+* requirements.
+* Image Manager - Enabling palette, compression, format changes, and editing of images without external tools.
+* Resource Manager – Tabulated totals of memory usage for images, fonts and other elements used within the graphics design. These can be used to optimize a specific design to fit within a given device’s Flash memory.
+
+Aria User Interface Library – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of “Widgets” or user interface elements. These consist of things like buttons, check-boxes, images, etc. This library also handles user interaction events for things like touch actions.
+For more information, see MPLAB Harmony Graphics Composer Suite > Aria User Interface Library.
+Graphics Utilities Library – This library is primarily responsible for managing and decoding assets such as images, fonts, and strings. It provides the means for interacting with asset data, complex data decoding, data decompression, and string asset look-up. It also abstractly handles accessing external memory sources during asset decoding.
+Hardware Abstraction Layer (HAL) – Provides a standard software interface between the Aria User Interface Library (or a future 3rd Party Graphics Library) and graphics hardware (Display Driver and Graphics Processing Unit (GPU)). The HAL supports graphics buffer management, the graphics render pipeline, and graphics primitive algorithms.
+
+The HAL supports a seamless integration of a Graphics Processing Unit (GPU) by via a standardized application interface that can switch between using a GPU for a hardware implementation of graphics primitives and a software implementation of the same primitives.
+For more information, see MPLAB Harmony Graphics Composer Suite >Hardware Abstraction Layer (HAL).
+Third Party Graphics Library (Future Upgrade) – The third-party library can be used with the Harmony framework to perform the graphics operations if desired by the user. The third-party library has access to the Hardware Abstraction Layer (HAL), which has been configured to supply the frame buffer to be filled in by the third-party graphics library.
+Touch Driver – Supports capacitive or resistive touch interface on the display.
+Graphics Controller Driver – Software that talks directly to hardware. Multiple drivers for internal, external and no-controller options are available. These can be customized with the new Display Manager interface. No other software in the stack should have hardware access.
+Graphics Accelerator Driver- Software that interfaces with graphics accelerator hardware. (If available.)
+
+### Example Graphics Projects
+Example projects showing MPLAB Harmony Graphics in action.
+### Description
+The aria_benchmark Demonstration
+This application presents frame update rate metrics on the various rendering operations in the Harmony graphics library.
+The aria_showcase Demonstration
+This demonstration provides a subset of capabilities offered by the Aria Graphics Library using Low-Cost Controllerless (LCC)
+The aria_showcase_reloaded Demonstration
+This application showcases the circular and graphing widgets – arc, circular slider, circular gauge, pie chart, bar graph, line graph.
+These widgets are available and ready-to-use using the Harmony Graphics Composer suite.
+The aria_quickstart Demonstration
+This demonstration provides a touch-enabled starting point for Aria Graphics development.
+The aria_weather_forecast Demonstration
+This demonstration provides a practical single-layered single-buffered application using the Aria User Interface Library.
+## ### Next Steps
+Recommendations for what to do next.
+### Description
+Here are some recommendations for what to do next:
+* Learn how to create a Harmony 3 compliant project from scratch. (See MPLAB Harmony Core Help > Creating Your First Project in Harmony)
+* Learn how to create a Harmony 3 compliant graphics project from scratch. (See MPLAB Harmony Graphics Library Help >
+Quick Start Guides > Creating New Graphics Applications)
