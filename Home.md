@@ -24,14 +24,21 @@ Graphics Release Notes.
 This topic covers key concepts in graphics.
 ## Description
 For someone new to graphics, this section provides definitions of basic concepts found in most discussions of graphics.
-* **Pixel**: A pixel is a physical point in a raster image, or the smallest addressable element in an all points addressable display
-* device. The number of pixels per inch (PPI) is a metric for how finely the image is displayed:
-* **Primitive**: A primitive is a basic building block for drawing to the screen: e.g. point, line, arc, circle, bar. Widgets are created by
-* assembling multiple primitives.
+* **Pixel**: A pixel is a physical point in a raster image, or the smallest addressable element in an all points addressable display device. The number of pixels per inch (PPI) is a metric for how finely the image is displayed:
+
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_ovr%20Pixels%20Per%20Inch.png)
+
+* **Primitive**: A primitive is a basic building block for drawing to the screen: e.g. point, line, arc, circle, bar. Widgets are created by assembling multiple primitives.
 * **Widget**: A widget is a graphical object that is used to convey information or provide user input to the system.
+Examples of Widgets in MPLAB Harmony Graphics are: 
+
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_ovr%20example%20widgets.png)
+
 * **Font**: A set of type or characters of one style and size, for example:
-* **Glyph**: A pixel representation of an individual character in a given typeface, such as Times New Roman or Arial. On a
-* computer a Font is a digital collection of glyphs for a given typeface.
+
+https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_ovr%20font%20examples.png
+
+* **Glyph**: A pixel representation of an individual character in a given typeface, such as Times New Roman or Arial. On a computer a Font is a digital collection of glyphs for a given typeface.
 * **BLIT**: Bit Block Transfer, a data operation that combines two or more bitmaps using Boolean functions. An example BLIT would
 * be to add an animated object (sprite) on top of a background image while ignoring the background (black) pixels in the sprite’s
 * bitmap.
@@ -48,8 +55,7 @@ Examples of color models are:
 * **Graphics Controller**: The peripheral of a processor or separate device responsible for driving the pixel data to the display.
 * **Frame Buffer**: The block of memory that stores the pixel data to be transferred to the screen. A Frame Buffer can be thought of
 * as a copy of the display’s pixel values.
-* **Graphics Processor**: A dedicated hardware within the microcontroller designed to accelerate updating the frame buffer for
-primitives such as lines and rectangles and for bit block transfers (blits).
+* **Graphics Processor**: A dedicated hardware within the microcontroller designed to accelerate updating the frame buffer for primitives such as lines and rectangles and for bit block transfers (blits).
 
 Here is an example Display Hardware Block Diagram:
 
@@ -78,8 +84,7 @@ There are several trends in today’s User Interface designs that can help keep 
 * **Custom Illustration**s – Quality illustrations (graphics) in a unique style brings a better user experience and can keep the user coming back for more. If the illustrations look interesting, then users will expect to find even more of interest behind the interface. (Flexible support for images in multiple formats. Image compression supported.)
 * **Video **– Videos in a format that complements the look and feel of the GUI adds interest and can communicate complex ideas to the user. (Harmony 2 video demonstration examples. To be ported in future Harmony 3 release.) Strong Focus on the User Experience (UX) – Combine ease of use with a clean and convenient user interface. Don’t trade effectiveness for beauty. (Design iterations are fast and easy. User feedback can easily be added to any design.)
 * **Interaction** – Each interactive element in the design should provide immediate and smooth feedback to the user. (Event Management tool supports design of effective user interface.)
-* **Soothing Colors** – Give preference to a GUI palette with a calm pastel colors and avoid bright colors. (Flexible color schemes
-can be customized for a desired look and feel.)
+* **Soothing Colors** – Give preference to a GUI palette with a calm pastel colors and avoid bright colors. (Flexible color schemes can be customized for a desired look and feel.)
 
 ## Why use MPLAB Harmony Graphics?
 Why use MPLAB Harmony Graphics?
