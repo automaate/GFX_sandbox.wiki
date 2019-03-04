@@ -229,7 +229,7 @@ This demonstration provides a practical single-layered single-buffered applicati
 
 ![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_weather_forecast%20screen.png)
 
-## ### Next Steps
+### Next Steps
 Recommendations for what to do next.
 ### Description
 Here are some recommendations for what to do next:
