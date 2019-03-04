@@ -110,62 +110,50 @@ MPLAB Harmony Graphics provides a full set of graphical design elements (aka Wid
 | Widget  | Description | Application Example |
 | ------------- | ------------- |------------- |
 | Arc  | A graphical object in the shape of an arc.  | aria_showcase_reloaded|
-| Bar Graph| A graphing widget that shows data in categories using rectangular bars. | aria_showcase_reloaded,
+| Bar Graph| A graphing widget that shows data in categories using rectangular bars. | aria_showcase_reloaded
 aria_weather_forecast|
-|Button |A selection box with Checked and Unchecked states, plus associated events. |aria_benchmark,aria_showcase,aria_quickstart,aria_weather_forecast|
+|Button | A selection box with Checked and Unchecked states, plus associated events. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
 |Check Box|A selection box with Checked and Unchecked states, plus associated events. aria_showcase_reloaded
-Circle A graphical object in the shape of a circle.|
+|Circle |A graphical object in the shape of a circle.||
 |Circular Gauge|A circular widget that operates like a gauge, where the hand/needle position indicates a
 value. |aria_showcase_reloaded|
-|Circular Slider|
-A circular widget that can change values based on external input like touch. aria_showcase_reloaded
-|Draw Surface|A container with a callback from its paint loop. A Draw Surface lets the application have a chance to make draw calls directly to the HAL during LibAria's paint loop. Gradient A draw window that can be associated with a gradient color scheme. This allows for color variation on the window.|aria_showcase
+|Circular Slider| A circular widget that can change values based on external input like touch.| aria_showcase_reloaded|
+|Draw Surface|A container with a callback from its paint loop. A Draw Surface lets the application have a chance to make draw calls directly to the HAL during LibAria's paint loop.| |
+|Gradient |A draw window that can be associated with a gradient color scheme. This allows for color variation on the window.|aria_showcase
 (background)|
-|Group Box| A container with a border and a text title. With respect to functionality, a group box is similar to a window. Image Allows an image to be displayed on screen. | aria_benchmark, aria_showcase, aria_quickstart,  aria_weather_forecast|
+|Group Box| A container with a border and a text title. With respect to functionality, a group box is similar to a window. ||
+|Image| Allows an image to be displayed on screen. | aria_benchmark aria_showcase aria_quickstart  aria_weather_forecast|
 |Image Plus| An improved Image widget. The image can be resized (aspect ratio lock is optional). The
-widget can be set to accept two-finger touch input.|
+widget can be set to accept two-finger touch input.||
 |Image Sequence| A special widget that allows image display on screen to be scheduled and sequenced using a timer.|
 aria_showcase|
 |Key Pad |A key entry widget that can be designed for the number of entries divided as specified number of rows and column entries. The widget has a key click event that can be customized. |aria_showcase|
-|Label |The name says it all. |aria_benchmark, aria_showcase, aria_quickstart, aria_weather_forecast|
+|Label |The name says it all. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
 |Line|A text display widget. A Text Field widget should be used instead when user input is
 needed. ||
-|Line Graph|A graphing widget that shows data in categories using points and lines. |aria_showcase_reloaded,
+|Line Graph|A graphing widget that shows data in categories using points and lines. |aria_showcase_reloaded
 aria_weather_forecast|
 |List Wheel|Allows multiple radial selections that were usually touch-based selections and browsing. |aria_showcase|
-List Allows making lists of text and image items. The list contents, number of items, and the
-sequence can be managed through its properties.
+|List| Allows making lists of text and image items. The list contents, number of items, and the
+sequence can be managed through its properties.||
 |Panel| A container widget that is a simpler alternative to DrawSurface as it does not have the
-DrawSurface callback feature.
-|aria_benchmark,
-aria_showcase|
+DrawSurface callback feature.|aria_benchmark aria_showcase|
 |Pie Chart| A graphing widget that shows data entries as sectors in a circle. |aria_showcase_reloaded|
-|Progress
-Bar|
-Displays the progress pointer for an event being monitored through the "Value Changed"
+|Progress Bar| Displays the progress pointer for an event being monitored through the "Value Changed"
 event in the Properties Editor.
-Radial
-Menu
-A set of button widgets grouped together. Only one button in a group can be active. |aria_showcase|
-|Radio
-Button|
-A set of button widgets grouped together. Only one button in a group can be active. |aria_showcase|
-|Rectangle|The name says it all.|
+|Radial Menu| A set of button widgets grouped together. Only one button in a group can be active. |aria_showcase|
+|Radio Button| A set of button widgets grouped together. Only one button in a group can be active. |aria_showcase|
+|Rectangle|The name says it all.||
 |Scroll Bar| Intended to be used with another relevant widget such as the List Wheel to scroll up and
 down. It has a callback each time the value is changed. The callback allows users to
-trigger actions to be handled on the scroll value change event.|
+trigger actions to be handled on the scroll value change event.||
 |Slider |Can change values with an external input such as touch. Event callbacks on value change
-are also available through the Properties Editor.|
-|aria_showcase|
+are also available through the Properties Editor.|aria_showcase|
 |Text Field|Text input can be accepted into the text field from an external input or from a widget such
-as keypad.|
-|aria_showcase|
-|Touch
-Test|
-Allows tracking of touch inputs. Each new touch input is added to the list of displayed
-touch coordinates.|
-aria_showcase|
-|Window |A container widget like the Panel but has the customizable title bar.|
+as keypad.|aria_showcase|
+|Touch Test| Allows tracking of touch inputs. Each new touch input is added to the list of displayed
+touch coordinates.| aria_showcase|
+|Window |A container widget like the Panel but has the customizable title bar.||
 
 ### It's Fast
 It’s fast to market, minimizing development time. It produces very fast graphics on processors.
