@@ -1,5 +1,7 @@
 <div style="color: red">test</div>
 <font color="red">test</font
+<span style="color:blue">some *This is Blue italic.* text</span>
+<span style="color:red">some **This is Red Bold.** text</span>
 
 ## Quick Start Guides
 This topic provides brief user material to enable users to get started quickly on a variety of topics.
