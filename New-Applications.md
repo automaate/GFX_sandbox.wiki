@@ -1,1 +1,1 @@
-This is a new application
+This is a new application page
