@@ -1,3 +1,35 @@
+# **Graphics Overview**
+This topic provides a brief overview of graphics and MPLAB Harmony support for graphics.
+***
+### Description
+This distribution package contains a variety of graphics-related firmware projects that demonstrate the capabilities of the MPLAB Harmony 3 Graphics.
+
+![Microchip Technology](images/Important%20Star.png)
+**Important!**
+The [gfx repository](https://github.com/Microchip-MPLAB-Harmony/gfx) repository contains the files for MPLAB Harmony Graphics quickstart applications, drivers, tools, libraries and templates. These features include our fully featured graphics editor "Graphics Composer" and the integrated graphics library "Aria".  The [gfx_apps repository](https://github.com/Microchip-MPLAB-Harmony/gfx_apps) contains the more extensive set of highly integrated graphics applications.
+
+Due to distribution streamlining, the MPLAB Harmony Graphics applications are split betweeen two repositories.
+Quickstart applications, such as [aria_quickstart](https://bitbucket.microchip.com/projects/MH3/repos/gfx/browse/apps/aria_quickstart/firmware), can be found under the **apps folder** in Harmony **gfx** repository.
+Highly integrated graphics applications reside under the **apps folder** of the Harmony **gfx_apps** repository.
+
+Each application example details the requirements, block diagram, hardware utilization and operation instructions in our [help_harmony guide](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/doc). Often these integrate various technologies including interface methods (external controller, controllerless, integrated controls), ports (parallel or SPI serial), displays (small OLED to WVGA+), and other features like external memory assets and RTOS. Most applications have more than one processor family and hardware configuration example.
+
+Although each application can run stand-alone from within their respective repository, the use of MPLAB Harmony
+Configurator and its code regeneration feature require the presence of other Harmony repositories.
+For information on Harmony repository dependencies, please refer to the Software Requirements section of
+[Graphics Release Notes](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/doc).
+
+
+
+
+
+
+
+
+
+
+
+
 "Device Family Support":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support
 
 "Harmony Configurator v3 User Guide":https://github.com/Microchip-MPLAB-Harmony/mhc/wiki
