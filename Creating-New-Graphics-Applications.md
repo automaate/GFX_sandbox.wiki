@@ -32,7 +32,7 @@ The image below shows both the EDBG and the ICD4 connection options:
  
 Configuring the 4.3” WQVGA Display requires disconnecting the ribbon cable that connects the display to the interposer board.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Bottom%of%20WQVGA%20Display.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Bottom%20of%20WQVGA%20Display.png)
 
 First, release the ribbon cable from the interposer board. Next, release the black clamp on the E70’s J2 connector and turn the display over. Finally, insert the ribbon cable into J2 and close the clamp.
 
