@@ -42,20 +42,147 @@ The board and display are powered by a Micro B – USB A cable from PC to the �
 
 ## Tutorial Steps
 
-1. Launch the MPLAB X IDE. From the File pull-down menu, select New Project. (This will bring up the New Project dialog window.)
+* **Launch the MPLAB X IDE**. From the File pull-down menu, select **New Project**. (This will display the New Project dialog window.)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.png)
+
+1. **Choose Project.**  On the New Project dialog window, set **Projects** window to **32-bit MPLAB Harmony Project**, then click **Next**. This will run the MPLAB® Harmony New Project Wizard.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.png)
+
+2 **Framework Selection.** Set **Framework Path:** to a well-known directory on your disk. Select "Convert to Relative Path for Configuration**, then click **Next**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.png)
+
+3. **Project Settings.**  Use default **Location:** path provided. There is no need to change as it can be any valid path on your disk. Set **Folder:** path to sam_e70. This will be the name of the MPLAB X project folder configured for SAM E70. Set **Name:** path to **new_app**. This name will be the name of your application. Then click **Next**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.png)
+
+4. **Configuration Settings.** Set **Name:** to sam_e70. This create a sam_e70 folder for configuration settings. Select for **Device Filter:** same70. Select for **Device Family:**: ATSAME70Q20B. Then click **Finish**.
+
+* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the configuration database setup dialog is provided.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_config_db_setup.png)
+
+5. **Configuration Database Setup.** Deselect the following **Load** packages: audio, bt, crypto, net, and usb. Use the default Device Family (DFP) and CMSIS paths. Then click **Launch**.
+
+* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAP X.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
+
+* **Initial Project Graph**. The following will be displayed after project is loaded into MPLAP X.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph1.png)
+
+6. **Available Components BSP.**  Expand **Board Support Packages (BSPs)**. Double-click the **SAM E70 Xplained Ultra BSP** component.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components1.png)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph2.png)
+
+7. **Available Components Template.** Expand  **Graphics/Templates**. Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components2.png)
+
+* **Confirm Component Auto-Activation**. Several dialogs will be displayed during the process. When prompted to "...activate these components?", select Yes. When asked to "...automatically make these connections?", select Yes. When asked to "...deactivate these components?", select Yes.
+
+* **Project Graph**. The following will be displayed after all components are loaded into MPLAP X.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph3.png)
+
+8. Launch the **Graphics Composer** from the MHC/Tools Menu:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Launch%20MHGC.png)
+
+Next, the MHGC’s Welcome Dialog should appear. Click the first icon to create a new graphics design.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Welcome%20Dialog.png)
+
+If the Welcome Dialog does not appear, it is because it had been disabled previously. In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
+
+NOTE: The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
+
+9. In the New Project Wizard, for the Color Mode step, select RGB_565 and hit **NEXT**.
+10. For the Memory Size step, accept the default Flash Memory Size and hit **NEXT**.
+11. For the Project Type step, chose the second option to create a new project using a basic template:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
+
+The MHGC window should now show:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
+
+12. Launch the Pin Configuration tool and verify that the display is correctly setup:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Launch%20Pin%20Config%20Tool.png)
+
+13. Generate the application’s code for the first time. Select the Generate Code button of MHC’s window:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generat%20Code.png)
+
+Save the project’s configuration (any name will do for the .xml file):
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Modified%20Config%20Save%20As.png)
+
+Select USER_ALL as the Merge Strategy : 
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Project%20USER_ALL.png)
+
+Click Generate: 
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Click%20Generate.png)
+
+Now the project’s initial software has been configured.
+
+**NOTE**: Here is a brief explanation of the different merge strategies that are available:
+* **ALL**: The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
+* **USER_ALL**: The user will always be prompted with a merge window for all generated files that contain user modifications.
+* **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain user modifications.
+* **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
+
+14. Right mouse click on the project’s name and bring up the Project Properties dialog
 
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project.png)
+Right mouse click on the project’s name and bring up the Project Properties dialog:
 
-2. On the New Project dialog window, be sure the project type is 32-bit MPLAB Harmony Project, then hit the Next > button.
+![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
-![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Choose%20Project.png)
+Select the debugger (here ICD 4) and the XC32 compiler (here V2.15). Then hit OK.
 
-3. In the New Project dialog window, fill in or select the information needed as follows:
-* **Harmony Path** - be sure it is pointing to the MPLAB Harmony framework installation.
-* **Project Name** - Type in MyProject or some other name.
-* For the SAM E70 Xplained Ultra board, select the ATSAME70Q21B as the target device.
-The New Project dialog should show the following:
+# Insert image here QSG 60 project properties mod
+![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
+
+If you are using the Embedded Debugger (EDBG) instead: 
+
+
+
+![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
+
+15. Build and run the project:
+
+![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
+
+16. The follow should appear on the display:
+
+![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
+
+
+
+
+
+
+.
+
+
+Graph
+
+
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Name%20and%20Loc.png)
 
