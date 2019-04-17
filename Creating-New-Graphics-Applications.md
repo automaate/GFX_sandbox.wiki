@@ -146,22 +146,16 @@ Now the project’s initial software has been configured.
 * **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain user modifications.
 * **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
 
-14. Right mouse click on the project’s name and bring up the Project Properties dialog
+14. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
 
-
-Right mouse click on the project’s name and bring up the Project Properties dialog:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
-Select the debugger (here ICD 4) and the XC32 compiler (here V2.15). Then hit OK.
-
-**Insert image here QSG 60 project properties mod**
+* Select the debugger (here ICD 4) and the XC32 compiler (here V2.15). Then click OK.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
 
 If you are using the Embedded Debugger (EDBG) instead: 
-
-
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
