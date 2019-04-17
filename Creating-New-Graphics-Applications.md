@@ -44,11 +44,11 @@ The board and display are powered by a Micro B – USB A cable from PC to the �
 
 * **Launch the MPLAB X IDE**. From the File pull-down menu, select **New Project**. (This will display the New Project dialog window.)
 
-1. **Choose Project.**  On the New Project dialog window, set **Projects** window to **32-bit MPLAB Harmony Project**, then click **Next**. This will run the MPLAB® Harmony New Project Wizard.
+1. **Choose Project.**  On the New Project dialog window, set **Projects** window to **32-bit MPLAB Harmony Project**, then click **Next**. This will run the **MPLAB® Harmony New Project Wizard**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.PNG)
 
-2 **Framework Selection.** Set **Framework Path:** to a well-known directory on your disk. Select "Convert to Relative Path for Configuration**, then click **Next**.
+2. **Framework Selection.** Set **Framework Path:** to a well-known directory on your disk. Select **Convert to Relative Path for Configuration**, then click **Next**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.PNG)
 
