@@ -20,11 +20,13 @@ To get started with this tutorial, you should:
 5. Download the minimum required packages. The MHC provides a convenient downloader, shown in the following image, for cloning MPLAB Harmony 3 packages.
 6. Use the MHC to create, configure, and generate a new project for your selected processor.
 
-## Configuring the Hardware
+## Configuring the SAM E70 Xplained Ultra board
 
-**SAM E70 Xplained Ultra board with 4.3” WQVGA Display**
+Configuring the SAM E70 will depend on which programming option chosen. There are two programming options:
+1.  Programming using the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. 
+2. Programming using the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). 
 
-There are two programming options. The primary option is the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. The secondary option is via the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). The image below shows both the EDBG and the ICD4 connection options:
+The image below shows both the EDBG and the ICD4 connection options:
 
 ![](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Setup.png)
  
@@ -43,7 +45,7 @@ The board and display are powered by a Micro B – USB A cable from PC to the �
 1. Launch the MPLAB X IDE. From the File pull-down menu, select New Project. (This will bring up the New Project dialog window.)
 
 
-![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project.png)
 
 2. On the New Project dialog window, be sure the project type is 32-bit MPLAB Harmony Project, then hit the Next > button.
 
