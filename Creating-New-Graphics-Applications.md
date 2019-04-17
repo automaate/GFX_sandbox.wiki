@@ -40,7 +40,7 @@ First, release the ribbon cable from the interposer board. Next, release the bla
 
 The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
 
-## Tutorial Steps
+## Creating New Project Tutorial Steps
 
 * **Launch the MPLAB X IDE**. From the File pull-down menu, select **New Project**. (This will display the New Project dialog window.)
 
