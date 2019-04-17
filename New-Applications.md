@@ -1,10 +1,12 @@
 
 This topic describes the basic steps to create a graphics-enabled application from scratch, starting with a blank MPLAB project and finishing with a graphics application equivalent to aria_quickstart.
-### Description
+## Description
 This tutorial provides information on how to create a new touch input-enabled graphics project using the MPLAB Harmony
 Graphics Composer (MHGC). The following hardware setups are supported:
 * SAM E70 Xplained Ultra board (DM320113) with High-Performance 4.3" WQVGA Display Module with maXTouch
 (AC320005-4) Display (Plus ICD4 In-Circuit Debugger (dv164045), ICD4/PICKit Adapter Board (ac102015))
+
+# Getting Started
 
 **Getting Started**
 
