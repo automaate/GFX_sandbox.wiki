@@ -44,53 +44,53 @@ The board and display are powered by a Micro B – USB A cable from PC to the �
 
 * **Launch the MPLAB X IDE**. From the File pull-down menu, select **New Project**. (This will display the New Project dialog window.)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.PNG)
 
 1. **Choose Project.**  On the New Project dialog window, set **Projects** window to **32-bit MPLAB Harmony Project**, then click **Next**. This will run the MPLAB® Harmony New Project Wizard.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.PNG)
 
 2 **Framework Selection.** Set **Framework Path:** to a well-known directory on your disk. Select "Convert to Relative Path for Configuration**, then click **Next**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.PNG)
 
 3. **Project Settings.**  Use default **Location:** path provided. There is no need to change as it can be any valid path on your disk. Set **Folder:** path to sam_e70. This will be the name of the MPLAB X project folder configured for SAM E70. Set **Name:** path to **new_app**. This name will be the name of your application. Then click **Next**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.PNG)
 
 4. **Configuration Settings.** Set **Name:** to sam_e70. This create a sam_e70 folder for configuration settings. Select for **Device Filter:** same70. Select for **Device Family:**: ATSAME70Q20B. Then click **Finish**.
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the configuration database setup dialog is provided.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_config_db_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_config_db_setup.PNG)
 
 5. **Configuration Database Setup.** Deselect the following **Load** packages: audio, bt, crypto, net, and usb. Use the default Device Family (DFP) and CMSIS paths. Then click **Launch**.
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAP X.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
 
 * **Initial Project Graph**. The following will be displayed after project is loaded into MPLAP X.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph1.PNG)
 
 6. **Available Components BSP.**  Expand **Board Support Packages (BSPs)**. Double-click the **SAM E70 Xplained Ultra BSP** component.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components1.PNG)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph2.PNG)
 
 7. **Available Components Template.** Expand  **Graphics/Templates**. Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components2.PNG)
 
 * **Confirm Component Auto-Activation**. Several dialogs will be displayed during the process. When prompted to "...activate these components?", select Yes. When asked to "...automatically make these connections?", select Yes. When asked to "...deactivate these components?", select Yes.
 
 * **Project Graph**. The following will be displayed after all components are loaded into MPLAP X.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph3.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph3.PNG)
 
 8. Launch the **Graphics Composer** from the MHC/Tools Menu:
 
