@@ -149,23 +149,23 @@ Now the project’s initial software has been configured.
 14. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
 
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
 * Select the debugger (here ICD 4) and the XC32 compiler (here V2.15). Then click OK.
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
 
 If you are using the Embedded Debugger (EDBG) instead: 
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
 15. Build and run the project:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
 16. The follow should appear on the display:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
 
 
 Next Steps
