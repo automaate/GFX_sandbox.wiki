@@ -7,10 +7,12 @@ Graphics Composer (MHGC). The following hardware setups are supported:
 (AC320005-4) Display (Plus ICD4 In-Circuit Debugger (dv164045), ICD4/PICKit Adapter Board (ac102015))
 
 **Getting Started**
+
 Before beginning this tutorial, ensure that the MPLAB X IDE is installed and necessary language tools as described in Getting Started With MPLAB Harmony. In addition, ensure that the MPLAB Harmony framework is installed on a local hard drive and that the correct version of MHC plug-in is installed within the MPLAB X IDE.
 Follow the tutorial found in MPLAB Harmony Core Library Help > Creating Your First Project to first learn about the basics of software development using MPLAB Harmony. Successfully completing the tutorial can serve as a confirmation of the software setup.
 
 **Configuring the Hardware**
+
 **SAM E70 Xplained Ultra board with 4.3” WQVGA Display**
 There are two programming options. The primary option is the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. The secondary option is via the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). The image below shows both the EDBG and the ICD4 connection options:
 
@@ -25,7 +27,9 @@ First, release the ribbon cable from the interposer board. Next, release the bla
 ![Microchip Technology](images/QSG%2060%20Seconds%20Connecting%20Ribbon%20Cable.png)
 
 The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
+
 **Tutorial Steps**
+
 1. Launch the MPLAB X IDE. From the File pull-down menu, select New Project. (This will bring up the New Project dialog window.)
 
 
