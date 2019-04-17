@@ -1,36 +1,44 @@
 
+## Summary
+
 This topic describes the basic steps to create a graphics-enabled application from scratch, starting with a blank MPLAB project and finishing with a graphics application equivalent to aria_quickstart.
 
-# Description
+## Description
+
 This tutorial provides information on how to create a new touch input-enabled graphics project using the MPLAB Harmony Graphics Composer (MHGC). The following hardware setups are supported:
 * SAM E70 Xplained Ultra board (DM320113) with High-Performance 4.3" WQVGA Display Module with maXTouch
 (AC320005-4) Display (Plus ICD4 In-Circuit Debugger (dv164045), ICD4/PICKit Adapter Board (ac102015))
 
-# Getting Started
+## Getting Started
 
-**Getting Started**
+To get started with this tutorial, you should:
 
-Before beginning this tutorial, ensure that the MPLAB X IDE is installed and necessary language tools as described in Getting Started With MPLAB Harmony. In addition, ensure that the MPLAB Harmony framework is installed on a local hard drive and that the correct version of MHC plug-in is installed within the MPLAB X IDE.
-Follow the tutorial found in MPLAB Harmony Core Library Help > Creating Your First Project to first learn about the basics of software development using MPLAB Harmony. Successfully completing the tutorial can serve as a confirmation of the software setup.
+1. Obtain SAM E70 Xplained Ultra board (DM320113) with High-Performance 4.3" WQVGA Display Module with maXTouch (AC320005-4) Display (Plus ICD4 In-Circuit Debugger (dv164045), ICD4/PICKit Adapter Board (ac102015))
+2. Install the XC32® Compiler Suite.
+3. Install the MPLAB® X IDE
+4. Install the MPLAB Harmony 3 Configurator (MHC) plug-in.
+5. Download the minimum required packages. The MHC provides a convenient downloader, shown in the following image, for cloning MPLAB Harmony 3 packages.
+6. Use the MHC to create, configure, and generate a new project for your selected processor.
 
-**Configuring the Hardware**
+## Configuring the Hardware
 
 **SAM E70 Xplained Ultra board with 4.3” WQVGA Display**
+
 There are two programming options. The primary option is the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. The secondary option is via the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). The image below shows both the EDBG and the ICD4 connection options:
 
 ![](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Setup.png)
  
 Configuring the 4.3” WQVGA Display requires disconnecting the ribbon cable that connects the display to the interposer board.
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Bottom%of%20WQVGA%20Display.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Bottom%of%20WQVGA%20Display.png)
 
 First, release the ribbon cable from the interposer board. Next, release the black clamp on the E70’s J2 connector and turn the display over. Finally, insert the ribbon cable into J2 and close the clamp.
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Connecting%20Ribbon%20Cable.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Connecting%20Ribbon%20Cable.png)
 
 The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
 
-**Tutorial Steps**
+## Tutorial Steps
 
 1. Launch the MPLAB X IDE. From the File pull-down menu, select New Project. (This will bring up the New Project dialog window.)
 
