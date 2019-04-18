@@ -27,11 +27,11 @@ To get started with this tutorial, you should:
 3. Run MPLABX.
 
 ## Install MHC
-To install MHC, follow the Harmony V3 [MHC installation guide.](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Continue with **Configure Hardware** when complete.
+To install MHC, follow the [Harmony V3 MHC installation guide.](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Upon completion, proceed to **Configure Hardware** steps.
 
 ## Configure Hardware
 
-Configuring the SAM E70 Xplained Ultra board will depend on which programming option chosen. There are two programming options:
+SAM E70 Xplained Ultra board configuration depends on which programming option chosen. There are two programming options:
 1.  Programming using the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. 
 2. Programming using the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). 
 
@@ -50,7 +50,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Connecting%20Ribbon%20Cable.png)
 
-Note: The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
 
 ## Run MPLABX
 
@@ -98,7 +98,7 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.PNG)
 
-* Upon click of Finish, the following message may be displayed while the configuration database setup dialog is loaded.
+* When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
 
