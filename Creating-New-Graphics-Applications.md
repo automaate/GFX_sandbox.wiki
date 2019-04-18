@@ -68,7 +68,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.PNG)
 
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps above.
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
 2. **Framework Selection.** 
 * Set **Framework Path:** to you Harmony v3 root installation directory. This path is not set by default. 
@@ -80,9 +80,9 @@ The image below shows both the EDBG and the ICD4 connection options:
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.PNG)
 
 3. **Project Settings.**  
-* **Location:** path is set by default, it is not recommended to change this setting for this tutorial.
-* Set **Folder:** path to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
-* Set **Name:** path to `new_app`. This name will be the name of your application displayed in MPLAB X. 
+* **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
+* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
+* Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.PNG)
