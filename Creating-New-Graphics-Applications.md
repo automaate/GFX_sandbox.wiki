@@ -68,17 +68,14 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.PNG)
 
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) 32-bit MPLAB Harmony Project is not available repeat steps above.
-
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps above.
 
 2. **Framework Selection.** 
 * Set **Framework Path:** your Harmony v3 root installation directory. 
 * Select **Convert to Relative Path for Configuration**
 * Click **Next**.
 
-| Warning| Description  |
-| ------------- | ------------- |
-|![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important Star.png)|The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button should not be clicked.| 
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.PNG)
 
@@ -97,9 +94,7 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 * Select for **Target Device:** drop down, `ATSAME70Q21B`. 
 * Click **Finish**.
 
-| Warning| Description  |
-| ------------- | ------------- |
-|![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important Star.png)|The selection of Target Device `ATSAMA5D21` is required for this tutorial.| 
+![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important Star.png) The selection of Target Device `ATSAMA5D21` is required for this tutorial.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.PNG)
 
@@ -124,7 +119,7 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 
 6. **Available Components BSP.**  
 * Expand **Board Support Packages (BSPs)**. 
-* Double-click the **SAM E70 Xplained Ultra BSP** component.
+* Double-click **SAM E70 Xplained Ultra BSP** component.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components1.PNG)
 
@@ -149,20 +144,24 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Launch%20MHGC.png)
 
-Next, the MHGC’s Welcome Dialog should appear. Click the first icon to create a new graphics design.
+* When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Welcome%20Dialog.png)
 
-If the Welcome Dialog does not appear, it is because it had been disabled previously. In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
-
-NOTE: The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 
+* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
+
 9. In the New Project Wizard, for the Color Mode step, select RGB_565 and hit **NEXT**.
-10. For the Memory Size step, accept the default Flash Memory Size and hit **NEXT**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.PNG)
+
+10. For the Memory Size step, accept the default Flash Memory Size and hit **NEXT**. It is not recommended to change this setting for this tutorial.
+
 11. For the Project Type step, chose the second option to create a new project using a basic template:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
