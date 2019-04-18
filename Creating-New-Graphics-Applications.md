@@ -27,7 +27,7 @@ To get started with this tutorial, you should:
 3. Run MPLABX.
 
 ## Install MHC
-Follow the [MHC installation guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
+To install MHC, follow the Harmony V3 [MHC installation guide.](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Continue with **Configure Hardware** when complete.
 
 ## Configure Hardware
 
@@ -71,7 +71,7 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps above.
 
 2. **Framework Selection.** 
-* Set **Framework Path:** your Harmony v3 root installation directory. 
+* Set **Framework Path:** to you Harmony v3 root installation directory. This path is not set by default. 
 * Select **Convert to Relative Path for Configuration**
 * Click **Next**.
 
@@ -94,7 +94,7 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 * Select for **Target Device:** drop down, `ATSAME70Q21B`. 
 * Click **Finish**.
 
-![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important Star.png) The selection of Target Device `ATSAMA5D21` is required for this tutorial.
+![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `ATSAMA5D21` is required for this tutorial.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.PNG)
 
@@ -156,11 +156,13 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 
-9. In the New Project Wizard, for the Color Mode step, select RGB_565 and hit **NEXT**.
+9. In the New Project Wizard, for the Color Mode step, 
+* Select RGB_565 
+* Click **NEXT**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.PNG)
 
-10. For the Memory Size step, accept the default Flash Memory Size and hit **NEXT**. It is not recommended to change this setting for this tutorial.
+10. For the Memory Size step, accept the default Flash Memory Size and click**NEXT**. It is not recommended to change this setting for this tutorial.
 
 11. For the Project Type step, chose the second option to create a new project using a basic template:
 
@@ -178,11 +180,11 @@ The MHGC window should now show:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generat%20Code.png)
 
-Save the project’s configuration (any name will do for the .xml file):
+Save the project’s configuration. Enter `sam_e70`.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Modified%20Config%20Save%20As.png)
 
-Select USER_ALL as the Merge Strategy : 
+Select `USER_ALL` as the Merge Strategy : 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Project%20USER_ALL.png)
 
@@ -200,14 +202,15 @@ Now the project’s initial software has been configured.
 
 14. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
 
-
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
-* Select the debugger (here ICD 4) and the XC32 compiler (here V2.15). Then click OK.
+* Select the debugger: `ICD 4`) 
+* XC32 compiler `V2.20`. 
+* Click OK.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
 
-If you are using the Embedded Debugger (EDBG) instead: 
+If you are using the Embedded Debugger (EDBG): 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
@@ -215,7 +218,7 @@ If you are using the Embedded Debugger (EDBG) instead:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
-16. The follow should appear on the display:
+16. The following image should appear on the display:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
 
