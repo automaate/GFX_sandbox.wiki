@@ -195,7 +195,7 @@ Now the project’s initial software has been configured.
 **NOTE**: Here is a brief explanation of the different merge strategies that are available:
 * **ALL**: The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
 * **USER_ALL**: The user will always be prompted with a merge window for all generated files that contain user modifications.
-* **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain user modifications.
+* **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain recent user modifications.
 * **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
 
 14. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
