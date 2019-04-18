@@ -1,28 +1,37 @@
 
-## Summary
+# Summary
 
-This topic describes the basic steps to create a graphics-enabled application from scratch, starting with a blank MPLAB project and finishing with a graphics application equivalent to aria_quickstart.
+This topic describes the basic steps to create a graphics-enabled application from scratch using
+[SAMC21N Xplained Pro Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/atsamc21n-xpro). It starts with a blank MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
-## Description
+# Description
 
-This tutorial provides information on how to create a new touch input-enabled graphics project using the MPLAB Harmony Graphics Composer (MHGC). The following hardware setups are supported:
-* SAM E70 Xplained Ultra board (DM320113) with High-Performance 4.3" WQVGA Display Module with maXTouch
-(AC320005-4) Display (Plus ICD4 In-Circuit Debugger (dv164045), ICD4/PICKit Adapter Board (ac102015))
+The instructions in this tutorial assume that you have already installed following software:
 
-## Getting Started
+* [MPLAB® X Integrated Development Environment](https://www.microchip.com/mplab/mplab-x-ide)
+* [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers)
+* [MPLAB® Harmony 3 Configurator](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
+
+The instructions also assume that you have acquired following software:
+
+* [SAM E70 Xplained Ultra board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
+* [High-Performance 4.3" WQVGA Display Module](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) 
+* [MPLAB® ICD4 In-Circuit Debugger](https://www.microchip.com/Developmenttools/ProductDetails/DV164045)
+* [ICD4/PICKit Adapter Board](https://www.microchip.com/DevelopmentTools/ProductDetails/AC102015)
+
+# Getting Started
 
 To get started with this tutorial, you should:
+1. Install MHC
+2. Configure hardware, see below.
+3. Run MPLABX
 
-1. Obtain SAM E70 Xplained Ultra board (DM320113) with High-Performance 4.3" WQVGA Display Module with maXTouch (AC320005-4) Display (Plus ICD4 In-Circuit Debugger (dv164045), ICD4/PICKit Adapter Board (ac102015))
-2. Install the XC32® Compiler Suite.
-3. Install the MPLAB® X IDE
-4. Install the MPLAB Harmony 3 Configurator (MHC) plug-in.
-5. Download the minimum required packages. The MHC provides a convenient downloader, shown in the following image, for cloning MPLAB Harmony 3 packages.
-6. Use the MHC to create, configure, and generate a new project for your selected processor.
+## Install MHC
+Follow [MHC installation guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
 
-## Configuring the SAM E70 Xplained Ultra board
+## Configure Hardware
 
-Configuring the SAM E70 will depend on which programming option chosen. There are two programming options:
+Configuring the SAM E70 Xplained Ultra board will depend on which programming option chosen. There are two programming options:
 1.  Programming using the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. 
 2. Programming using the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). 
 
@@ -30,41 +39,78 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Setup.png)
  
-Configuring the 4.3” WQVGA Display requires disconnecting the ribbon cable that connects the display to the interposer board.
+### Configure the 4.3” WQVGA Display 
+* Disconnect the ribbon cable that connects the display to the interposer board.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Bottom%20of%20WQVGA%20Display.png)
 
-First, release the ribbon cable from the interposer board. Next, release the black clamp on the E70’s J2 connector and turn the display over. Finally, insert the ribbon cable into J2 and close the clamp.
+* Release the ribbon cable from the interposer board. 
+* Release the black clamp on the E70’s J2 connector and turn the display over. 
+* Insert the ribbon cable into J2 and close the clamp.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Connecting%20Ribbon%20Cable.png)
 
-The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
+Note: The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
 
-## Creating New Project Tutorial Steps
+## Run MPLABX
 
-* **Launch the MPLAB X IDE**. From the File pull-down menu, select **New Project**. (This will display the New Project dialog window.)
+* **Launch the MPLAB X IDE**. From the File pull-down menu, select **New Project**. This will display the New Project dialog window.  Proceed to Creating New Project Tutorial Step[ 1. Choose Project
 
-1. **Choose Project.**  On the New Project dialog window, set **Projects** window to **32-bit MPLAB Harmony Project**, then click **Next**. This will run the **MPLAB® Harmony New Project Wizard**.
+# Creating New Project Tutorial Steps
+
+1. **Choose Project.**
+
+* In Categories: window, Click **Microchip Embedded**
+* In Projects window, Click **32-bit MPLAB Harmony Project**
+* Click **Next**. 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.PNG)
 
-2. **Framework Selection.** Set **Framework Path:** to a well-known directory on your disk. Select **Convert to Relative Path for Configuration**, then click **Next**.
+| Warning| Description  |
+| ------------- | ------------- |
+|![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important Star.png)|32-bit MPLAB Harmony Project is not available repeat steps above.| 
+
+
+2. **Framework Selection.** 
+* Set **Framework Path:** your Harmony v3 root installation directory. 
+* Select **Convert to Relative Path for Configuration**
+* Click **Next**.
+
+| Warning| Description  |
+| ------------- | ------------- |
+|![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important Star.png)|The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button should not be clicked.| 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.PNG)
 
-3. **Project Settings.**  Use default **Location:** path provided. There is no need to change as it can be any valid path on your disk. Set **Folder:** path to _sam_e70_. This will be the name of the MPLAB X project folder configured for SAM E70. Set **Name:** path to _new_app_. This name will be the name of your application. Then click **Next**.
+3. **Project Settings.**  
+* **Location:** path is set by default, it is not recommended to change this setting for this tutorial.
+* Set **Folder:** path to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
+* Set **Name:** path to `new_app`. This name will be the name of your application displayed in MPLAB X. 
+* Click **Next**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.PNG)
 
-4. **Configuration Settings.** Set **Name:** to _sam_e70_. This create a sam_e70 folder for configuration settings. Select for **Device Filter:** _same70_. Select for **Device Family:** _ATSAME70Q20B_. Then click **Finish**.
+4. **Configuration Settings.** 
+* Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
+* Select for **Device Family:** drop down, `ATSAM`. 
+* Select for **Device Filter:** `same70`. 
+* Select for **Target Device:** drop down, `ATSAME70Q21B`. 
+* Click **Finish**.
+
+| Warning| Description  |
+| ------------- | ------------- |
+|![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important Star.png)|The selection of Target Device `ATSAMA5D21` is required for this tutorial.| 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.PNG)
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the configuration database setup dialog is provided.
+* Upon click of Finish, the following message may be displayed while the configuration database setup dialog is loaded.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
 
-5. **Configuration Database Setup.** Deselect the following **Load** packages: audio, bt, crypto, net, and usb. Use the default Device Family (DFP) and CMSIS paths. Then click **Launch**.
+5. **Configuration Database Setup.** 
+* Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
+* Deselect all other packages.
+* Click **Launch**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_config_db_setup.PNG)
 
@@ -76,17 +122,24 @@ The board and display are powered by a Micro B – USB A cable from PC to the �
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph1.PNG)
 
-6. **Available Components BSP.**  Expand **Board Support Packages (BSPs)**. Double-click the **SAM E70 Xplained Ultra BSP** component.
+6. **Available Components BSP.**  
+* Expand **Board Support Packages (BSPs)**. 
+* Double-click the **SAM E70 Xplained Ultra BSP** component.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components1.PNG)
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph2.PNG)
 
-7. **Available Components Template.** Expand  **Graphics/Templates**. Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
+7. **Available Components Template.** 
+* Expand **Graphics/Templates**. 
+* Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components2.PNG)
 
-* **Confirm Component Auto-Activation**. Several dialogs will be displayed during the process. When prompted to "...activate these components?", select Yes. When asked to "...automatically make these connections?", select Yes. When asked to "...deactivate these components?", select Yes.
+* Several dialogs will be displayed during the process. When prompted to:
+   * "...activate these components?", select Yes. 
+   * "...automatically make these connections?", select Yes. 
+   * "...deactivate these components?", select Yes.
 
 * **Project Graph**. The following will be displayed after all components are loaded into MPLAP X.
 
