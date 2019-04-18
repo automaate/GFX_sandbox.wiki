@@ -68,9 +68,8 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.PNG)
 
-| Warning| Description  |
 | ------------- | ------------- |
-|![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important Star.png)|32-bit MPLAB Harmony Project is not available repeat steps above.| 
+|![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png)|32-bit MPLAB Harmony Project is not available repeat steps above.| 
 
 
 2. **Framework Selection.** 
