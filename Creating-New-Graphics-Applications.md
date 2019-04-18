@@ -27,7 +27,7 @@ To get started with this tutorial, you should:
 3. Run MPLABX.
 
 ## Install MHC
-To install MHC, follow the [Harmony V3 MHC installation guide.](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Upon completion, proceed to **Configure Hardware** steps.
+To install MHC, follow the [Harmony V3 MHC installation guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Upon completion, proceed to **Configure Hardware** steps below.
 
 ## Configure Hardware
 
