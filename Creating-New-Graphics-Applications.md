@@ -12,7 +12,7 @@ The instructions in this tutorial assume that you have already installed followi
 * [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers)
 * [MPLAB® Harmony 3 Configurator](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
 
-The instructions also assume that you have acquired following software:
+The instructions also assume that you have acquired following hardware:
 
 * [SAM E70 Xplained Ultra board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
 * [High-Performance 4.3" WQVGA Display Module](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) 
@@ -22,12 +22,12 @@ The instructions also assume that you have acquired following software:
 # Getting Started
 
 To get started with this tutorial, you should:
-1. Install MHC
-2. Configure hardware, see below.
-3. Run MPLABX
+1. Install MHC.
+2. Configure hardware.
+3. Run MPLABX.
 
 ## Install MHC
-Follow [MHC installation guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
+Follow the [MHC installation guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
 
 ## Configure Hardware
 
@@ -54,7 +54,9 @@ Note: The board and display are powered by a Micro B – USB A cable from PC to 
 
 ## Run MPLABX
 
-* **Launch the MPLAB X IDE**. From the File pull-down menu, select **New Project**. This will display the New Project dialog window.  Proceed to Creating New Project Tutorial Step[ 1. Choose Project
+* **Launch the MPLAB X IDE**. 
+    * From the File pull-down menu, select **New Project**. This will display the New Project dialog window. 
+    * Proceed to **Creating New Project Tutorial Steps**
 
 # Creating New Project Tutorial Steps
 
