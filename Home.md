@@ -1,8 +1,56 @@
-# **Graphics Overview**
-This topic provides a brief overview of graphics and MPLAB Harmony support for graphics.
+# **MPLAB® Harmony Graphics Suite**
+This resource provides a brief overview of MPLAB® Harmony Graphics Suite.
 ***
-### Description
-This distribution package contains a variety of graphics-related firmware projects that demonstrate the capabilities of the MPLAB Harmony 3 Graphics.
+## Description
+MPLAB® Harmony Graphics Suite is an extension of the MPLAB® ecosystem for creating embedded graphic firmware solutions. [Supported Platforms](Microchip’s 32-bit MCU product portfolio) include PIC32 and SAM Family devices.
+
+MPLAB® Harmony Graphics Suite just User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market when building a complete graphical solution on PIC32 or SAM devices. It contains a Graphics Library written in C language, MPLAB Harmony Drivers and Hardware abstraction code, a Graphical User Interface (GUI) Designer, and a Configurator. The suite produces code that can be compiled any standard compliant C compiler.
+
+## License
+
+MPLAB® Harmony Graphics Suite is available for free. For information on what is included within the framework and their release versions please read "Release Notes".
+
+## Designer
+MPLAB® Harmony Graphics Suite has its own integrated GUI design composer, named MPLAB®Harmony Graphics Composer (MHGC).  MHGC is contains a number of integrated tools which support the collaboration workflow between designers and developers to help create quick to market solutions. MHGC is tightly coupled with the Aria User Interface Library to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI). MPLAB® Harmony Graphics Suite's MHGC tool contains the following GUI designer features:
+* Widget Layouts
+* Asset and Image management
+* Language Localization
+* Strings and Fonts
+* Event Management
+* Palette Management 
+* Heap Estimation
+
+## Graphics Library
+Graphics is made available through the Aria and Legado Library. Both libraries are raster paint engines which support the drawing of the UI design on display modules using specific display controllers. Legado's value is performance.
+
+### Images
+The graphics library supports reading, decompression, and rendering of JPEG, PNG, and RAW, image formats.
+
+### Language
+The graphics library supports most languages .
+
+### Layers
+The graphics library supports multiple display layer platforms. The graphics library contain infrastructure that help separate UI components onto to individual layers of a display controller.
+
+### Acceleration
+The graphics library supports a Graphics Processor Unit (GPU) platforms. The graphics library contain a hardware abstraction layer that helps to integrate hardware acceleration into applications.
+
+
+
+
+
+
+MPLAB® Harmony Graphics Suite contains the following graphics middleware components:
+
+## Drivers
+MPLAB® Harmony Graphics Suite contains the following graphics driver components:
+
+## Configurator
+MPLAB® Harmony Graphics Suite MHGC tool contains the following code configuration and generation components:
+
+
+![Microchip Technology](images/graphics_suite.bmp)
+
 
 ![Microchip Technology](images/Important%20Star.png)
 **Important!**
