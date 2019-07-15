@@ -11,7 +11,8 @@ MPLAB® Harmony Graphics Suite just User Interface (UI) builder. It is a rich in
 MPLAB® Harmony Graphics Suite is available for free. For information on what is included within the framework and their release versions please read "Release Notes".
 
 ## Designer
-MPLAB® Harmony Graphics Suite has its own integrated GUI design composer, named MPLAB®Harmony Graphics Composer (MHGC).  MHGC is contains a number of integrated tools which support the collaboration workflow between designers and developers to help create quick to market solutions. MHGC is tightly coupled with the Aria User Interface Library to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI). MPLAB® Harmony Graphics Suite's MHGC tool contains the following GUI designer features:
+MPLAB® Harmony Graphics Suite has its own integrated GUI design tool, named MPLAB®Harmony Graphics Composer (MHGC).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get editor a complete layout can be created and managed. 
+MHGC is contains a number of integrated tools which support the collaboration workflow between designers and developers to help create quick to market solutions. MHGC is tightly coupled with the Aria User Interface Library to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI). MPLAB® Harmony Graphics Suite's MHGC tool contains the following GUI designer features:
 * Widget Layouts
 * Asset and Image management
 * Language Localization
@@ -21,13 +22,13 @@ MPLAB® Harmony Graphics Suite has its own integrated GUI design composer, named
 * Heap Estimation
 
 ## Graphics Library
-Graphics is made available through the Aria and Legado Library. Both libraries are raster paint engines which support the drawing of the UI design on display modules using specific display controllers. Legado's value is performance.
+Graphics is made available through the Aria and Legado middleware libraryes. Both libraries are raster paint engines which support the drawing of the UI design on display modules using specific display controllers. Legado's value is performance. The library contains the following components:
 
 ### Images
 The graphics library supports reading, decompression, and rendering of JPEG, PNG, and RAW, image formats.
 
-### Language
-The graphics library supports most languages .
+### Internationalization
+The graphics library usages Unicode for the encoding of displayable text strings. It supports the adaptation of text to different language with re-engineering based upon translation.
 
 ### Layers
 The graphics library supports multiple display layer platforms. The graphics library contain infrastructure that help separate UI components onto to individual layers of a display controller.
@@ -35,18 +36,35 @@ The graphics library supports multiple display layer platforms. The graphics lib
 ### Acceleration
 The graphics library supports a Graphics Processor Unit (GPU) platforms. The graphics library contain a hardware abstraction layer that helps to integrate hardware acceleration into applications.
 
-
-
-
-
-
-MPLAB® Harmony Graphics Suite contains the following graphics middleware components:
-
 ## Drivers
+MPLAB® Harmony Graphics Suite provides interfaces for low-level hardware communication, API for display controller, GPU processor, touch screen controller, and camera controller communication. The Driver feature contains the following components:
+### Display Controller Driver
+MPLAB® Harmony Graphics Suite Drivers supports a wide range of displays, with a focus on LCDs. From QVGA to WVGA. It support multi-layer display controller, OLED, SPI, and parallel interfaces.
+
+### GPU Driver 
+MPLAB® Harmony Graphics Suite Drivers support for the PIC32MZ DA 2DGPU and the SAM GFX2D peripheral graphics accelerator.
+
+### Touch Screen Driver
+MPLAB® Harmony Graphics Suite Drivers provides single, two-touch, and gesture support on maXTouch controllers.
+
+### Camera Driver
+
 MPLAB® Harmony Graphics Suite contains the following graphics driver components:
 
 ## Configurator
-MPLAB® Harmony Graphics Suite MHGC tool contains the following code configuration and generation components:
+MPLAB® Harmony Graphics Suite configurator component supports the configuration and generation of the code from the designer, graphics library, and drivers. It produces custom code specific to the needs of a project. It provides a data setting environment to help binds modules, peripherals, widgets, memory, assests together to a final application for compilation.
+
+
+MPLAB® Harmony Graphics Suite Configurator tool contains the following code configuration and generation components:
+libaria_harmony.h/c – These files provide the interface that binds libaria to the overall MPLAB Harmony framework. They contain the implementations for the standard state management, variable storage, and initialization and tasks functions. If the touch functionality is enabled then the touch bindings are also generated in libaria_harmony.c.
+libaria_init.h/c - These files contain the main initialization functions for the library state and screens. The header file contains all predefined information for the library state including screen IDs, schemes, and widget pointers. The main initialization function initializes all schemes and screens, creates all screen objects, and sets the initial state of the library context. As each screen must be capable of being created at any time, each screen has a unique create function that can be called at any time by the library. The libaria_init.c file contains these create functions.
+libaria_events.h/c – The event files contain the definitions and implementations of all enabled MHGC events. Each event implementation will contain all generated actions for that event.
+libaria_macros.h/c – The macro files contain the definitions and implementations of all defined MHGC screen macros. A macro is similar to an event in that it can contain actions. However, it is meant to be called from an external source such as the main application.
+libaria_config.h – This file contains configuration values for the library. These are controlled through settings defined in MHC.
+gfx_display_def.c – This file contains generated definitions for enabled graphics displays.
+gfx_driver_def.c – This file contains generated definitions for enabled graphics drivers.
+gfx_processor_def.c – This file contains generated definitions for enabled graphics processors.
+gfx_assets.h/c – These files contain generated asset data.
 
 
 ![Microchip Technology](images/graphics_suite.bmp)
