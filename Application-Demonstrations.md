@@ -1,2 +1,2 @@
 # **MPLAB® Harmony Graphics Suite**
-This topic describes what the MPLAB® Harmony Graphics Suite applications demonstrations.  
+This topic describes what is a MPLAB® Harmony Graphics Suite application demonstration.  
