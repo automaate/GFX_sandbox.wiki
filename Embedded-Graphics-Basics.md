@@ -2,7 +2,7 @@
 
 ***
 
-This guide provides a brief overview of basic embedded graphical user interface concepts and how [MPLAB Harmony](https://www.microchip.com/mplab/mplab-harmony-v3) supports engineers working within this embedded graphics development environment.
+This topic covers key concepts in embedded graphics design and development.
 
 ## Description
 If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
