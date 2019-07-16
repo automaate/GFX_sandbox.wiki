@@ -74,7 +74,7 @@ MPLAB® Harmony Graphics Suite Configurator tool contains the following code con
 * gfx_assets.h/c – These files contain generated asset data.
 
 
-### Next Steps
+### Next Step Guides
 Here are some recommendations for what to do next:
    *   Learn how to create a quick MPLAB Harmony 3 graphics application [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start)
    *   Learn how to create a application from the ground up [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
