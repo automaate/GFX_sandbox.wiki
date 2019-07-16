@@ -1,8 +1,7 @@
-## Graphics Basics
+This topic covers key concepts in embedded graphics application design and development.
 
 ***
 
-This topic covers key concepts in embedded graphics design and development.
 
 ## Description
 If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
