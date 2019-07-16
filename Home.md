@@ -1,14 +1,18 @@
 # **MPLAB® Harmony Graphics Suite**
 This resource provides a brief overview of MPLAB® Harmony Graphics Suite.
 ***
-## Description
-MPLAB® Harmony Graphics Suite is an extension of the MPLAB® ecosystem for creating embedded graphic firmware solutions. [Supported Platforms](Microchip’s 32-bit MCU product portfolio) include PIC32 and SAM Family devices.
-
-MPLAB® Harmony Graphics Suite just User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market when building a complete graphical solution on PIC32 or SAM devices. It contains a Graphics Library written in C language, MPLAB Harmony Drivers and Hardware abstraction code, a Graphical User Interface (GUI) Designer, and a Configurator. The suite produces code that can be compiled any standard compliant C compiler.
+## Introduction
+MPLAB® Harmony Graphics Suite is an extension of the MPLAB® ecosystem for creating embedded graphic firmware solutions. [Supported Platforms](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) include PIC32 and SAM Family devices.
 
 ## License
 
 MPLAB® Harmony Graphics Suite is available for free. For information on what is included within the framework and their release versions please read "Release Notes".
+
+## Description
+
+![Microchip Technology](images/graphics_suite.bmp)
+
+MPLAB® Harmony Graphics Suite is not just a User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market when building a complete graphical solution on PIC32 or SAM devices. It contains a Graphics Library written in C language, MPLAB Harmony Drivers and Hardware abstraction code, a Graphical User Interface (GUI) Designer, and a Configurator. The suite produces code that can be compiled any standard compliant C compiler.
 
 ## Designer
 MPLAB® Harmony Graphics Suite has its own integrated GUI design tool, named MPLAB®Harmony Graphics Composer (MHGC).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get editor a complete layout can be created and managed. 
