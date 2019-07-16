@@ -1,6 +1,6 @@
 * Guides
    *   [Embedded Graphics Basics](https://github.com/automaate/GFX_sandbox/wiki/Embedded-Graphics-Basics)
-   *   [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Guide)
+   *   [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start)
    *   [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
    *   [Migration](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04)
    *   [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
