@@ -2,10 +2,10 @@
 
 ***
 
-This topic covers key concepts in embedded graphics design and development.
+This guide covers key concepts in embedded graphics design and development.
 
 ## Description
-If you are new to designing or development embedded graphics, this section provides definitions of basic concepts found in most discussions.
+If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
 * **Pixel**: A pixel is a physical point in a raster image, or the smallest addressable element in an all-points addressable display device. The number of Pixels Per Inch (PPI) is a metric for how finely the image is displayed.
 
 ![Microchip Technology](images/gfx_ovr%20Pixels%20Per%20Inch.png)
