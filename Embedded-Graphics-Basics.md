@@ -8,16 +8,16 @@ This topic covers key concepts in embedded graphics design and development.
 If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
 * **Pixel**: A pixel is a physical point in a raster image, or the smallest addressable element in an all-points addressable display device. The number of Pixels Per Inch (PPI) is a metric for how finely the image is displayed.
 
-![Microchip Technology](images/gfx_ovr%20Pixels%20Per%20Inch.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_ovr%20Pixels%20Per%20Inch.png)
 
 * **Primitive**: A primitive is a basic building block for drawing to the screen: e.g. point, line, arc, circle, bar. 
 * **Widget**: A widget is a graphical object that is used to convey information or provide user input to the system. Widgets are created by assembling multiple primitives. Examples of widgets in MPLAB Harmony Graphics Suite are: 
 
-![Microchip Technology](images/gfx_ovr%20example%20widgets.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_ovr%20example%20widgets.png)
 
 * **Font**: A set of type or characters of one style, weight and size for a given typeface, for example:
 
-    ![Microchip Technology](images/gfx_ovr%20font%20examples.png)
+    ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_ovr%20font%20examples.png)
 
 * **Glyph**: A pixel representation of an individual character in a given typeface.
 * **Bit Block Transfer (BLIT)**: A data operation that combines two or more bitmaps using Boolean functions. An example of a BLIT would be adding an animated object (sprite) on top of a background image while ignoring the background (black) pixels in the sprite’s bitmap.
@@ -123,12 +123,12 @@ MPLAB Harmony Graphics Suite minimizes development time and produces very fast g
 The MPLAB Harmony Graphics Suite produces fast graphics on PIC32 or SAM microcontrollers (MCUs), minimizing the processor resources and processing bandwidth that is dedicated to graphics. Our lineup of application examples and quick-start guides further enables this increase in graphics speed. These resources walk you step by step through the methods to get basic elements of graphics—image, text and widgets—up on an embedded display in a minimal amount of time.
 Unlike third-party graphics tools, MHGS is deeply integrated and tightly coupled with the existing MPLAB development ecosystem. With third-party tools, each step in the graphics development process happens outside of the development environment and the code must be assembled manually, as illustrated in the graphic below:
 
-![Microchip Technology](images/GFX_OVR%20%203rd%20Party%20Design%20Flow.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20%203rd%20Party%20Design%20Flow.png)
 
 The development of a GUI is a highly iterative process, requiring many loops through the process, as shown above, before converging into the final GUI design. This process takes more time and is more prone to user errors because of the manual assembly of all the code developed by the tools outside of the main toolset. The faster the loop time of each iteration is, the faster the final design will be.
 Because all MPLAB Harmony Graphics Suite tools are tightly integrated into the MPLAB development ecosystem, the only place that manual software changes happen is in the application code of the project. Everything else is automated, thus reducing the risk of user error.
 
-![Microchip Technology](images/GFX_OVR%20Harmony%20Design%20Flow.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20Harmony%20Design%20Flow.png)
 
 The Aria User Interface Library is optimized to utilize MPLAB Harmony Graphics Suite’s capabilities. It’s not a one-design-fits-all-processors library; it is focused solely on PIC32 or SAM devices. This library can take full advantage of PIC32 or SAM device features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller, when these features are available in the target processor.
 The available graphics application examples provide optimized graphic designs that wring the maximum graphics performance out of each target processor. The Advanced Topics section in the documentation discusses additional performance-enhancing techniques, such as “Draw Pipeline Options” and “Improving Touch Performance with Phantom Buttons.”
@@ -143,7 +143,7 @@ Here is a brief description of how MPLAB Harmony Graphics Suite works.
 ### Description
 MPLAB Harmony Graphics Suite (MHGS) can be broken down into two parts: the development architecture and the application code architecture.
 
-![Microchip Technology](images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
 
 During graphics development, MHGS is launched from MPLAB Harmony Configurator (MHC). MHC supports the basic setup of the application’s code, including system clock setup, selection and configuration of drivers and display setup. MHGS supports the design of the application’s graphics, including font, string, and image management. The setup of color schemes and widgets is also supported by MHGS.
 To design a GUI, use the drag-and-drop interface in the GUI Editor and MHGS configures all the code needed to initialize, configure, and manage an Aria Interface Library context. Then MHC can generate the code.
@@ -156,7 +156,7 @@ MHGC tools include:
 * **Image Manager** - Enables palette, compression, format changes and editing of images without external tools
 * **Resource Manager** – Tabulated totals of memory usage for images, fonts and other elements used within the graphics design that can be used to optimize a specific design to fit within a given device’s Flash memory
 
-![Microchip Technology](images/GFX_OVR%20App%20Code%20Architecture.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20App%20Code%20Architecture.png)
 
 **Aria User Interface Library** – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of widgets or user interface elements. These consist of things like buttons, checkboxes, images, etc. This library also handles user interaction events for things like touch actions.
 
@@ -164,7 +164,7 @@ MHGC tools include:
 
 **Hardware Abstraction Layer (HAL)** – The HAL provides a standard software interface between the Aria User Interface Library and graphics hardware, like display drivers and Graphics Processing Unit (GPU). The HAL supports graphics buffer management, the graphics render pipeline and graphics primitive algorithms.
 
-![Microchip Technology](images/GFX_OVR%20Aria%20Lib%20vs%203rd%20Party%20for%20HAL.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20Aria%20Lib%20vs%203rd%20Party%20for%20HAL.png)
 
 The HAL supports a seamless integration of a GPU via a standardized application interface that can switch between using a GPU for a hardware implementation of graphics primitives and a software implementation of the same primitives.
 
@@ -180,23 +180,23 @@ Example projects showing MPLAB Harmony Graphics Suite in action.
 ### Description
 The aria_benchmark Demonstration application presents frame update rate metrics on the various rendering operations within the Aria User Interface library.
 
-![Microchip Technology](images/GFX_OVR%20aria_benchmark%20screen.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_benchmark%20screen.png)
 
 The aria_showcase Demonstration application provides a subset of capabilities offered by the Aria User Interface Library using Low-Cost Controllerless (LCC).
 
-![Microchip Technology](images/GFX_OVR%20aria_showcase%20screen.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_showcase%20screen.png)
 
 The aria_showcase_reloaded Demonstration application showcases the ready-to-use circular and graphing widgets that are available within MHGS: arc, circular slider, circular gauge, pie chart, bar graph and line graph. 
 
-![Microchip Technology](images/GFX_OVR%20aria_showcase_reloaded%20screen.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_showcase_reloaded%20screen.png)
 
 The aria_quickstart Demonstration provides a touch-enabled starting point for Aria graphics development.
 
-![Microchip Technology](images/GFX_OVR%20aria_quickstart%20screen.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_quickstart%20screen.png)
 
 The aria_weather_forecast Demonstration provides a practical single-layered, single-buffered application using the Aria User Interface Library.
 
-![Microchip Technology](images/GFX_OVR%20aria_weather_forecast%20screen.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_weather_forecast%20screen.png)
 
 ### Next Steps
 Here are some recommendations for what to do next:
