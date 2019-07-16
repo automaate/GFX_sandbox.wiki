@@ -10,7 +10,7 @@ MPLAB® Harmony Graphics Suite is available for free. For information on what is
 
 ## Description
 
-![Microchip Technology](images/graphics_suite.bmp)
+![Microchip Technology](images/graphics_suite.png)
 
 MPLAB® Harmony Graphics Suite is not just a User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market when building a complete graphical solution on PIC32 or SAM devices. It contains a Graphics Library written in C language, MPLAB Harmony Drivers and Hardware abstraction code, a Graphical User Interface (GUI) Designer, and a Configurator. The suite produces code that can be compiled any standard compliant C compiler.
 
