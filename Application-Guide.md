@@ -1,0 +1,1 @@
+This topic covers the creation of a new application
