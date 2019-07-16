@@ -77,7 +77,7 @@ MPLAB® Harmony Graphics Suite Configurator tool contains the following code con
 * gfx_assets.h/c – These files contain generated asset data.
 
 
-![Microchip Technology](images/graphics_suite.bmp)
+![Microchip Technology](images/graphics_suite.png)
 
 
 ![Microchip Technology](images/Important%20Star.png)
