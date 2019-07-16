@@ -1,4 +1,4 @@
-* Quick Start Guides
+* Guides
    *   [Embedded Graphics Basics](https://github.com/automaate/GFX_sandbox/wiki/Embedded-Graphics-Basics)
    *   [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Guide)
    *   [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
