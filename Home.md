@@ -6,7 +6,7 @@ MPLAB® Harmony Graphics Suite is an extension of the MPLAB® ecosystem for crea
 
 # License
 
-MPLAB® Harmony Graphics Suite is available for free. For information on what is included within the framework and their release versions please read [Release Notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
+MPLAB® Harmony Graphics Suite is available for free. For information on what is included within the [Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md) and release versions please read [Release Notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
 # Features
 
@@ -26,7 +26,7 @@ MHGC contains a number of integrated tools which support the collaboration workf
 * Heap Estimation
 
 ### Graphics Library
-Graphics is made available through the Aria and Legado middleware libraries. Both libraries are raster paint engines which support the drawing of the UI design on display modules using specific display controllers. Legado's value over Aria is performance. The library contains the following components:
+Graphics rendering is made available through the Aria or Legado middleware libraries. Both libraries are raster paint engines which support the drawing of the UI design on display modules using specific display controllers. Legado's value add over Aria, is performance. Both libraries contain the following components:
 
 * Images
 The graphics library supports reading, decompression, and rendering of JPEG, PNG, and RAW, image formats.
