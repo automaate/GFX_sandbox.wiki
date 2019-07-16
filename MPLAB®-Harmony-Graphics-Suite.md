@@ -1,4 +1,3 @@
-# **MPLAB® Harmony Graphics Suite**
 This wiki provides a brief overview of MPLAB® Harmony Graphics Suite.
 ***
 # Introduction
