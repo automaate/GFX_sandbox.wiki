@@ -1,5 +1,5 @@
 # **MPLAB® Harmony Graphics Suite**
-This resource provides a brief overview of MPLAB® Harmony Graphics Suite.
+This wiki provides a brief overview of MPLAB® Harmony Graphics Suite.
 ***
 # Introduction
 MPLAB® Harmony Graphics Suite is an extension of the MPLAB® ecosystem for creating embedded graphic firmware solutions. [Supported Platforms](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) include PIC32 and SAM Family devices.
