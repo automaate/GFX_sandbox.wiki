@@ -11,6 +11,8 @@ In addition to this section, specific platform FAQs are available at [MPLAB® Ha
 <details><summary>How to Migrate Resistive Touch to Harmony v2.06? </summary>
 <p>
 
+The following link provides helpful customer dialog concerning Resistive Touch.
+
 https://www.microchip.com/forums/m1069348.aspx
 
 </p>
