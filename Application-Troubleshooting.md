@@ -1,5 +1,17 @@
-There are a number of problems you might encounter in the course of using MPLAB Harmony Graphics Suite. Many problems are resolved once become more familar on how MPLAB Harmony Graphics Suite works, while others might require you to dig deeper into the suite.
+# **Application Troubleshooting**
+This topic provides answers to MPLAB® Harmony Graphics Suite Frequently Asked Questions (FAQs).  The answers are provided on this page or provided as links to external sites which provide support for graphics.
+
+There are a number of problems you might encounter in the course of using MPLAB Harmony Graphics Suite. Many problems are resolved once you become more familiar on how MPLAB Harmony Graphics Suite works, while others might require you to dig deeper into the suite.
 
 The following list has been compiled over the course of years of MPLAB Harmony Graphics Suite usage. If you can't find a reference to the problem you're having here, try looking in the [MPLAB® Harmony Forum](https://www.microchip.com/forums/f291.aspx).
 
 In addition to this section, some platform specific FAQs are available at[MPLAB® Harmony v3](https://microchipdeveloper.com/harmony3:start).
+
+## FAQ
+<details><summary>How to Migrate Resistive Touch to Harmony v2.06? </summary>
+<p>
+
+https://www.microchip.com/forums/m1069348.aspx
+
+</p>
+</details>
