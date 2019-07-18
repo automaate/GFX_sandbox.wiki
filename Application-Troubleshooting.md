@@ -1,4 +1,4 @@
-# **Application Troubleshooting**
+
 This topic provides answers to MPLAB® Harmony Graphics Suite Frequently Asked Questions (FAQs).  The answers are provided on this page or provided as links to external sites which provide support for graphics.
 
 There are a number of problems you might encounter in the course of using MPLAB Harmony Graphics Suite. Many problems are resolved once you become more familiar on how MPLAB Harmony Graphics Suite works, while others might require you to dig deeper into the suite.
