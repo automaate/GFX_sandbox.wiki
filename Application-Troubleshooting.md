@@ -23,3 +23,11 @@ https://www.microchip.com/forums/m1035459.aspx
 
 </p>
 </details>
+
+<details><summary>Does PIC32MZ EF support WVGA 800x480 resolution? </summary>
+<p>
+
+https://www.microchip.com/forums/m1098138.aspx
+
+</p>
+</details>
