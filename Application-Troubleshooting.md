@@ -15,3 +15,11 @@ https://www.microchip.com/forums/m1069348.aspx
 
 </p>
 </details>
+
+<details><summary>Can I use Focaltech FT53x6 Series Capacitive Touch? </summary>
+<p>
+
+https://www.microchip.com/forums/m1035459.aspx
+
+</p>
+</details>
