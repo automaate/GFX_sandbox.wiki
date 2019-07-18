@@ -7,7 +7,7 @@ The following list has been compiled over the course of years of MPLAB Harmony G
 
 In addition to this section, specific platform FAQs are available at [MPLAB® Harmony v3](https://microchipdeveloper.com/harmony3:start).
 
-## FAQs
+## Graphics FAQs
 <details><summary>How to Migrate Resistive Touch to Harmony v2.06? </summary>
 <p>
 
