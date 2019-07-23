@@ -48,8 +48,6 @@ The following table lists and describes each state:
 
 
 
-
-
 - **Graphics Contents** - This graphics release consist of apps, displays, drivers, hardware abstractions, input, middleware, and templates. The following table lists the contents in this graphics release.
 
 | Category | Component | Description | Release Type |
@@ -100,7 +98,6 @@ The following table lists and describes each state:
 | SSD1963 | Added DirectBlit support  |
 
 - **Configuration support** - The following table provides the list of updates for configurations.
-
 | Middleware/HAL | Description |
 | --- | --- |
 | quickstart| Added support on E54 curiosity with PDA TM4301b display using SSD1953 GFX adapter board |
@@ -125,20 +122,20 @@ The following table lists and describes each state:
 
 - **Graphics Application Templates** - The following table provides the list of updates for graphics templates use within MHC.
 
-| Library | Template | Description |
+| Template | Description |
 | --- | --- |---|
-|aria| pda_tm5000| Added template support for E54 Curiousity Ultra + PDA TM4301B display|
-| |pda_tm4301b|Added PWM Backlight configuration to SAM E70 XULT + WQVGA GFX Template|
-| | pda_tm4301b|Added template for PIC32MZ EF SK + MEBII + WQVGA display|
-| | pda_tm4301b|Added template for PIC32MZ EF Curiosity 2.0 + WQVGA display|
-| | pda_tm4301b|Added template for SAM E54 Curiosity Ultra + maXTouch Xpro display via 8-bit parallel mode|
-| | pda_tm4301b|Added template for PIC32MZ EF Curiosity + WQVGA display + SSD1963 GFX card|
-| | pda_tm4301b|Added template for PIC32MZ EF Curiosity 2 + WQVGA display + SSD1963 GFX card|
-| | pda_tm4301b|Added template for PIC32MZ EF Curiosity 2.0 + maXTouch XPLD display|
-| | pda_tm4301b|Added template for PIC32MZ EF Curiosity 2.0 + maXTouch XPRO 2 display (SPI) |
-| | pda_tm4301b|Added template for PIC32MZ DA SK + MEB2 + 5" WVGA GFX template|
-| | pda_tm4301b|Added template for SAM9x60 Evaluation Kit + PDA display |
-|legato|| Added  template for SAM E54 CULT + ILI9488 Parallel 8-bit mode |
+|aria| pda_tm4301b| Added template support for E54 Curiousity Ultra + PDA TM4301B display|
+|||Added PWM Backlight configuration to SAM E70 XULT + WQVGA GFX Template|
+|||Added template for PIC32MZ EF SK + MEBII + WQVGA display|
+|||Added template for PIC32MZ EF Curiosity 2.0 + WQVGA display|
+|||Added template for PIC32MZ EF Curiosity 2 + WQVGA display + SSD1963 GFX card|
+|||Added template for SAM9x60 Evaluation Kit + PDA display |
+| | pda_tm5000|Added template for SAM9x60 Evaluation Kit + PDA display|
+|||Added template for SAM9x60 Evaluation Kit + PDA display |
+| | xplained_pro|Added template for SAM E54 Curiosity Ultra + maXTouch Xpro display via 8-bit parallel mode|
+|||Added template for PIC32MZ EF Curiosity 2.0 + maXTouch XPLD display|
+|||Added template for PIC32MZ EF Curiosity 2.0 + maXTouch XPRO 2 display (SPI) |
+|legato|legato_gfx_mxt_cpro| Added  template for SAM E54 CULT + ILI9488 Parallel 8-bit mode |
 
 - **Board Support Packages (BSP)s** - The following table provides the list of updates for board support packages for use within MHC.
 
