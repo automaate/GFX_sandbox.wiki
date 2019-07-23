@@ -122,7 +122,7 @@ The following table lists and describes each state:
 
 - **Graphics Application Templates** - The following table provides the list of updates for graphics templates use within MHC.
 
-| Template | Description |
+|Library| Template | Description |
 | --- | --- |---|
 |aria| pda_tm4301b| Added template support for E54 Curiousity Ultra + PDA TM4301B display|
 |||Added PWM Backlight configuration to SAM E70 XULT + WQVGA GFX Template|
