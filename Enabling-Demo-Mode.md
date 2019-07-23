@@ -100,6 +100,7 @@ The following table lists and describes each state:
 | SSD1963 | Added DirectBlit support  |
 
 - **Configuration support** - The following table provides the list of updates for configurations.
+
 | Middleware/HAL | Description |
 | --- | --- |
 | quickstart| Added support on E54 curiosity with PDA TM4301b display using SSD1953 GFX adapter board |
