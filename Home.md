@@ -96,7 +96,7 @@ MPLAB® Harmony Graphics Suite Configurator tool contains the following code con
 </p>
 </details>
 
-### Here are some recommendations for what to do next
+### Learning Materials
 
 If you are new to MPLAB® Harmony, you should probably start with these tutorials.
 
@@ -110,6 +110,6 @@ If you are new to MPLAB® Harmony Graphics Suite, you should probably start with
 
 
 If you are familiar with MPLAB® Harmony Graphics Suite
-   *   [Creating Graphics Application without MHC](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive). A guide for creating a application from the ground up.
-   *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04). 
-   *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting). A means for problem solving through a list of Frequently Asked Questions (FAQs) your issues.
+   *   [Creating Graphics Application without MHC](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
+   *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04)
+   *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
