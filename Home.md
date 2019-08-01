@@ -19,7 +19,7 @@ MPLAB® Harmony Graphics Suite is not just a User Interface (UI) builder. It is 
 <details><summary>Designer</summary>
 <p>
 
-MPLAB® Harmony Graphics Suite has its own integrated GUI design tool, named MPLAB®Harmony Graphics Composer (MHGC).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get (WYSWYG) editor a complete layout can be created and managed. 
+MPLAB® Harmony Graphics Suite has its own integrated GUI design tool, [MPLAB®Harmony Graphics Composer (MHGC)](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get (WYSWYG) editor a complete layout can be created and managed. 
 MHGC contains a number of integrated tools which support the collaboration workflow between designers and developers to help create quick to market solutions. MHGC is tightly coupled with the graphics library to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI). MPLAB® Harmony Graphics Suite's MHGC tool contains the following GUI designer features:
 
 * Widget Layouts
@@ -36,13 +36,13 @@ MHGC contains a number of integrated tools which support the collaboration workf
 <details><summary>Graphics Library</summary>
 <p>
 
-Graphics rendering is made available through the Aria or Legado middleware libraries. Both libraries are raster paint engines which support the drawing of the UI design on display modules using specific display controllers. Legado's value add over Aria, is performance. Both libraries contain the following components:
+Graphics rendering is made available through the [graphics library](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The graphics library is a  raster paint engine which support the drawing of the UI design on display modules using specific display controllers. The graphics library is specifically built to run in low-powered MCU environments. The library contains the following components:
 
 * Images
 The graphics library supports reading, decompression, and rendering of JPEG, PNG, and RAW, image formats.
 
 * Internationalization
-The graphics library usages Unicode for the encoding of displayable text strings. It supports the adaptation of text to different language using an internal translation method not requiring re-engineering.
+The graphics library supports Unicode for the encoding of displayable text strings. It supports the adaptation of text to different language using an internal translation method not requiring re-engineering.
 
 * Layers
 The graphics library supports multi-layer hardware platforms. The graphics library contain infrastructure that help separate UI components onto individual layers of a display controller.
@@ -56,7 +56,8 @@ The graphics library supports a Graphics Processor Unit (GPU) platforms. The gra
 <details><summary>Drivers</summary>
 <p>
 
-MPLAB® Harmony Graphics Suite provides interfaces for low-level hardware communication, API for display controller, GPU processor, touch screen controller, and camera controller communication. The Driver feature contains the following components:
+MPLAB® Harmony Graphics Suite provides interfaces for low-level hardware communication, API for display controller, GPU processor, touch screen controller, and camera controller communication through [graphics drivers](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The graphics drivers contains the following components:
+
 * Display Controller Driver
 MPLAB® Harmony Graphics Suite Drivers supports a wide range of displays, with a focus on LCDs. From QVGA to WVGA. It support multi-layer display controller, OLED, SPI, and parallel interfaces.
 
@@ -74,7 +75,7 @@ MPLAB® Harmony Graphics Suite Drivers provides support for single, two finger-t
 <details><summary>Configurator</summary>
 <p>
 
-MPLAB® Harmony Graphics Suite configurator component supports the configuration and generation of the code from the designer, graphics library, and drivers. It produces custom code specific to the needs of a project. It provides a data setting environment to help bind modules, peripherals, widgets, memory, assets together into a final application for compilation.
+MPLAB® Harmony Graphics Suite supports the configuration and generation of the code from the designer, graphics library, and drivers through [graphics configurator](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). It produces custom code specific to the needs of a project. It provides a data setting environment to help bind modules, peripherals, widgets, memory, assets together into a final application for compilation.
 
 MPLAB® Harmony Graphics Suite Configurator tool contains the following code configuration and generation components:
 
