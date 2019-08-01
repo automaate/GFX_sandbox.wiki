@@ -27,17 +27,32 @@ The applications are listed below by development kit. Each example listed for a 
 | | aria_adventure  |aria_adv_mzda_intddr_sk_meb2_tm4301b.X|
 | | aria_benchmark | aria_bm_mzda_intddr_sk_meb2_tm4301b.X|
 | | aria_dashboard |aria_db_mzda_intddr_sk_meb2_tm4301b.X |
-| *[5.0" WVGA PCAP Display Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)| aria_dashboard |aria_db_mzda_intddr_sk_meb2_tm5000.X |
-| | aria_image_viewer | pic32mz_da_sk_extddr_meb2 |
+| <sub>* [5.0" WVGA PCAP Display Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)</sub>| aria_dashboard |aria_db_mzda_intddr_sk_meb2_tm5000.X |
+| | aria_image_viewer | aria_iv_mzda_sk_meb2_tm4301b.X|
 | | aria_infotainment |aria_info_mzda_intddr_sk_meb2_tm4301b.X |
 | | aria_oven_controller | aria_oc_mzdas_sk_meb2_tm4301b.X|
 | | aria_radial_menu | aria_rm_mzda_intddr_sk_meb2_tm4301b.X|
 | | aria_showcase | aria_qs_mzda_intddr_sk_meb2_tm4301b.X|
-| | aria_thermostat | aria_th_mzef_cu_tm5000_ssd1963.X|
+| [Curiosity PIC32MZ EF 2.0 Development Board](https://www.microchip.com/Developmenttools/ProductDetails/DM320209) | |
+| <sub>* [5.0" WVGA PCAP Display Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)<br>* [Curiosity PIC32MZ EF 2.0 Development Board](https://www.microchip.com/Developmenttools/ProductDetails/DM320209)</sub>| aria_thermostat | aria_th_mzef_cu_tm5000_ssd1963.X|
 
+## Application Overview
 
+MPLAB® Harmony Graphics Suite applications are made up of 3 parts.  An understanding of an applications will helpful for accomplishing your tasks throughout the whole application development life-cycle, from creating a project to deploying the application to the target platforms.
 
+### Architecture of the Application
+The architecture of an application is illustrated using a block diagram. The diagram help users understand how the application is organized and communicates the overall structure of the application and relationships between components. It is the first stage of the application design based on the hardware on which the application will run. In the application document the application architecture is illustrated using an image.
 
+### Configuring the Application
+The configuration of an application is illustrated using the Project Graph window. The Project Graph window contains the project graph diagram to show the Harmony components that are included in the application. Lines between components are drawn to satisfy components that depend on a capability that another component provides. Additional configuration can be performed here to satisfy application goals. Once configured, the application code for the configuration must be generated to produce the application and platform specific files necessary to run the solution. In the application document the application configuration is detailed.
+
+### Building the Application
+The building of an application depends on the development kit. MPLAB X is the most common build tool. Harmony application will also use [IAR Embedded Workbench](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)https://www.iar.com/iar-embedded-workbench/. In the application document the appropriate build requirements are detailed.
+
+### Configure Hardware
+
+The configuring of the hardware on which the application will run involves ensure that hardware is set to successful allow the application to run as expected. In the application document the appropriate hardware setup is illustrated using images. 
+ 
 If you are new to MPLAB® Harmony, you should probably start with a MPLAB® Harmony tutorial.
 
 MPLAB® Harmony Tutorial
