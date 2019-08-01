@@ -74,9 +74,20 @@ MPLAB® Harmony Graphics Suite Configurator tool contains the following code con
 * gfx_assets.h/c – These files contain generated asset data.
 
 
-### Application Guides
-Here are some recommendations for what to do next:
-   *   Learn how to [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start). A guide for creating a quick MPLAB Harmony 3 graphics application
+### Here are some recommendations for what to do next
+
+If you are new to MPLAB® Harmony, you should probably start with these tutorials.
+
+* [Getting Started with MPLAB® Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
+* [MPLAB® Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
+* [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
+
+If you are new to MPLAB® Harmony Graphics Suite, you should probably start with these tutorials.
+* [Getting Started with MPLAB® Harmony Graphics Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
+* [Creating a New Graphics Application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
+
+
+If you are familar with MPLAB® Harmony Graphics Suite
    *   Learn how to [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive). A guide for creating a application from the ground up.
    *   Learn how to [Migrate](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04). A guide for migrating an application from Harmony v2.06 to v3.04. 
    *   Learn how to [Troubleshoot](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting). A means for problem solving through a list of Frequently Asked Questions (FAQs) your issues.
