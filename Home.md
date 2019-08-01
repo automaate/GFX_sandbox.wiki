@@ -96,7 +96,7 @@ MPLAB® Harmony Graphics Suite Configurator tool contains the following code con
 </p>
 </details>
 
-### Learning Materials
+### Next Steps
 
 If you are new to MPLAB® Harmony, you should probably start with these tutorials.
 
