@@ -14,6 +14,22 @@ MPLAB® Harmony Graphics Suite is available for free. For information on what is
 
 MPLAB® Harmony Graphics Suite is not just a User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market. It contains a Graphics Library written in C language, MPLAB Harmony Drivers and Hardware abstraction code, a Graphical User Interface (GUI) Designer, and a application Configurator. The suite produces code that can be compiled any standard compliant C compiler.
 
+<details><summary><h3> Designer </h3></summary>
+<p>
+
+MPLAB® Harmony Graphics Suite has its own integrated GUI design tool, named MPLAB®Harmony Graphics Composer (MHGC).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get (WYSWYG) editor a complete layout can be created and managed. 
+MHGC contains a number of integrated tools which support the collaboration workflow between designers and developers to help create quick to market solutions. MHGC is tightly coupled with the graphics library to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI). MPLAB® Harmony Graphics Suite's MHGC tool contains the following GUI designer features:
+* Widget Layouts
+* Asset and Image management
+* Language Localization
+* Strings and Fonts
+* Event Management
+* Palette Management 
+* Heap Estimation
+
+</p>
+</details>
+
 ### Designer
 MPLAB® Harmony Graphics Suite has its own integrated GUI design tool, named MPLAB®Harmony Graphics Composer (MHGC).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get (WYSWYG) editor a complete layout can be created and managed. 
 MHGC contains a number of integrated tools which support the collaboration workflow between designers and developers to help create quick to market solutions. MHGC is tightly coupled with the graphics library to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI). MPLAB® Harmony Graphics Suite's MHGC tool contains the following GUI designer features:
