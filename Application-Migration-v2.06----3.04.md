@@ -1,4 +1,4 @@
-# Summary
+# Summary - ALPHA
 This topic guide is to help migrate a graphics application from MPLAB Harmony v2.06 to MPLAB Harmony v3.04.
 
 # Description
@@ -7,13 +7,13 @@ Customers typically want to take advantage of functionality that is new in MPLAB
 ## Key steps
 
 >rename system_config to config
-> run mplabx
-> remove all project include paths
-> remove all project file folders for system_config, framework, and app. Save app.c to app.c.bak
-> launch mhc. Reconfigure paths to Harmony 3 root
-> load Board Support Packages, load Graphics template
-> Generate project
-> Cpmpile and run
+>  * run mplabx
+> * remove all project include paths
+> * remove all project file folders for system_config, framework, and app. Save app.c to app.c.bak
+> * launch mhc. Reconfigure paths to Harmony 3 root
+> * load Board Support Packages, load Graphics template
+> * Generate project
+> * Compile and run
 
 
 ## Opening project with new MPLAB X version
