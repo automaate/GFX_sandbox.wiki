@@ -50,7 +50,7 @@ MPLAB® Harmony Graphics Suite applications are made up of 3 parts.  An understa
 ### Architecture of the Application
 The architecture of an application is illustrated using a block diagram. The diagram help users understand how the application is organized and communicates the overall structure of the application and relationships between components. It is the first stage of the application design based on the hardware on which the application will run. In the application document the application architecture is illustrated using an image. The following Image is an example:
 
-
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/glcd_rgba8888_mxt_mzda_intddr_sk.PNG)
 
 ### Configuring the Application
 The configuration of an application is illustrated using the Project Graph window. The Project Graph window contains the project graph diagram to show the Harmony components that are included in the application. Lines between components are drawn to satisfy components that depend on a capability that another component provides. Additional configuration can be performed here to satisfy application goals. Once configured, the application code for the configuration must be generated to produce the application and platform specific files necessary to run the solution. In the application document the application configuration is detailed.
