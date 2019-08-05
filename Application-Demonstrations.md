@@ -1,11 +1,18 @@
-# **MPLAB® Harmony Graphics Suite**
-A collection of applications are provided with MPLAB® Harmony Graphics Suite to help new users get started with MPLAB® Harmony Graphics Suite development. This topic lists and describes makeup of a MPLAB® Harmony Graphics Suite application. 
+# Summary
+
+This topic lists and describes the makeup of a MPLAB® Harmony Graphics Suite application. 
+
+# Description
+
+A collection of applications are provided with MPLAB® Harmony Graphics Suite to help new users get started with MPLAB® Harmony Graphics Suite development.
 
 MPLAB® Harmony Graphics Suite includes a set of examples and demonstrations that cover nearly every aspect of Harmony graphics development. They are meant to be a scalable starting point, written to express one or more best MPLAB® Harmony Graphics Suite development practices.
 
 You can run the applications on Microchip development kit hardware. Each application has a special set of documentation communicating its architecture, configuration needs, building requirements, and running instructions. In addition, each documentation contains illustrations to best help understanding.
 
 The applications are listed below by development kit. Each example listed for a particular development kit is meant to illustrate how best to use MPLAB® Harmony Graphics Suite to do some particular task on that development kit, but for completeness the application will often use features from the suite that are generic across other development kits as well.
+
+## Dev Kit Applications
 
 | Dev Kit | Applications | Project Name|
 | --- | --- | --- |
@@ -41,7 +48,9 @@ The applications are listed below by development kit. Each example listed for a 
 MPLAB® Harmony Graphics Suite applications are made up of 3 parts.  An understanding of an applications will helpful for accomplishing your tasks throughout the whole application development life-cycle, from creating a project to deploying the application to the target platforms.
 
 ### Architecture of the Application
-The architecture of an application is illustrated using a block diagram. The diagram help users understand how the application is organized and communicates the overall structure of the application and relationships between components. It is the first stage of the application design based on the hardware on which the application will run. In the application document the application architecture is illustrated using an image.
+The architecture of an application is illustrated using a block diagram. The diagram help users understand how the application is organized and communicates the overall structure of the application and relationships between components. It is the first stage of the application design based on the hardware on which the application will run. In the application document the application architecture is illustrated using an image. The following Image is an example:
+
+
 
 ### Configuring the Application
 The configuration of an application is illustrated using the Project Graph window. The Project Graph window contains the project graph diagram to show the Harmony components that are included in the application. Lines between components are drawn to satisfy components that depend on a capability that another component provides. Additional configuration can be performed here to satisfy application goals. Once configured, the application code for the configuration must be generated to produce the application and platform specific files necessary to run the solution. In the application document the application configuration is detailed.
