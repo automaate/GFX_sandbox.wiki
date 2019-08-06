@@ -1,19 +1,45 @@
-# Summary - ALPHA
-This topic guide is to help migrate a graphics application from MPLAB Harmony v2.06 to MPLAB Harmony v3.04.
+# Summary
+This topic guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB Harmony v2.06 to MPLAB Harmony v3.04.
 
 # Description
-Customers typically want to take advantage of functionality that is new in MPLAB Harmony Graphics Suite 3.04 and its  dependencies in CSP, Core.  Making these types of changes to your app for a new version of the MPLAB Harmony Graphics Suite is typically referred to as migration. If you created your app using an earlier version of the MPLAB Harmony Graphics Suite, you can generally upgrade to the latest version MPLAB Harmony Graphics Suite. However, some changes in the MPLAB Harmony Graphics Suite require changes to your code. 
+Customers typically motivated to take advantage of functionality that is new in MPLAB Harmony Graphics Suite.  MPLAB Harmony Graphics Suite is continually improving. Making changes to your app for a new version of the MPLAB Harmony Graphics Suite is typically referred to as migration. If you created your app using an earlier version of the MPLAB Harmony Graphics Suite, you can generally upgrade to the latest version MPLAB Harmony Graphics Suite.
 
-## Key steps
+Migration supports
+* New technology adoption
+* Better Device Support
+* Faster Development
+* Improved Runtime Performance
 
->rename system_config to config
->  * run mplabx
-> * remove all project include paths
-> * remove all project file folders for system_config, framework, and app. Save app.c to app.c.bak
-> * launch mhc. Reconfigure paths to Harmony 3 root
-> * load Board Support Packages, load Graphics template
-> * Generate project
-> * Compile and run
+Note: some changes in the MPLAB Harmony Graphics Suite require changes to your code. 
+
+## Migration Steps
+
+### Upgrade aria_quickstart v2.06 project to the current version
+
+* Launch the latest MPLAB X IDE
+* When prompted to upgrade the project, select Yes
+* Under Projects, righ click and remove the following Project Folders: app, framework, third_party, and plib Libraries
+* Using project properties, delete all include file paths
+* Under nbproject folder, delete the private folder, Makefile* and Package* files
+* Create config/pic32mz_ef_mk_meb2 folder under aria_quickstart/firmware/src/
+* Copy harmony.prj file from  Harmony3/gfx/apps/aria_quickstart/firmware/src/config/lcc_rgb565_mxt to config/pic32mz_ef_mk_meb2. If you do not have a harmony.prj use the following template:
+* replace lcc_rgb565_mxt with pic32mz_ef_mk_meb2
+* Create a backup of app.h and app.c, if necessary
+
+### Launch and Configure
+* Launch MHC. You will need to reconfigure the Harmony paths
+* Using the MPLAB Harmony Launcher, select Reconfigure Paths button to point v2.06 aria_quickstart to Harmony v3.4. Select MPLAB Harmony Project Path
+* The following message will be displayed
+* The Configuration Database Setup panel will be displayed, select Launch
+* Under Available Components select PIC32MZ EF Starter Kit BSP
+* Under Available Components, Templates select Aria Graphics w/PDA TM4301B Display
+* No need to select RTOS
+
+### Generate Harmony 3 files
+
+* Set aria_quickstart as Main Application
+
+### Generate Harmony 3 files
 
 
 ## Opening project with new MPLAB X version
