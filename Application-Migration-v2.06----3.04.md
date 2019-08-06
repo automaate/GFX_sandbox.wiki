@@ -63,7 +63,7 @@ IDE version v5.20 or higher is used
 
 * **Create** a backup of app.h and app.c, if necessary
 
-### Launch and Configure
+#### Launch MHC and Select Components
 * **Launch** MHC. You will be prompted to reconfigure the Harmony paths
 
 
@@ -73,12 +73,12 @@ IDE version v5.20 or higher is used
 * Also under Available Components/Graphics/Templates **select** Aria Graphics w/PDA TM4301B Display
 * No need to select RTOS
 
-### Generate Harmony 3 files
+#### Generate Harmony 3 Build files
 
 * **Set* aria_quickstart as Main Application
 * **Generate** application files
 
-### Build and Run Project on hardware
+#### Build and Run Project on hardware
 
 
 
