@@ -23,10 +23,13 @@ of those development boards and how to set them up for use with this topic.
 * Multimedia Expansion Board II (MEB-II)
 
 ### Hardware Setup
+
 * Set Jumper J9 on MEB-II board. Make sure (J9) jump-er is closed.
 * Plug the PIC32MZ DA Starter kit onto the 168-pin Hirose connector
 * Connect the power supply to the 9V-15V DC connector
 * Connect the Real ICE
+
+</h2>
 
 ## Software Requirements and Setup
 * MPLAB X IDE -  Ensure the MPLAB X
@@ -37,57 +40,48 @@ IDE version v5.20 or higher is used
 ## Migration Steps
 #### Upgrade aria_quickstart v2.06 project to the current version
 
-* In MPLABX IDE, Open Project:
+* In MPLABX IDE, **Open** project:
 > C:\Harmony\v2_061\apps\gfx\aria_quickstart\firmware\aria_quickstart.X
 
-* When prompted to upgrade the project, select Yes
+* When prompted to upgrade the project, **select**  *Yes*
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_upgrade_project.png)
 
-* Under Projects, righ click and remove the following Project Folders: app, framework, third_party, and plib Libraries
-* Using project properties, delete all include file paths
-* Under nbproject folder, delete the private folder, Makefile* and Package* files
-* Create config/pic32mz_ef_mk_meb2 folder under aria_quickstart/firmware/src/
-* Copy harmony.prj file from  Harmony3/gfx/apps/aria_quickstart/firmware/src/config/lcc_rgb565_mxt to config/pic32mz_ef_mk_meb2. If you do not have a harmony.prj use the following template:
-* replace lcc_rgb565_mxt with pic32mz_ef_mk_meb2
-* Create a backup of app.h and app.c, if necessary
+* Under Projects, right click and **remove** all Project Folders  under *Header Files, Source Files, and Libraries*
+
+* Using project properties, **delete** all include file paths
+
+* Under your nbproject folder, **delete** the private folder, Makefile* and Package* files
+
+* **Create** config/pic32mz_ef_mk_meb2 folder under aria_quickstart/firmware/src/
+
+* **Copy** harmony.prj file from  Harmony3/gfx/apps/aria_quickstart/firmware/src/config/lcc_rgb565_mxt to config/pic32mz_ef_mk_meb2. If you do not have a harmony.prj use the following template:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_harmony_prj.png)
+
+* **Replace** value=lcc_rgb565_mxt with value=pic32mz_ef_mk_meb2, if necessary
+
+* **Create** a backup of app.h and app.c, if necessary
 
 ### Launch and Configure
-* Launch MHC. You will need to reconfigure the Harmony paths
-* Using the MPLAB Harmony Launcher, select Reconfigure Paths button to point v2.06 aria_quickstart to Harmony v3.4. Select MPLAB Harmony Project Path
-* The following message will be displayed
-* The Configuration Database Setup panel will be displayed, select Launch
-* Under Available Components select PIC32MZ EF Starter Kit BSP
-* Under Available Components, Templates select Aria Graphics w/PDA TM4301B Display
+* **Launch** MHC. You will be prompted to reconfigure the Harmony paths
+
+
+* Using the MPLAB Harmony Launcher, **select** Reconfigure Paths button to point v2.06 aria_quickstart to Harmony v3.4. Then **select** MPLAB Harmony Project Path
+* Upon display of the Configuration Database Setup panel, **select** Launch
+* Using the Project Graph and Available Components, **select** PIC32MZ EF Starter Kit BSP
+* Also under Available Components/Graphics/Templates **select** Aria Graphics w/PDA TM4301B Display
 * No need to select RTOS
 
 ### Generate Harmony 3 files
 
-* Set aria_quickstart as Main Application
-* Generate application files
+* **Set* aria_quickstart as Main Application
+* **Generate** application files
 
 ### Build and Run Project on hardware
 
 
-## Opening project with new MPLAB X version
 
-> This will upgrade the project to the current project version
-> Would you like to continue?
-> If you choose Yes, the project will be upgraded to the current version and the project can no longer be opened with the earlier version of the IDE.
-
-
-## Loading MPLAB Harmony 3 Configurator Errors
-
-> MPLAB Harmony configurator could not find required files in this project configuration
->
-> This project configuration may not have been created with the MPLAB Harmony Configurator New Project Wizard or it has been incorrectly modified in some way.
-
-> MPLAB HArmony Launcher
->
-> Active Project Information:
-> Launch is greyed out
-
-Need to *Reconfigure Paths*, and then select MPLAB Harmony Project Path
 
 
 ## Migration resources
