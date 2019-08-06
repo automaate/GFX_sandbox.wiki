@@ -12,12 +12,38 @@ Migration supports
 
 Note: some changes in the MPLAB Harmony Graphics Suite require changes to your code. 
 
+
+## Hardware Requirements and Setup
+The steps in this tutorial are designed to use the PIC32MZ EF Starter Kit
+and the Multimedia Expansion Board II (MEB-II). This section gives a brief description
+of those development boards and how to set them up for use with this topic.
+
+### Requirements
+* PIC32MZ DA Starter Kit - The PIC32MZ DA Starter Kit has a 200MHz PIC32MZ2048EFH144 microcontroller
+* Multimedia Expansion Board II (MEB-II)
+
+### Hardware Setup
+* Set Jumper J9 on MEB-II board. Make sure (J9) jump-er is closed.
+* Plug the PIC32MZ DA Starter kit onto the 168-pin Hirose connector
+* Connect the power supply to the 9V-15V DC connector
+* Connect the Real ICE
+
+## Software Requirements and Setup
+* MPLAB X IDE -  Ensure the MPLAB X
+IDE version v5.20 or higher is used
+* MPLAB Harmony Configurator (MHC) plug-in. MPLAB Harmony Configurator (MHC) is a MPLAB X IDE plug-in. This plug-in is menudriven graphical user interface which makes the use of Harmony framework much easier.
+* MPLAB Harmony - MPLAB Harmony is a flexible, abstracted, fully integratedfirmware development platform for PIC32
+
 ## Migration Steps
+#### Upgrade aria_quickstart v2.06 project to the current version
 
-### Upgrade aria_quickstart v2.06 project to the current version
+* In MPLABX IDE, Open Project:
+> C:\Harmony\v2_061\apps\gfx\aria_quickstart\firmware\aria_quickstart.X
 
-* Launch the latest MPLAB X IDE
 * When prompted to upgrade the project, select Yes
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_upgrade_project.png)
+
 * Under Projects, righ click and remove the following Project Folders: app, framework, third_party, and plib Libraries
 * Using project properties, delete all include file paths
 * Under nbproject folder, delete the private folder, Makefile* and Package* files
@@ -38,8 +64,9 @@ Note: some changes in the MPLAB Harmony Graphics Suite require changes to your c
 ### Generate Harmony 3 files
 
 * Set aria_quickstart as Main Application
+* Generate application files
 
-### Generate Harmony 3 files
+### Build and Run Project on hardware
 
 
 ## Opening project with new MPLAB X version
