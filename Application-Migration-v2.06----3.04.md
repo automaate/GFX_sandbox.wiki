@@ -82,6 +82,8 @@ IDE version v5.20 or higher is used
 #### 4. Build and Run Project on hardware
 
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_aria_quickstart.png)
+
 
 
 
