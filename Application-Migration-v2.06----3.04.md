@@ -55,7 +55,7 @@ IDE version v5.20 or higher is used
 
 * **Create** config/pic32mz_ef_mk_meb2 folder under aria_quickstart/firmware/src/
 
-* **Copy** harmony.prj file from  Harmony3/gfx/apps/aria_quickstart/firmware/src/config/lcc_rgb565_mxt to config/pic32mz_ef_mk_meb2. If you do not have a harmony.prj use the following template:
+* **Copy** harmony.prj file from  Harmony3/gfx/apps/aria_quickstart/firmware/src/config/lcc_rgb565_mxt to config/pic32mz_ef_mk_meb2. If you do not have a harmony.prj file, create harmony.prj under config/pic32mz_ef_mk_meb2 directory and save as harmony.prj.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_harmony_prj.png)
 
