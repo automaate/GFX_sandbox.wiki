@@ -37,8 +37,9 @@ IDE version v5.20 or higher is used
 * MPLAB Harmony Configurator (MHC) plug-in. MPLAB Harmony Configurator (MHC) is a MPLAB X IDE plug-in. This plug-in is menudriven graphical user interface which makes the use of Harmony framework much easier.
 * MPLAB Harmony - MPLAB Harmony is a flexible, abstracted, fully integratedfirmware development platform for PIC32
 
-## Migration Steps
-#### Upgrade aria_quickstart v2.06 project to the current version
+## 4 Primary Migration Steps
+
+#### 1. Upgrade aria_quickstart v2.06 project to the current version
 
 * In MPLABX IDE, **Open** project:
 > C:\Harmony\v2_061\apps\gfx\aria_quickstart\firmware\aria_quickstart.X
@@ -63,7 +64,7 @@ IDE version v5.20 or higher is used
 
 * **Create** a backup of app.h and app.c, if necessary
 
-#### Launch MHC and Select Components
+#### 2. Launch MHC and Select Components
 * **Launch** MHC. You will be prompted to reconfigure the Harmony paths
 
 
@@ -73,12 +74,12 @@ IDE version v5.20 or higher is used
 * Also under Available Components/Graphics/Templates **select** Aria Graphics w/PDA TM4301B Display
 * No need to select RTOS
 
-#### Generate Harmony 3 Build files
+#### 3. Generate Harmony 3 Build files
 
 * **Set* aria_quickstart as Main Application
 * **Generate** application files
 
-#### Build and Run Project on hardware
+#### 4. Build and Run Project on hardware
 
 
 
