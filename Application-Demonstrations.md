@@ -2,6 +2,8 @@
 
 This topic lists and describes the makeup of a MPLAB® Harmony Graphics Suite application. 
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_app_environment.png)
+
 # Description
 
 A collection of applications are provided with MPLAB® Harmony Graphics Suite to help new users get started with MPLAB® Harmony Graphics Suite development.
