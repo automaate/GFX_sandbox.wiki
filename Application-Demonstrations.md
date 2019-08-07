@@ -17,19 +17,18 @@ The applications are listed below by development kit. Each example listed for a 
 | Dev Kit | Applications | Project Name|
 | --- | --- | --- |
 | [SAM C21N Xplained Pro Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAMC21-XPRO) | |
-| | aria_quickstart | |
+| | aria_quickstart | aria_qs_c21_xpld_xpro.X |
 | [SAM E54 Xplained Pro Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) | |
-| | legato_monitor | |
-| | legato_monitor | |
-| | legato_showcase | |
+| | legato_monitor | legato_mn_e54_cult_xpro_parallel.X |
+| | legato_showcase | legato_sc_e54_cu_cpro_parallel.X |
 | [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME70-XPLD) | |
-| | aria_benchmark | |
-| | aria_showcase | |
-| | aria_showcase_reloaded | |
-| | aria_mxt_configure| |
+| | aria_benchmark | aria_bm_e70_xu_tm4301b.X |
+| | aria_showcase | aria_sc_e70_xu_tm4301b.X |
+| | aria_showcase_reloaded | aria_scr_e70_xu_tm4301b_lut8.X |
+| | aria_mxt_configure| aria_mc_e70_xu_tm4301b.X |
 | [SAM A5D2 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/atsama5d2c-xult) | |
-| | aria_benchmark | |
-| | aria_dashboard | |
+| | aria_benchmark | aria_bm_a5d2_xu_tm4301b.IAR |
+| | aria_dashboard | aria_db_a5d2_xu_tm4301b.IAR |
 |[Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) | |
 | | aria_adventure  |aria_adv_mzda_intddr_sk_meb2_tm4301b.X|
 | | aria_benchmark | aria_bm_mzda_intddr_sk_meb2_tm4301b.X|
