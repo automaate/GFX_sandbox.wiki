@@ -12,5 +12,5 @@ To adopt v3, changes to your project generated files will be necessary.
 
 # Migration Tutorials
 
-* aria_quickstart v2.6 => aria_quickstart v3.0
+* [aria_quickstart v2.6 => aria_quickstart v3.0](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04)
 
