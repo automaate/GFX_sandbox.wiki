@@ -1,17 +1,8 @@
 # Summary
-This topic guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB Harmony v2.06 to MPLAB Harmony v3.04.
+MPLAB Harmony v3 introduces new features and APIs that aria_quickstart pic32mz_ef_sk_meb2 application and configuration can take advantage of. This topic guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB Harmony v2.06 to MPLAB Harmony v3.04.
 
 # Description
-Customers typically motivated to take advantage of functionality that is new in MPLAB Harmony Graphics Suite.  MPLAB Harmony Graphics Suite is continually improving. Making changes to your app for a new version of the MPLAB Harmony Graphics Suite is typically referred to as migration. If you created your app using an earlier version of the MPLAB Harmony Graphics Suite, you can generally upgrade to the latest version MPLAB Harmony Graphics Suite.
-
-Migration supports
-* New technology adoption
-* Better Device Support
-* Faster Development
-* Improved Runtime Performance
-
-Note: some changes in the MPLAB Harmony Graphics Suite require changes to your code. 
-
+This document gives you an overview of the steps to migrate your apps to MPLAB Harmony v3 in four key phases.
 
 ## Hardware Requirements and Setup
 The steps in this tutorial are designed to use the PIC32MZ EF Starter Kit
