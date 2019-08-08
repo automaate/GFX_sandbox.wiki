@@ -12,5 +12,5 @@ To adopt v3, changes to your project generated files will be necessary.
 
 # Migration Tutorials
 
-* [Migrate aria_quickstart v2.6 pic32mz_ef_sk_meb2 => v3.0](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04)
+* [Migrate aria_quickstart v2.6 pic32mz_ef_sk_meb2 => v3.0](https://github.com/automaate/GFX_sandbox/wiki/aria_quickstart--v2.06-to-3.04--pic32mz_ef_sk_meb2)
 
