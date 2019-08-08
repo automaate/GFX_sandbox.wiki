@@ -1,5 +1,5 @@
 # Summary
-MPLAB Harmony v3 introduces new features and APIs that aria_quickstart pic32mz_ef_sk_meb2 application and configuration can take advantage of. This topic guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB Harmony v2.06 to MPLAB Harmony v3.04.
+MPLAB Harmony v3 introduces new features and APIs of which aria_quickstart pic32mz_ef_sk_meb2 application and configuration can take advantage. This topic guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB Harmony v2.06 to MPLAB Harmony v3.04.
 
 # Description
 This document gives you an overview of the steps to migrate your apps to MPLAB Harmony v3 in four key phases.
