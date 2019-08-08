@@ -1,5 +1,5 @@
 * Application Guides
-   *   [Embedded Graphics](https://github.com/automaate/GFX_sandbox/wiki/Embedded-Graphics-Basics)
+   *   [Essentials](https://github.com/automaate/GFX_sandbox/wiki/Application-Essentials)
    *   [Architecture](https://github.com/automaate/GFX_sandbox/wiki/Application-Architecture)
    *   [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start)
    *   [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
