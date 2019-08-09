@@ -201,5 +201,5 @@ The aria_weather_forecast Demonstration provides a practical single-layered, sin
 Here are some recommendations for what to do next:
    *   Learn how to create a quick MPLAB Harmony 3 graphics application [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start)
    *   Learn how to create a application from the ground up [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
-   *   Learn how to migrate an application from Harmony v2.06 to v3.04. [Migration](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04)
+   *   Learn how to migrate an application from an earlier version of MPLAB Harmony. [Migration](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04)
    *   Learn how about the frequently asked questions. [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
