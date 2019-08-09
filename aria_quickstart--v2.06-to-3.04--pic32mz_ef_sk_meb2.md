@@ -79,26 +79,33 @@ IDE version v5.20 or higher is used
 * **Remove** in app.c
 > #include "system/debug/sys_debug.h"
 
-* **Remove** in main.c
+* **Insert** in main.c
 > #include "system/common/sys_module.h"
 
-#### 2. Launch MHC and Select Components
+#### 3. Launch MHC and Select Components
 * **Launch** MHC. You will be prompted to reconfigure the Harmony paths
-
 
 * Using the MPLAB Harmony Launcher, **select** Reconfigure Paths button to point v2.06 aria_quickstart to Harmony v3.4. Then **select** MPLAB Harmony Project Path
 * Upon display of the Configuration Database Setup panel, **select** Launch
 * Using the Project Graph and Available Components, **select** PIC32MZ EF Starter Kit BSP
-* Also under Available Components/Graphics/Templates **select** Aria Graphics w/PDA TM4301B Display
-* No need to select RTOS
 
-#### 3. Generate Harmony 3 Build files
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_select_ef_bsp.png)
+
+* Also under Available Components/Graphics/Templates **select** Aria Graphics w/PDA TM4301B Display
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_select_template_tm4.png)
+
+* When prompted for RTOS **select** no. Otherwise, **select**, yes for all other prompts
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_select_template_tm4.png)
+
+#### 4. Generate Harmony 3 Build files
 
 * **Set* aria_quickstart as Main Application
 * **Generate** application files
 
 #### 4. Build and Run Project on hardware
-
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_aria_quickstart.png)
 
