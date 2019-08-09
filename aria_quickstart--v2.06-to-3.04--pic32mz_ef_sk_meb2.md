@@ -30,30 +30,57 @@ IDE version v5.20 or higher is used
 
 ## 4 Primary Migration Steps
 
-#### 1. Upgrade aria_quickstart v2.06 project to the current version
+#### 1. Upgrade your existing project directory
+
+* **Create** a harmony.prj file for the existing configuration `pic32mz_ef_sk_meb2`. The system_config folder will no longer be needed. The harmony.prj is required for the MPLAB Harmony 3.
+
+* **Insert** the following data into the harmony.prj file. We will reuse the previous configuration name: pic32mz_ef_sk_meb2.
+
+```<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Configuration>
+  <Configurator>
+    <Name dnOrder="0" value="pic32mz_ef_sk_meb2"/>
+    <Processor dnOrder="1" value="PIC32MZ2048EFM144"/>
+    <Harmony dnOrder="2" path="../../.."/>
+  </Configurator>
+</Configuration>
+```
+
+* **Delete** the following directory folders and files
+```
+ aria_quickstart\firmware\aria_quickstart.X\nbproject\private
+ aria_quickstart\firmware\aria_quickstart.X\private\Makefile*
+ aria_quickstart\firmware\aria_quickstart.X\private\Package*
+```
+
+#### 2. Upgrade aria_quickstart v2.06 project to the current version
 
 * In MPLABX IDE, **Open** project:
-> C:\Harmony\v2_061\apps\gfx\aria_quickstart\firmware\aria_quickstart.X
 
 * When prompted to upgrade the project, **select**  *Yes*
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_upgrade_project.png)
 
-* Under Projects, right click and **remove** all Project Folders  under *Header Files, Source Files, and Libraries*
+* Under Projects, right click and **remove** the following project folders in MPLABX. See illustration below
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_upgrade_project_folders.png)
 
 * Using project properties, **delete** all include file paths
 
-* Under your nbproject folder, **delete** the private folder, Makefile* and Package* files
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_upgrade_include_dir.png)
 
-* **Create** config/pic32mz_ef_mk_meb2 folder under aria_quickstart/firmware/src/
+* **Update** your app.h and app.c files.
+* **Remove** in app.h
+> #include "system_config.h" and "system_definitions.h" 
 
-* **Copy** harmony.prj file from  Harmony3/gfx/apps/aria_quickstart/firmware/src/config/lcc_rgb565_mxt to config/pic32mz_ef_mk_meb2. If you do not have a harmony.prj file, create harmony.prj under config/pic32mz_ef_mk_meb2 directory and save as harmony.prj.
+* **Insert** in app.h
+> #include "configuration.h"
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_harmony_prj.png)
+* **Remove** in app.c
+> #include "system/debug/sys_debug.h"
 
-* **Replace** value=lcc_rgb565_mxt with value=pic32mz_ef_mk_meb2, if necessary
-
-* **Create** a backup of app.h and app.c, if necessary
+* **Remove** in main.c
+> #include "system/common/sys_module.h"
 
 #### 2. Launch MHC and Select Components
 * **Launch** MHC. You will be prompted to reconfigure the Harmony paths
