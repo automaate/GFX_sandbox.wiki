@@ -1,4 +1,4 @@
-This topic covers key runtime concepts in embedded graphics application.
+This topic covers key programmable elements found in a MPLAB Harmony Graphics Suite application.
 
 ***
 
