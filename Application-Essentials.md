@@ -1,4 +1,4 @@
-This topic covers key concepts in embedded graphics application design and development.
+This topic covers key runtime concepts in embedded graphics application.
 
 ***
 
