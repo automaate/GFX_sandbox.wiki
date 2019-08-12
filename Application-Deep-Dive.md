@@ -9,7 +9,7 @@ These documents looks inside of Board Support Packages (BSPs) and Graphics Templ
 
 If you created your app using an earlier version of the MPLAB Harmony Graphics Suite or MPLAB Harmony, you can upgrade to the latest version MPLAB Harmony Graphics Suite using this guide.
 
-Deep Dive Covers
+### Deep Dive Covers
 * How an application is organized
 * About Board Support Packages (BSP)s and Templates
 * Harmony
