@@ -15,5 +15,5 @@ Quickstart supports
 
 # Quickstart Tutorials
 
-* [Quickstart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start-Guide)
+* [Quickstart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
 
