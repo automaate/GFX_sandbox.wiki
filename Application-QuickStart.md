@@ -15,5 +15,5 @@ MPLAB Harmony v3 introduces examples and demonstrations that you can take advant
 
 # QuickStart Tutorials
 
-* [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
+* [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart----SAME70-Xplained-Pro-Evaluation-Kit)
 
