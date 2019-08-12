@@ -12,37 +12,20 @@ MPLAB® Harmony Graphics Suite includes a set of examples and demonstrations tha
 
 You can run the applications on Microchip development kit hardware. Each application has a special set of documentation communicating its architecture, configuration needs, building requirements, and running instructions. In addition, each documentation contains illustrations to best help understanding.
 
-The applications are listed below by development kit. Each example listed for a particular development kit is meant to illustrate how best to use MPLAB® Harmony Graphics Suite to do some particular task on that development kit, but for completeness the application will often use features from the suite that are generic across other development kits as well.
+The applications target a specific development kit. Each exampleis meant to illustrate how best to use MPLAB® Harmony Graphics Suite to do some particular task on that development kit, but for completeness the application will often use features from the suite that are generic across other development kits as well.
 
-## Dev Kit Applications
+## Applications Naming Example
 
-| Dev Kit | Applications | Project Name|
+| Dev Kit | Application Name | Project Name|
 | --- | --- | --- |
 | [SAM C21N Xplained Pro Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAMC21-XPRO) | |
 | | aria_quickstart | aria_qs_c21_xpld_xpro.X |
-| [SAM E54 Xplained Pro Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) | |
-| | legato_monitor | legato_mn_e54_cult_xpro_parallel.X |
 | | legato_showcase | legato_sc_e54_cu_cpro_parallel.X |
-| [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME70-XPLD) | |
-| | aria_benchmark | aria_bm_e70_xu_tm4301b.X |
-| | aria_showcase | aria_sc_e70_xu_tm4301b.X |
-| | aria_showcase_reloaded | aria_scr_e70_xu_tm4301b_lut8.X |
-| | aria_mxt_configure| aria_mc_e70_xu_tm4301b.X |
 | [SAM A5D2 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/atsama5d2c-xult) | |
 | | aria_benchmark | aria_bm_a5d2_xu_tm4301b.IAR |
-| | aria_dashboard | aria_db_a5d2_xu_tm4301b.IAR |
 |[Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) | |
 | | aria_adventure  |aria_adv_mzda_intddr_sk_meb2_tm4301b.X|
-| | aria_benchmark | aria_bm_mzda_intddr_sk_meb2_tm4301b.X|
-| | aria_dashboard |aria_db_mzda_intddr_sk_meb2_tm4301b.X |
 | <sub>* [5.0" WVGA PCAP Display Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)</sub>| aria_dashboard |aria_db_mzda_intddr_sk_meb2_tm5000.X |
-| | aria_image_viewer | aria_iv_mzda_sk_meb2_tm4301b.X|
-| | aria_infotainment |aria_info_mzda_intddr_sk_meb2_tm4301b.X |
-| | aria_oven_controller | aria_oc_mzdas_sk_meb2_tm4301b.X|
-| | aria_radial_menu | aria_rm_mzda_intddr_sk_meb2_tm4301b.X|
-| | aria_showcase | aria_qs_mzda_intddr_sk_meb2_tm4301b.X|
-| [Curiosity PIC32MZ EF 2.0 Development Board](https://www.microchip.com/Developmenttools/ProductDetails/DM320209) | |
-| <sub>* [5.0" WVGA PCAP Display Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)<br>* [Curiosity PIC32MZ EF 2.0 Development Board](https://www.microchip.com/Developmenttools/ProductDetails/DM320209)</sub>| aria_thermostat | aria_th_mzef_cu_tm5000_ssd1963.X|
 
 ## Application Overview
 
@@ -95,7 +78,4 @@ Quickstart is a small example application provided to help new users get started
 Infotainment is a larger demonstration provided to help users create a production-like solutions.
 
 If you are new to MPLAB® Harmony Graphics Suite, and want to start developing applications now, you can start by going through the Quickstart Tutorials.
-
-
-
  
