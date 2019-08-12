@@ -23,7 +23,7 @@ Note: some changes in the MPLAB Harmony Graphics Suite require changes to your c
 
 # Deep Dive Tutorials
 
-* [Migrate aria_quickstart v2.6 pic32mz_ef_sk_meb2 => v3.0](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
+* [Deep-Dive on SAME70 Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart----SAME70-Xplained-Pro-Evaluation-Kit)
 
 
 
