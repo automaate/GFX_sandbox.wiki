@@ -66,16 +66,4 @@ MPLAB® Harmony Tutorial
 
 If you are new to MPLAB® Harmony Graphics Suite, and want to start developing applications now, you can start by going through the [Creating a New Graphics Application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application).
 
-
-
-
-
-from the Examples and Demos Launcher application (except see QML Examples for special instructions for running those examples). In addition, Qt Creator can directly run these examples through the Welcome Page.
-
-Contained here is the list of applications in MPLAB® Harmony Graphics Suite gfx and gfx_apps apps directories. These consists of small examples and larger demonstrations. They cover a range of topics, from basic use of widgets to step-by-step tutorials and end-to-end customer solutions.
-
-Quickstart is a small example application provided to help new users get started with MPLAB® Harmony Graphics Suite.
-Infotainment is a larger demonstration provided to help users create a production-like solutions.
-
-If you are new to MPLAB® Harmony Graphics Suite, and want to start developing applications now, you can start by going through the Quickstart Tutorials.
  
