@@ -7,11 +7,11 @@ Complete applications are part of each MPLAB Harmony distribution. Visit the [GF
 
 MPLAB Harmony v3 introduces examples and demonstrations that you can take advantage of to quickly get information about the suite and development kits. Customers are typically motivated and we encourage them to use these applications as a starting point. This document gives you an overview of the steps to quickly realize an application on the hardware architecture that is close to your final design.
 
-### QuickStart Supports
-* Best application practices
+### QuickStart Application Demonstrate
+* Preferred Harmony Practices
 * Example Board Support Package (BSP)
-* Pin Configuration
-* Peripheral and external device communication
+* Detailed Pin Configuration
+* Recommended Peripheral and external device communication
 
 # QuickStart Tutorials
 
