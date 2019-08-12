@@ -129,7 +129,7 @@ Because all MPLAB Harmony Graphics Suite tools are tightly integrated into the M
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20Harmony%20Design%20Flow.png)
 
-The Aria User Interface Library is optimized to utilize MPLAB Harmony Graphics Suite’s capabilities. It’s not a one-design-fits-all-processors library; it is focused solely on PIC32 or SAM devices. This library can take full advantage of PIC32 or SAM device features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller, when these features are available in the target processor.
+The graphics library is optimized to utilize MPLAB Harmony Graphics Suite’s capabilities. It’s not a one-design-fits-all-processors library; it is focused solely on PIC32 or SAM devices. This library can take full advantage of PIC32 or SAM device features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller, when these features are available in the target processor.
 The available graphics application examples provide optimized graphic designs that wring the maximum graphics performance out of each target processor. The Advanced Topics section in the documentation discusses additional performance-enhancing techniques, such as “Draw Pipeline Options” and “Improving Touch Performance with Phantom Buttons.”
 
 ### It's Free
@@ -145,7 +145,7 @@ MPLAB Harmony Graphics Suite (MHGS) can be broken down into two parts: the devel
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
 
 During graphics development, MHGS is launched from MPLAB Harmony Configurator (MHC). MHC supports the basic setup of the application’s code, including system clock setup, selection and configuration of drivers and display setup. MHGS supports the design of the application’s graphics, including font, string, and image management. The setup of color schemes and widgets is also supported by MHGS.
-To design a GUI, use the drag-and-drop interface in the GUI Editor and MHGS configures all the code needed to initialize, configure, and manage an Aria Interface Library context. Then MHC can generate the code.
+To design a GUI, use the drag-and-drop interface in the GUI Editor and MHGS configures all the code needed to initialize, configure, and manage a context. Then MHC can generate the code.
 
 MHGC tools include:
 * **GUI editor** – Enables drag-and-drop capability to visualize the design, select the drawing priority and establish parent/child relationships so that objects or widgets can be grouped as desired
@@ -157,11 +157,11 @@ MHGC tools include:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20App%20Code%20Architecture.png)
 
-**Aria User Interface Library** – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of widgets or user interface elements. These consist of things like buttons, checkboxes, images, etc. This library also handles user interaction events for things like touch actions.
+**Graphics Library** – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of widgets or user interface elements. These consist of things like buttons, checkboxes, images, etc. This library also handles user interaction events for things like touch actions.
 
 **Graphics Utilities Library** – This library is primarily responsible for managing and decoding assets such as images, fonts and strings. It provides the means for interacting with asset data, complex data decoding, data decompression and string asset look up. It also abstractly handles accessing external memory sources during asset decoding.
 
-**Hardware Abstraction Layer (HAL)** – The HAL provides a standard software interface between the Aria User Interface Library and graphics hardware, like display drivers and Graphics Processing Unit (GPU). The HAL supports graphics buffer management, the graphics render pipeline and graphics primitive algorithms.
+**Hardware Abstraction Layer (HAL)** – The HAL provides a standard software interface between the graphics libary and graphics hardware, like display drivers and Graphics Processing Unit (GPU). The HAL supports graphics buffer management, the graphics render pipeline and graphics primitive algorithms.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20Aria%20Lib%20vs%203rd%20Party%20for%20HAL.png)
 
