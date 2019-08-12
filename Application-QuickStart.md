@@ -7,13 +7,13 @@ Complete applications are part of each MPLAB Harmony distribution. Visit the [GF
 
 MPLAB Harmony v3 introduces examples and demonstrations that you can take advantage of to quickly get information about the suite and development kits. Customers are typically motivated and we encourage them to use these applications as a starting point. This document gives you an overview of the steps to quickly realize an application on the hardware architecture that is close to your final design.
 
-### Quickstart supports
+### QuickStart supports
 * Best application practices
 * Board Support Package
 * Pin Configuration
 * Peripheral and device examples 
 
-# Quickstart Tutorials
+# QuickStart Tutorials
 
-* [Quickstart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
+* [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
 
