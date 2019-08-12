@@ -14,7 +14,7 @@ The instructions in this tutorial assume that you have already installed followi
 
 The instructions also assume that you have acquired following hardware:
 
-* [SAM E70 Xplained Ultra board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
+* [SAM C21N Xplained Ultra board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/ATSAMC21N-XPRO) 
 * [High-Performance 4.3" WQVGA Display Module](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) 
 * [MPLAB® ICD4 In-Circuit Debugger](https://www.microchip.com/Developmenttools/ProductDetails/DV164045)
 * [ICD4/PICKit Adapter Board](https://www.microchip.com/DevelopmentTools/ProductDetails/AC102015)
@@ -31,24 +31,21 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 
 ## Configure Hardware
 
-SAM E70 Xplained Ultra board configuration depends on which programming option chosen. There are two programming options:
-1.  Programming using the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. 
-2. Programming using the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). 
+The final setup should be: 
 
-The image below shows both the EDBG and the ICD4 connection options:
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_c21_final_setup.png)
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Setup.png)
- 
-### Configure the 4.3” WQVGA Display 
-* Disconnect the ribbon cable that connects the display to the interposer board.
+**Set** the IM switches on the maXTouch Xplained Pro Display to IM[2:0] = 111b. 
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Bottom%20of%20WQVGA%20Display.png)
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_c21_switch.png)
 
-* Release the ribbon cable from the interposer board. 
-* Release the black clamp on the E70’s J2 connector and turn the display over. 
-* Insert the ribbon cable into J2 and close the clamp.
+**Connect** the Cable to the XPRO EXTENSION HEADER on the maXTouch Xplained Pro Display. 
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Connecting%20Ribbon%20Cable.png)
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_c21_extension.png)
+
+Connect the other end of the cable to the EXT1 header on the SAM C21 Xplained Pro board. 
+
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_c21_ext1.png)
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
 
@@ -81,20 +78,20 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 3. **Project Settings.**  
 * **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
-* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
+* Set **Folder:** field to `sam_c21n`. This will be the name of the MPLAB X project folder configured for SAM E70. 
 * Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.PNG)
 
 4. **Configuration Settings.** 
-* Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
+* Set **Name:** field to `sam_c21n`. This will create a sam_c21n0 folder for configuration settings.
 * Select for **Device Family:** drop down, `ATSAM`. 
-* Select for **Device Filter:** `same70`. 
-* Select for **Target Device:** drop down, `ATSAME70Q21B`. 
+* Select for **Device Filter:** `samc21n`. 
+* Select for **Target Device:** drop down, `ATSAMC21N18A`. 
 * Click **Finish**.
 
-![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `ATSAMA5D21` is required for this tutorial.
+![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `ATSAMC21N18A` is required for this tutorial.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.PNG)
 
@@ -119,7 +116,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 6. **Available Components BSP.**  
 * Expand **Board Support Packages (BSPs)**. 
-* Double-click **SAM E70 Xplained Ultra BSP** component.
+* Double-click **SAM C21N Xplained Pro BSP** component.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components1.PNG)
 
@@ -127,7 +124,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 7. **Available Components Template.** 
 * Expand **Graphics/Templates**. 
-* Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
+* Double-click the **Aria Graphics w/ Xplained Pro Display** template component. 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components2.PNG)
 
