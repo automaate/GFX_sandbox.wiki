@@ -5,21 +5,15 @@ The finished applications are part of MPLAB Harmony distributions. Visit the [GF
 
 # Description
 
-MPLAB Harmony v3 introduces new features and APIs that you can take advantage of in your apps, as well as new Harmony configuration changes. Customers are typically motivated to create a new application. This document gives you an overview of the steps to quickly realize an application on the hardware architecture that is close to your final design.
+MPLAB Harmony v3 introduces examples and demonstrations that you can take advantage of to quickly get information about the suite and development kits. Customers are typically motivated to use these applications as examples. This document gives you an overview of the steps to quickly realize an application on the hardware architecture that is close to your final design.
 
-an existing MPLAB Harmony app on the new version of the framework. To target a new application on the frame see [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start).
-
-If you created your app using an earlier version of the MPLAB Harmony Graphics Suite, you can upgrade to the latest version MPLAB Harmony Graphics Suite.
-
-Migration supports
-* New technology adoption
-* Better Device Support
-* Faster Development
-* Improved Runtime Performance
-
-Note: some changes in the MPLAB Harmony Graphics Suite require changes to your code. 
+Quickstart supports
+* Best application practices
+* Board Support Package
+* Pin Configuration
+* Peripheral and device examples 
 
 # Quickstart Tutorials
 
-* [Migrate aria_quickstart v2.6 pic32mz_ef_sk_meb2 => v3.0](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start-Guide)
+* [Quickstart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start-Guide)
 
