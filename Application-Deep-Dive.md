@@ -21,7 +21,7 @@ Deep Dive Covers
 
 # Deep Dive Tutorials
 
-* [Deep-Dive on SAME70 Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart----SAME70-Xplained-Pro-Evaluation-Kit)
+* [Deep-Dive on SAME70 Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/Deep-Dive-on-SAM-E70-Xplained-Pro-Evaluation-Kit)
 
 
 ## Next Steps
