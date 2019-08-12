@@ -9,9 +9,9 @@ MPLAB Harmony v3 introduces examples and demonstrations that you can take advant
 
 ### QuickStart Supports
 * Best application practices
-* Board Support Package
+* Example Board Support Package (BSP)
 * Pin Configuration
-* Peripheral and device examples 
+* Peripheral and external device communication
 
 # QuickStart Tutorials
 
