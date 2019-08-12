@@ -197,9 +197,14 @@ The aria_weather_forecast Demonstration provides a practical single-layered, sin
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_weather_forecast%20screen.png)
 
-### Next Step Guides
-Here are some recommendations for what to do next:
-   *   Learn how to create a quick MPLAB Harmony 3 graphics application [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start)
-   *   Learn how to create a application from the ground up [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
-   *   Learn how to migrate an application from an earlier version of MPLAB Harmony. [Migration](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04)
-   *   Learn how about the frequently asked questions. [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
+
+## Next Steps
+
+If you are new to MPLAB® Harmony, you should probably start with a MPLAB® Harmony tutorial.
+
+MPLAB® Harmony Tutorial
+* [Getting Started with MPLAB® Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
+* [MPLAB® Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
+* [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
+
+If you are new to MPLAB® Harmony Graphics Suite, and want to start developing applications now, you can start by going through the [Creating a New Graphics Application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application).
