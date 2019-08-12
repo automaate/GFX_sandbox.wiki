@@ -1,11 +1,11 @@
 # Summary
 A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly using Harmony 3. These documents cover quickstart application on Microchip development kits.
 
-The finished applications are part of MPLAB Harmony distributions. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [GFX Apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
+Complete applications are part of MPLAB Harmony distributions. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [GFX Apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
 # Description
 
-MPLAB Harmony v3 introduces examples and demonstrations that you can take advantage of to quickly get information about the suite and development kits. Customers are typically motivated to use these applications as examples. This document gives you an overview of the steps to quickly realize an application on the hardware architecture that is close to your final design.
+MPLAB Harmony v3 introduces examples and demonstrations that you can take advantage of to quickly get information about the suite and development kits. Customers are typically motivated and we encourage them to use these applications as a starting point. This document gives you an overview of the steps to quickly realize an application on the hardware architecture that is close to your final design.
 
 Quickstart supports
 * Best application practices
