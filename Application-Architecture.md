@@ -29,10 +29,10 @@ The applications target a specific development kit. Each exampleis meant to illu
 
 ## Application Overview
 
-MPLAB® Harmony Graphics Suite applications are made up of 3 parts.  An understanding of an applications will helpful for accomplishing your tasks throughout the whole application development life-cycle, from creating a project to deploying the application to the target platforms.
+MPLAB® Harmony Graphics Suite applications are made up of 3 parts.  An understanding of the components of an application is helpful for accomplishing your tasks throughout the whole application development life-cycle, from creating a project to deploying the application to the target platforms.
 
 ### Architecture of the Application
-The architecture of an application is illustrated using a block diagram. The diagram help users understand how the application is organized and communicates the overall structure of the application and relationships between components. It is the first stage of the application design based on the hardware on which the application will run. In the application document the application architecture is illustrated using an image. The following image illustrates the data flow of an application using the graphics software library harmony library, hardware drivers, framebuffer, hardware peripherals, and external hardware.
+The architecture of an application is illustrated using a block diagram. The diagram help users understand how the application is organized and communicates its overall structure and relationships between its components. It is the first stage of the application design based on hardware on which the application will run. In the application document the application architecture is illustrated using an image. The following image illustrates the data flow of an application using the graphics software library harmony library, hardware drivers, framebuffer, hardware peripherals, and external hardware.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/glcd_rgba8888_mxt_mzda_intddr_sk.PNG)
 
