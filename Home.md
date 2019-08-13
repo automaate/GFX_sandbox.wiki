@@ -1,8 +1,7 @@
 # **MPLAB® Harmony Graphics Suite**
-This wiki provides a brief overview of MPLAB® Harmony Graphics Suite (MHGS).
-***
-## Introduction
-MPLAB® Harmony Graphics Suite is an extension of the MPLAB® ecosystem for creating embedded graphic firmware solutions. MHGS applications run on all of our scalable portfolio of 32-bit MCUs providing the flexibility to create differentiated designs across a wide variety of use cases. Find the [supported platforms](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) which include PIC32 and SAM family of devices.
+
+## Summary
+MPLAB® Harmony Graphics Suite is an extension of the MPLAB® ecosystem for creating embedded graphic firmware solutions on Microchip 32-bit microcontroller and microprocessor products. Find the [supported platforms](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) which include PIC32 and SAM family of devices.
 
 ## License
 
@@ -93,6 +92,16 @@ MPLAB® Harmony Graphics Suite Configurator tool contains the following code con
 * gfx_driver_def.c – This file contains generated definitions for enabled graphics drivers.
 * gfx_processor_def.c – This file contains generated definitions for enabled graphics processors.
 * gfx_assets.h/c – These files contain generated asset data.
+
+</p>
+</details>
+
+<details><summary>Example Applications</summary>
+<p>
+
+MPLAB Harmony Graphics Suite comes with a set of examples that exercises both MHGS software and Microchip development kit hardware. The apps are meant to be either a quickstart solution, demonstration of features, best practices, or signature UI illustration. These apps provide functionality that customers can use immediately in their solutions.
+
+Apps included in a release have no special status other than to run on Microchip family of MCUs and MPUs. So a third-party app from other graphics toolkits may also be provided.
 
 </p>
 </details>
