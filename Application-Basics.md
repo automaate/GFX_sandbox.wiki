@@ -10,23 +10,9 @@ MPLAB Harmony Graphics Suite application is designed to run on many Microchip 32
 
 To facilitate your effort toward your design goals, MHGS provides a dynamic app framework in which you can create configuration-specific app content (such as device setting, display configuration, assets, and UI layout) in static resources MPLAB X current device configuration.  MHGS then loads the appropriate generated resources dynamicaly generates specific app code to program your devic, optimized for your user experience.
 
-
-MPLAB Harmony v3 introduces new features and APIs that you can take advantage of in your apps, as well as new Harmony configuration changes. Customers are typically motivated to take advantage of functionality that is new. This document gives you an overview of the steps to migrate an existing MPLAB Harmony app on the new version of the framework. To target a new application on the frame see [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start).
-
-If you created your app using an earlier version of the MPLAB Harmony Graphics Suite, you can upgrade to the latest version MPLAB Harmony Graphics Suite.
-
-Migration supports
-* New technology adoption
-* Better Device Support
-* Faster Development
-* Improved Runtime Performance
-
-Note: some changes in the MPLAB Harmony Graphics Suite require changes to your code. 
-
 # Graphics Tutorials
 
-* [What is MPLAB Harmony Graphics? aria_quickstart v2.6 pic32mz_ef_sk_meb2 => v3.0](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
-* [
+* [What is MPLAB Harmony Graphics?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 
 
 
