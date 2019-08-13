@@ -4,7 +4,7 @@ This topic covers key programmable elements found in a MPLAB Harmony Graphics Su
 ## Description
 If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
 
-<details><summary><b> Essentials?</b></summary>
+<details><summary> <b> Essentials? </b> </summary>
 <p>
 
 * **Pixel**: A pixel is a physical point in a raster image, or the smallest addressable element in an all-points addressable display device. The number of Pixels Per Inch (PPI) is a metric for how finely the image is displayed.
@@ -39,7 +39,7 @@ If you are new to designing or development embedded graphics, this guide provide
 
 Here is an example Display Hardware Block Diagram:
 
-<details><summary>Why Graphics? </summary>
+<details><summary><b>Why Graphics? </b> </summary>
 <p>
 
 ## Why Graphics?
@@ -74,7 +74,7 @@ Several trends in today’s user interface designs can help keep a GUI design mo
 </details>
 
 
-<details><summary>Why use MPLAB Harmony Graphics? </summary>
+<details><summary><b>Why use MPLAB Harmony Graphics? </b></summary>
 <p>
 
 ## Why use MPLAB Harmony Graphics?
@@ -155,7 +155,7 @@ There are no upfront costs and MPLAB Harmony Graphics Suite is royalty-free for 
 </details>
 
 
-<details><summary>How Does MPLAB Harmony Graphics Work? </summary>
+<details><summary><b>How Does MPLAB Harmony Graphics Work?</b> </summary>
 <p>
 
 ### How Does MPLAB Harmony Graphics Work?
@@ -198,7 +198,7 @@ Touch Driver – Supports capacitive or resistive touch interface on the display
 </p>
 </details>
 
-<details><summary>How Does MPLAB Harmony Graphics Work? </summary>
+<details><summary><b>Example Graphics Projects </b> </summary>
 <p>
 ### Example Graphics Projects
 Example projects showing MPLAB Harmony Graphics Suite in action.
