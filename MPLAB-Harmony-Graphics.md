@@ -24,10 +24,105 @@ Applications are built using MPLAB Harmony Graphics Suite which provides 2D rast
 * Full source code available in public release of MPLAB® Harmony
 * Works with free version of XC32 compiler
 
-## Tutorials
+## Definitions
 
-* [Legato graphics library?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
-* [Display Drivers](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
-* [Color Modes](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
-* [MPLAB Harmony Graphic Suite dynamic drivers](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
-* [MPLAB Harmony Graphic Suite configurator](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+
+
+<details><summary>Harmony Composer</summary><blockquote>
+<p>
+
+<details><summary> Screen Designer </summary><blockquote>
+
+~~~
+a
+b
+c
+~~~
+</blockquote></details>
+<details><summary> Display Manager</summary><blockquote>
+
+a
+b
+c
+</blockquote></details>
+
+<details><summary> String Table</summary><blockquote>
+
+a
+b
+c
+</blockquote></details>
+
+<details><summary> Font and Image Asset Management </summary><blockquote>
+
+a
+b
+c
+</blockquote></details>
+
+<details><summary> Heap Manager (RAM) </summary><blockquote>
+
+a
+b
+c
+</blockquote></details>
+
+</p>
+</blockquote></details>
+
+<details><summary>Graphics library</summary>
+<p>
+
+-- definition --
+
+</p>
+</details>
+
+<details><summary>Graphics Utilities</summary>
+<p>
+
+-- definition --
+
+</p>
+</details>
+
+<details><summary>Hardware Abstraction</summary>
+<p>
+
+-- definition --
+
+</p>
+</details>
+
+<details><summary>Graphics Controller </summary>
+<p>
+
+-- definition --
+
+</p>
+</details>
+
+<details><summary>Graphics Accelerator</summary>
+<p>
+
+-- definition --
+
+</p>
+</details>
+
+<details><summary>RTOS Application</summary>
+<p>
+
+-- definition --
+
+</p>
+</details>
+
+<details><summary>Touch Support Application</summary>
+<p>
+
+-- definition --
+
+</p>
+</details>
+
