@@ -1,6 +1,6 @@
 
 # Summary
-MPLAB Harmony Graphics Suite applications are designed to run on the industry’s broadest and most innovative 32-bit Microcontroller (MCU) portfolio. A basic understanding of MHGS is helpful when building a graphics application.
+MPLAB Harmony Graphics Suite applications are designed to run on the industry’s broadest and most innovative 32-bit Microcontroller (MCU) portfolio. A basic understanding of MHGS is helpful when setting graphics application expectations.
 
 The applications are part of MPLAB Harmony distributions. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [GFX Apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
@@ -23,9 +23,10 @@ Migration supports
 
 Note: some changes in the MPLAB Harmony Graphics Suite require changes to your code. 
 
-# Migration Tutorials
+# Graphics Tutorials
 
-* [Migrate aria_quickstart v2.6 pic32mz_ef_sk_meb2 => v3.0](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
+* [What is MPLAB Harmony Graphics? aria_quickstart v2.6 pic32mz_ef_sk_meb2 => v3.0](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
+* [
 
 
 
