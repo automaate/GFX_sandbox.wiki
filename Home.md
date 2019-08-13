@@ -107,7 +107,7 @@ Apps included in a release have no special status other than to run on Microchip
 </details>
 
 
-# Graphic Suite Tutorials
+## Graphic Suite Tutorials
 
 * [What is MPLAB Harmony Graphics?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 
