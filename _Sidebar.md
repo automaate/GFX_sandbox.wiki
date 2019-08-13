@@ -1,5 +1,6 @@
 * Application Guides
    *   [Essentials](https://github.com/automaate/GFX_sandbox/wiki/Application-Essentials)
+   *   [Basics](https://github.com/automaate/GFX_sandbox/wiki/Application-Basics)
    *   [Architecture](https://github.com/automaate/GFX_sandbox/wiki/Application-Architecture)
    *   [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-QuickStart)
    *   [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
