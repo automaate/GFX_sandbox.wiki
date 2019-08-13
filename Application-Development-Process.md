@@ -7,7 +7,7 @@ MPLAB Harmony Graphics Suite application development is an iterative process. A 
 
 # Graphics Tutorials
 
-* [What is MPLAB Harmony Graphics?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [Demonstration Details](https://github.com/automaate/GFX_sandbox/wiki/Application-Components)
 * [UI Design with MHGC](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
 * [Display Configuration with Display Manager](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
 * [Code Generation with MHC](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
