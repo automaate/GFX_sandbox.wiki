@@ -112,6 +112,7 @@ Apps included in a release have no special status other than to run on Microchip
 * [What is MPLAB Harmony Graphics?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 
 
+
 ### Next Steps
 
 If you are new to MPLAB® Harmony, you should probably start with these tutorials.
