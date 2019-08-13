@@ -3,6 +3,7 @@ MPLAB Harmony Graphics Suite application development is an iterative process. A 
 
 # Description
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/iterative.png)
 
 MPLAB Harmony Graphics Suite application is designed to run on many Microchip 32-bit MCU and MPU devices, from low-level to mid-level performance PIC32MK to high performance SAM A592. The range of devices provides a rich capability opportunity for applications. In order for your UI goals to be met, a understanding of MHGS feature and the device capability is needed to provide a obtainable user interface.  
 
