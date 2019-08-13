@@ -4,7 +4,7 @@ This topic covers key programmable elements found in a MPLAB Harmony Graphics Su
 ## Description
 If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
 
-<details><summary> <b> Essentials? </b> </summary>
+<details><summary> <b>Essentials? </b> </summary>
 <p>
 
 * **Pixel**: A pixel is a physical point in a raster image, or the smallest addressable element in an all-points addressable display device. The number of Pixels Per Inch (PPI) is a metric for how finely the image is displayed.
