@@ -24,4 +24,10 @@ Applications are built using MPLAB Harmony Graphics Suite which provides 2D rast
 * Full source code available in public release of MPLAB® Harmony
 * Works with free version of XC32 compiler
 
+## Tutorials
 
+* [Legato graphics library?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [Display Drivers](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [Color Modes](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [MPLAB Harmony Graphic Suite dynamic drivers](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [MPLAB Harmony Graphic Suite configurator](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
