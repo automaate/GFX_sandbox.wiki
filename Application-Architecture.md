@@ -12,7 +12,7 @@ MPLAB® Harmony Graphics Suite includes a set of examples and demonstrations tha
 
 You can run the applications on Microchip development kit hardware. Each application has a special set of documentation communicating its architecture, configuration needs, building requirements, and running instructions. In addition, each documentation contains illustrations to best help understanding.
 
-The applications target a specific development kit. Each exampleis meant to illustrate how best to use MPLAB® Harmony Graphics Suite to do some particular task on that development kit, but for completeness the application will often use features from the suite that are generic across other development kits as well.
+The applications target a specific development kit. Each example is meant to illustrate how best to use MPLAB® Harmony Graphics Suite to do some particular task on that development kit, but for completeness the application will often use features from the suite that are generic across other development kits as well.
 
 ## Applications Naming Example
 
@@ -29,7 +29,12 @@ The applications target a specific development kit. Each exampleis meant to illu
 
 ## Application Overview
 
-MPLAB® Harmony Graphics Suite applications are made up of 3 parts.  An understanding of the components of an application is helpful for accomplishing your tasks throughout the whole application development life-cycle, from creating a project to deploying the application to the target platforms.
+Each MPLAB® Harmony Graphics Suite application are made up of 3 distinct phases listed below.  An understanding of the components of an application is helpful for accomplishing your future design tasks throughout the whole application development life-cycle, from creating a project to deploying the application to the target platforms.
+
+1. Architecture
+2. Configuration
+3. Generating and Building
+4. Hardware Setup
 
 ### Architecture of the Application
 The architecture of an application is illustrated using a block diagram. The diagram help users understand how the application is organized and communicates its overall structure and relationships between its components. It is the first stage of the application design based on hardware on which the application will run. In the application document the application architecture is illustrated using an image. The following image illustrates the data flow of an application using the graphics software library harmony library, hardware drivers, framebuffer, hardware peripherals, and external hardware.
