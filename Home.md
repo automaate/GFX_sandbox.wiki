@@ -112,7 +112,7 @@ Apps included in a release have no special status other than to run on Microchip
 * [What is MPLAB Harmony graphics?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 * [MPLAB Harmony Graphic Suite designer](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 * [MPLAB Harmony Graphic Suite graphics library](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
-* [MPLAB Harmony Graphic Suite driver manager](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [MPLAB Harmony Graphic Suite dynamic drivers](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 * [MPLAB Harmony Graphic Suite configurator](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 
 ### Next Steps
