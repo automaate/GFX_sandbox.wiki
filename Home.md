@@ -6,13 +6,13 @@ MPLAB® Harmony Graphics Suite is an extension of the MPLAB® ecosystem for crea
 
 ## License
 
-MPLAB® Harmony Graphics Suite is available for free. For information on what is included within a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read [Release Notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
+MPLAB® Harmony Graphics Suite is available for free. For information on what is included within a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
 ## Development Environment
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/graphics_suite.png)
 
-MPLAB® Harmony Graphics Suite is not just a User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market. It contains a Graphics Library written in C language, MPLAB Harmony Drivers and Hardware abstraction code, a Graphical User Interface (GUI) Designer, and a application Configurator. The suite produces code that run on Microchip PIC32 PIC and SAM devices.
+MPLAB® Harmony Graphics Suite is not just a User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market. It contains a graphics library written in C language, MPLAB Harmony drivers and hardware abstraction code, a Graphical User Interface (GUI) designer, and a application configurator. The suite produces efficient code that runs on Microchip PIC32 PIC and SAM devices.
 
 ### Features
 
