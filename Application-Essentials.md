@@ -37,8 +37,6 @@ If you are new to designing or development embedded graphics, this guide provide
 </p>
 </details>
 
-Here is an example Display Hardware Block Diagram:
-
 <details><summary><b>Why Graphics? </b> </summary>
 <p>
 
