@@ -11,8 +11,7 @@ To facilitate your effort toward your design goals, MHGS provides a dynamic app 
 # Graphics Tutorials
 
 * [What is MPLAB Harmony Graphics?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
-* [Graphics with Legato graphics library](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
-* [](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [Graphics with Legato graphics library](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
 
 
 
