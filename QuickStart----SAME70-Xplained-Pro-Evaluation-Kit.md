@@ -63,7 +63,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 * In Projects window, Click **32-bit MPLAB Harmony Project**
 * Click **Next**. 
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog.PNG)
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
@@ -74,7 +74,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.PNG)
 
 3. **Project Settings.**  
 * The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
@@ -82,7 +82,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 * Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.PNG)
 
 4. **Configuration Settings.** 
 * Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
@@ -93,40 +93,40 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.PNG)
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
 
 5. **Configuration Database Setup.** 
 * Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
 * Deselect all other packages.
 * Click **Launch**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_config_db_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_config_db_setup.PNG)
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
 
 * **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph1.PNG)
 
 6. **Available Components BSP.**  
 * Expand **Board Support Packages (BSPs)**. 
 * Double-click **SAM E70 Xplained Ultra BSP** component.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components1.PNG)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph2.PNG)
 
 7. **Available Components Template.** 
 * Expand **Graphics/Templates**. 
 * Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components2.PNG)
 
 * Several dialogs will be displayed during the process. When prompted to:
    * "...activate these components?", select Yes. 
@@ -135,7 +135,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 * **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph3.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph3.PNG)
 
 8. Launch the **Graphics Composer** from the MHC/Tools Menu:
 
@@ -157,11 +157,11 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 * Select `RGB_565` 
 * Click **NEXT**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.PNG)
 
 10. For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.PNG)
 
 11. For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
 
@@ -177,7 +177,7 @@ The MHGC window will display the following image:
 
 Save the project’s configuration. Enter for **File name:** `sam_e70`.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_save_database.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_save_database.PNG)
 
 Select `USER_ALL` as the Merge Strategy : 
 
