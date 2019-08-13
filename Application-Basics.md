@@ -1,6 +1,6 @@
 
 # Summary
-MPLAB Harmony Graphics Suite applications are designed to run on the industry’s broadest and most innovative 32-bit Microcontroller (MCU) portfolio. A basic understanding of MHGS is helpful when setting expectations for your graphics application.
+MPLAB Harmony Graphics Suite applications are designed to run on the industry’s broadest and most innovative 32-bit Microcontroller (MCU) portfolio from Microchip. A basic understanding of MHGS is helpful when setting expectations for your graphics application.
 
 # Description
 
@@ -11,6 +11,8 @@ To facilitate your effort toward your design goals, MHGS provides a dynamic app 
 # Graphics Tutorials
 
 * [What is MPLAB Harmony Graphics?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [Graphics with Legato graphics library](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 
 
 
