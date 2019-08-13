@@ -110,7 +110,7 @@ Apps included in a release have no special status other than to run on Microchip
 ## Graphic Suite Tutorials
 
 * [What is MPLAB Harmony graphics?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
-* [Using the designer](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [Designing an event with Composer](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 * [Layers with graphics library](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 * [Creating your own display drivers](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 * [Tuning with configurator](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
