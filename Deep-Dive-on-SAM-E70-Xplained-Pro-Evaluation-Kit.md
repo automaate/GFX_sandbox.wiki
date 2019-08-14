@@ -105,3 +105,41 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 * Click **Launch**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_config_db_setup.PNG)
+
+When Launch is complete, the Project Graph will display the following default components:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_default_pg.png)
+
+6. **Harmony Core Setup** 
+
+Because this is a Harmony based application, you will need to use the Harmony Core Service Component. Under Available Components, **expand** Harmony and **click** Core. When prompted to activate FreeRTOS, **click** No.
+
+7. **GFX Core Setup** 
+
+Because this is a GFX enabled application, you will need to use the GFX Core Component. Under Available Components, **expand** Graphics and **click** GFX Core.
+
+GFX Core requires a display driver. Under Available Components, **expand** Graphics/Driver and **click** LCC. When displayed, right click the Display Driver red diamond icon. Using Satisfiers, **select** LCC.
+
+GFX Core requires a graphics library. Under Available Components, **expand** Graphics/Middleware and **click** Aria. When displayed, right click the Display Driver red diamond icon. Using Satisfiers, **select** GFX Core.
+
+8. **LCC Setup** 
+
+Because LCC display driver send data to the display module, you will need to setup communications viathe static memory controller (SMC). Under Available Components, **expand** Peripherals and **double click** SMC. When displayed, right click the SMC_CS red diamond icon. Using Satisfiers, **select** SMC.
+
+When GFX Core and LCC setup is complete, the Project Graph will display the following components and connectors:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_gfx_core_pg.png)
+
+9. **MaXTouch Setup** 
+
+
+This is a touch enabled application. You will need to use the MaXTouch Controller. Under Available Components, **expand** Input/Touch and **double click** MaXTouch Controller. MaXTouch component will need an I2C driver, and the I2C driver will need the TWIHSO peripheral. Setup the Satisfiers for each.
+
+Let the Aria Graphics Library know that events are enabled. In the Project Graph, **select** Aria Component, under its Configuration options, under Code Generator Options, select "Enable Input Event Interface"
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_events_pg.png)
+
+When MaXTouch setup is complete, the Project Graph will display the following components and connectors:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_final_pg.png)
+
