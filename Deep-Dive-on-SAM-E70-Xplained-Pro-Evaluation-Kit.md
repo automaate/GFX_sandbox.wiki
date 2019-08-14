@@ -132,7 +132,6 @@ When GFX Core and LCC setup is complete, the Project Graph will display the foll
 
 9. **MaXTouch Setup** 
 
-
 This is a touch enabled application. You will need to use the MaXTouch Controller. Under Available Components, **expand** Input/Touch and **double click** MaXTouch Controller. MaXTouch component will need an I2C driver, and the I2C driver will need the TWIHSO peripheral. Setup the Satisfiers for each.
 
 Let the Aria Graphics Library know that events are enabled. In the Project Graph, **select** Aria Component, under its Configuration options, under Code Generator Options, select "Enable Input Event Interface"
@@ -142,4 +141,23 @@ Let the Aria Graphics Library know that events are enabled. In the Project Graph
 When MaXTouch setup is complete, the Project Graph will display the following components and connectors:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_final_pg.png)
+
+10. **Pin Settings** 
+
+Using the SAM E70 schematic, the following PINs are required for successful hardware communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler error will display the name expected.
+
+ ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_schematic.png)
+
+The final pin settings are as follows:
+
+ ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_twi.png)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_ice.png)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_touch_pins.png)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_display_pins.png)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_rgb_pins.png)
+
 
