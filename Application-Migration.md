@@ -10,7 +10,7 @@ MPLAB Harmony v3 introduces new features and APIs that you can take advantage of
 
 If you created your app using an earlier version of the MPLAB Harmony Graphics Suite, you can upgrade to the latest version MPLAB Harmony Graphics Suite.
 
-Migration Benefits
+### Migration Benefits
 * New technology adoption
 * Better Device Support
 * Faster Development
