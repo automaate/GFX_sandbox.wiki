@@ -30,12 +30,12 @@ The rest of this document introduces the following iterative steps:
 
 ## New Project or Configuration
 
-A MPLAB Harmony Graphics Suite application starts with the creation of a new Harmony 3 project using the MPLAB Harmony Project Wizard in MPLAB X or New Configuration in standalone. It provides an easy step by step method for establish your graphics application.
+The process of establishing an MPLAB Harmony Graphics Suite application starts with the creation of a new Harmony 3 project using the MPLAB Harmony Project Wizard in MPLAB X or New Configuration in standalone version of MHC. Both methods provide an easy step by step method for establish your graphics application. Once the configuration is created, the remaining steps below are iterative. They are performed until the application its expected goals.
 
 
 ## Configuration
 
-A MPLAB Harmony Graphics Suite application continues with configuration. A MPLAB Harmony application is made of functional software blocks. The MPLAB Harmony Configurator (MHC) tool provides a convenient GUI for selecting the software blocks. Each software block is inserted into the application project as C code written for specifically for the device selected for the project. It provides an easy drag-drop method for establish components for your graphics application. The application developer will select components and then configure them appropriately.
+The first iterative step is configuration. A MPLAB Harmony application is made of functional software blocks. The MPLAB Harmony Configurator (MHC) tool provides a convenient GUI for selecting the software blocks. Each software block is inserted into the application project as C code written for specifically for the device selected for the project. It provides an easy drag-drop method for establish components for your graphics application. The application developer will select components and then configure them appropriately.
 
 ## Display Managing
 
@@ -43,7 +43,7 @@ After configuration, application development process continues with display driv
 
 ## Code Generation
 
-Once satisfied, the project can be generated. This step creates compilable C-compliant code specific to your hardware and application specification. The step will display differences if the recommended code is different than your current code. The code can be compiled in MPLAB X or third-party IDE.
+Once configured and display is managed, the code can be generated. This step creates compile-able C-compliant code specific to your hardware and application specification. The step will display differences during generation if the recommended code is different than your current code. The code can be compiled in MPLAB X or third-party IDE.
 
 ## Next Steps
 
