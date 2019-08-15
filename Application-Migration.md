@@ -6,7 +6,7 @@ The applications are part of MPLAB Harmony distributions. Visit the [GFX](https:
 
 # Description
 
-MPLAB Harmony v3 introduces new features and APIs that you can take advantage of in your apps, as well as new Harmony configuration changes. Customers are typically motivated to take advantage of functionality that is new. This document gives you an overview of the steps to migrate an existing MPLAB Harmony app on the new version of the framework. To target a new application on the frame see [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-Quick-Start).
+MPLAB Harmony v3 introduces new features and APIs that you can take advantage of in your apps, as well as new Harmony configuration changes. Customers are typically motivated to take advantage of functionality that is new. This document gives you an overview of the steps to migrate an existing MPLAB Harmony app on the new version of the framework. To target a new application on the frame see [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-QuickStart).
 
 If you created your app using an earlier version of the MPLAB Harmony Graphics Suite, you can upgrade to the latest version MPLAB Harmony Graphics Suite.
 
