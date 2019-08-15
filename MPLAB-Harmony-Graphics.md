@@ -20,4 +20,5 @@ To start the MPLAB Harmony Graphics Composer:
 1. Start MHC from the MPLAB X IDE (v5.20 or higher) main menu, **click**
 _MHC>Tools>Graphics Composer_
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_launch_mhgc.png)
 
