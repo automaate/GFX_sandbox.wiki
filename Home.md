@@ -112,7 +112,7 @@ Apps included in a release have no special status other than to run on Microchip
 * [What is MPLAB Harmony graphics?](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 * [Getting started with composer](https://github.com/automaate/GFX_sandbox/wiki/MHGC-Composer)
 * [Getting started with graphics library](https://github.com/automaate/GFX_sandbox/wiki/MHGC-Graphics-Library)
-* [Getting started with display manager](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
+* [Getting started with display manager](https://github.com/automaate/GFX_sandbox/wiki/MHGC-Display-Manager)
 * [Getting started with configurator](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics)
 
 ### Next Steps
