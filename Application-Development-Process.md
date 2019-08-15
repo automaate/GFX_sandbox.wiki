@@ -5,9 +5,13 @@ MPLAB Harmony Graphics Suite application development is an iterative process. A 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/iterative.png)
 
+MPLAB Harmony Graphics Suite apps are development using MPLAB X, MHC, MHGC and C language. The MPLAB X or third-party build tools such as IAR compile your written and generated code. For MPLAB X built applications a project.X file is used to store all build information. For all applications, a harmony.prj and configuration.xml are used to store the application Harmony components and UI design.
+
+The rest of this document introduces the following tutorials:
+
 # Graphics Tutorials
 
-* [Demonstration Details](https://github.com/automaate/GFX_sandbox/wiki/Application-Components)
+* [Graphics Demonstration Explained](https://github.com/automaate/GFX_sandbox/wiki/Application-Components)
 * [UI Design with MHGC](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
 * [Display Configuration with Display Manager](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
 * [Code Generation with MHC](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
