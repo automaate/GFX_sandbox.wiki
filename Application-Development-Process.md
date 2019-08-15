@@ -1,5 +1,5 @@
 # Summary
-MPLAB Harmony Graphics Suite application development is an iterative process. A basic understanding of this process is helpful when using our released examples or building your own applications.
+MPLAB Harmony Graphics Suite application development is an iterative process. A basic understanding of this process is helpful when referencing our released examples or building your own applications.
 
 # Description
 
