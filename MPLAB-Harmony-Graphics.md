@@ -1,128 +1,23 @@
 
 # Summary
 
-MPLAB Harmony graphics is the development of graphical UI applications that are optimized to run on Microchip 32-bit devices.
+The MPLAB® Harmony Graphics Composer (MHGC) is a graphical user interface design tool for MPLAB Harmony Graphics Suite.
 
 # Description
 
-Applications are built using MPLAB Harmony Graphics Suite which provides 2D raster graphics. MPLAB Harmony Graphics Suite is the default software development framework for Microchip 32-bit device family. Its key differentiators are:
+The MPLAB® Harmony Graphics Composer (MHGC) is a graphical user interface design tool that is integrated as part of the MPLAB Harmony Configurator (MHC). This tool enables you to easily configure and visually design user interfaces for MPLAB Harmony Graphics Suite applications.
  
-## Tight Coupling to Hardware
-* Code generation into Harmony
-* Memory management of resources
-* Integrated touch service and events
-* Scalable across MIPS and Cortex, drivers and interfaces
+### The Graphics Composer supports:
 
-## Performance
-* Use of GPU Hardware Acceleration
-* Multi-layer designs using up to 32-bit color
-* Integrated access to Harmony features
-* Pre-rendering of images to memory
-
-## Cost
-* Royalty-free to use with PIC32 and SAM devices
-* Full source code available in public release of MPLAB® Harmony
-* Works with free version of XC32 compiler
-
-## Definitions
+* Importing image and font assets
+* Creating screens and schemes
+* Adding widgets to screens
+* Configuring properties
 
 
+To start the MPLAB Harmony Graphics Composer:
 
-<details><summary>Harmony Composer</summary><blockquote>
-<p>
+1. Start MHC from the MPLAB X IDE (v5.20 or higher) main menu, **click**
+_MHC>Tools>Graphics Composer_
 
-<details><summary> Screen Designer </summary><blockquote>
-
-~~~
-a
-b
-c
-~~~
-</blockquote></details>
-<details><summary> Display Manager</summary><blockquote>
-
-a
-b
-c
-</blockquote></details>
-
-<details><summary> String Table</summary><blockquote>
-
-a
-b
-c
-</blockquote></details>
-
-<details><summary> Font and Image Asset Management </summary><blockquote>
-
-a
-b
-c
-</blockquote></details>
-
-<details><summary> Heap Manager (RAM) </summary><blockquote>
-
-a
-b
-c
-</blockquote></details>
-
-</p>
-</blockquote></details>
-
-<details><summary>Graphics library</summary>
-<p>
-
--- definition --
-
-</p>
-</details>
-
-<details><summary>Graphics Utilities</summary>
-<p>
-
--- definition --
-
-</p>
-</details>
-
-<details><summary>Hardware Abstraction</summary>
-<p>
-
--- definition --
-
-</p>
-</details>
-
-<details><summary>Graphics Controller </summary>
-<p>
-
--- definition --
-
-</p>
-</details>
-
-<details><summary>Graphics Accelerator</summary>
-<p>
-
--- definition --
-
-</p>
-</details>
-
-<details><summary>RTOS Application</summary>
-<p>
-
--- definition --
-
-</p>
-</details>
-
-<details><summary>Touch Support Application</summary>
-<p>
-
--- definition --
-
-</p>
-</details>
 
