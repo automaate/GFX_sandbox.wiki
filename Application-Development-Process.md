@@ -5,9 +5,9 @@ MPLAB Harmony Graphics Suite application development is an iterative process. A 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/iterative.png)
 
-MPLAB Harmony Graphics Suite apps are development using MPLAB X, MHC, MHGC and C language. The MPLAB X or third-party build tools such as IAR compile your written and generated code. For MPLAB X built applications a project.X file is used to store all build information. For all applications, a harmony.prj and configuration.xml are used to store the application Harmony components and UI design.
+MPLAB Harmony Graphics Suite apps are developed using MPLAB Harmony Configurator. The configurator establishes a `harmony.prj` file for each application. The harmony.prj is used to store the PIC32 device name, dependent Harmony package information, as well as source to be used during compilation.
 
-The rest of this document introduces the following tutorials:
+MPLAB Harmony Configurator tool is available in two forms: Stand-Alone mode or via MPLAB X. Both modes will support the selection of the 32-bit MCU or MPU. 
 
 # Graphics Tutorials
 
@@ -18,6 +18,31 @@ The rest of this document introduces the following tutorials:
 * [Run-time Exceptions with Legato Graphics Library](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
 * [Run-time Exceptions with Display Driver](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
 * [Evaluation and Peformance](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
+
+The rest of this document introduces the following iterative steps:
+
+* New Project
+* Configuration
+* Composing
+* Display Managing
+* Generation
+
+## New Project or Configuration
+
+A MPLAB Harmony Graphics Suite application starts with the creation of a new Harmony 3 project using the MPLAB Harmony Project Wizard in MPLAB X or New Configuration in standalone. It provides an easy step by step method for establish your graphics application.
+
+
+## Configuration
+
+A MPLAB Harmony Graphics Suite application continues with configuration. A MPLAB Harmony application is made of functional software blocks. The MPLAB Harmony Configurator (MHC) tool provides a convenient GUI for selecting the software blocks. Each software block is inserted into the application project as C code written for specifically for the device selected for the project. It provides an easy drag-drop method for establish components for your graphics application. The application developer will select components and then configure them appropriately.
+
+## Display Managing
+
+After configuration, application development process continues with display driver creation. The MPLAB Harmony Configurator (MHC) contains a display driver creation and management tool to support the interface to a variety of industry displays. It provides everything needed to support the rendering of pixel on your display.
+
+## Code Generation
+
+Once satisfied, the project can be generated. This step creates compilable C-compliant code specific to your hardware and application specification. The step will display differences if the recommended code is different than your current code. The code can be compiled in MPLAB X or third-party IDE.
 
 ## Next Steps
 
