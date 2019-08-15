@@ -2,7 +2,7 @@
 # Summary
 A collection of application migration tutorials are provided with MPLAB Harmony Graphics Suite to help users move to Harmony 3. These documents cover migration from applications existing in earlier versions of released MPLAB Harmony applications its latest version.
 
-The applications are part of MPLAB Harmony distributions. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [GFX Apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
+The applications are part of MPLAB Harmony distributions. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [GFX Apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information on Harmony 3 applications.
 
 # Description
 
