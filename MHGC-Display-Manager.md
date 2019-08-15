@@ -11,3 +11,10 @@ The MPLAB® Harmony Graphics Composer (MHGC) display manager is a graphical user
 * Signal Timing
 * H-Sync Wave Forms
 * General Driver Settings
+
+To start the MPLAB Harmony Graphics Display Manager:
+
+1. Start MHC from the MPLAB X IDE (v5.20 or higher) main menu, **click**
+_MHC>Tools>Display Manager_
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_launch_display_manager.png)
