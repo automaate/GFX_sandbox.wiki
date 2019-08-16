@@ -1,11 +1,13 @@
 # Summary
-A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly using Harmony 3. These documents cover quickstart application on Microchip development kits.
-
-Complete applications are part of each MPLAB Harmony distribution. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [GFX Apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
+A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly.
 
 # Description
 
-MPLAB Harmony v3 introduces examples and demonstrations that you can take advantage of to quickly get information about the suite and development kits. Customers are typically motivated and we encourage them to use these applications as a starting point. This document gives you an overview of the steps to quickly realize an application on the hardware architecture that is close to your final design.
+A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly on [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards). These applications are helpful, users take advantage of them to quickly get information about the suite and development kits. 
+
+These quickstart tutorials are designed to use existing Board Support Packages (BSPs) and Graphics Template components. These components are scripts which auto-load into the project necessary Harmony components, make appropriate connections to other components, and configure static and run-time properties. With just a few clicks an application is available for use.
+
+Note: Complete applications are part of each MPLAB Harmony distribution. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [GFX Apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
 ### QuickStart Application Demonstrate
 * Preferred Harmony Practices
