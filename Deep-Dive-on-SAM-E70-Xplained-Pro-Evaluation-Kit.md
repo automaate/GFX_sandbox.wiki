@@ -161,3 +161,5 @@ The final pin settings are as follows:
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_rgb_pins.png)
 
 
+11. **Generate Compile** 
+
