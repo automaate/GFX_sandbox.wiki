@@ -93,7 +93,7 @@ Apps included in a release have no special status other than to run on Microchip
 
 ## Graphic Suite Tutorials
 
-* [Essentials?](https://github.com/automaate/GFX_sandbox/wiki/Application-Essentials)
+* [Getting started with Graphics](https://github.com/automaate/GFX_sandbox/wiki/Application-Essentials)
 * [Getting started with Configurator](https://github.com/automaate/GFX_sandbox/wiki/MHC-Configurator)
 * [Getting started with Composer](https://github.com/automaate/GFX_sandbox/wiki/MHGC-Composer)
 * [Getting started with Graphics Library](https://github.com/automaate/GFX_sandbox/wiki/MHGC-Graphics-Library)
