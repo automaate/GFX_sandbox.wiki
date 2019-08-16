@@ -25,7 +25,7 @@ Note: You can run the applications on [Microchip Development Kits](https://www.m
 
 ## Application Overview
 
-Each MPLAB® Harmony Graphics Suite application are made up of 3 distinct phases listed below.  An understanding of the components of an application is helpful for accomplishing your future design tasks throughout the whole application development life-cycle, from creating a project to deploying the application to the target platforms.
+Each MPLAB® Harmony Graphics Suite applications are made up of four distinct items listed below.  An understanding of the items of an application is helpful for accomplishing your future design tasks throughout the whole application development life-cycle, from creating a project to deploying the application to the target platforms.
 
 1. Architecture
 2. Configuration
@@ -33,17 +33,23 @@ Each MPLAB® Harmony Graphics Suite application are made up of 3 distinct phases
 4. Hardware Setup
 
 ### Architecture of the Application
-The architecture of an application is illustrated using a block diagram. The diagram help users understand how the application is organized and communicates its overall structure and relationships between its components. It is the first stage of the application design based on hardware on which the application will run. In the application document the application architecture is illustrated using an image. The following image illustrates the data flow of an application using the graphics software library harmony library, hardware drivers, framebuffer, hardware peripherals, and external hardware.
+The architecture of an application is illustrated using a block diagram. The diagram help users understand how the application is organized and communicates its overall structure and relationships between its major system blocks. It is the first stage of the application design based on the hardware on which the application will run. In the application documentation the application architecture is illustrated using an image. The following image is an example which illustrates the data flow of an application using the graphics software library harmony library, hardware drivers, framebuffer, hardware peripherals, and external hardware.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/glcd_rgba8888_mxt_mzda_intddr_sk.PNG)
 
 ### Configuring the Application
-The configuration of an application is illustrated using the Project Graph window. The Project Graph window contains the project graph diagram to show the Harmony components that are included in the application. Lines between components are drawn to satisfy components that depend on a capability that another component provides. Additional configuration can be performed here to satisfy application goals. Once configured, the application code for the configuration must be generated to produce the application and platform specific files necessary to run the solution. In the application document the application configuration is detailed. The following image illustrates the configuration of an application using the graphics software library harmony library, hardware drivers, framebuffer, hardware peripherals, and external hardware.
+The configuration of an application is illustrated using the Project Graph. The developer will use the Application Architecture block diagram to help assemble the project graph.
+
+The Project Graph window contains the project graph diagram to show the Harmony components that are included in the application. Lines between components are drawn to satisfy components that depend on a capability that another component provides. Additional configuration can be performed here to satisfy application goals. Once configured, the application code for the configuration must be generated to produce the application and platform specific files necessary to run the solution. 
+
+In the application document the application configuration is detailed. The following image is an example which illustrates the configuration of an application using the graphics software library harmony library, hardware drivers, framebuffer, hardware peripherals, and external hardware.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/glcd_rgba8888_mxt_mzda_intddr_sk_pj.PNG)
 
 ### Building the Application
-The building of an application depends on the development kit. MPLAB X is the most common build tool. Harmony application will also use [IAR Embedded Workbench](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)https://www.iar.com/iar-embedded-workbench/. In the application document the appropriate build requirements are detailed. The following table describes the build recipe for aria_showcase for PIC32MZ DA with Internal DDR Starter Kit, MEBII and PDA TM4301b Display:
+The building of an application will start with generating the code which is associated with the components displayed in the project graph window. Once generation is complete, the application can be built.
+
+MPLAB X is the most common build tool for Harmony. A Harmony application for MPU can also be built using  [IAR Embedded Workbench](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)https://www.iar.com/iar-embedded-workbench/. In the application document the appropriate build requirements are detailed. The following table describes the build recipe for aria_showcase which runs on PIC32MZ DA with Internal DDR Starter Kit, MEBII and PDA TM4301b Display:
 
 | Dev Kit | Build Tool | Project Name | Configuration |
 | --- | --- | --- | --- |
