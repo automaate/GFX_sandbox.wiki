@@ -55,7 +55,7 @@ The graphics library supports a Graphics Processor Unit (GPU) platforms. The gra
 <details><summary>Dynamic Drivers</summary>
 <p>
 
-MPLAB® Harmony Graphics Suite provides capability to create custom drivers for low-level hardware communication, API for display controller, GPU processor, touch screen controller, and camera controller communication through [graphics drivers](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The graphics drivers contains the following components:
+MPLAB® Harmony Graphics Suite provides capability to create custom drivers for low-level hardware communication. See: [graphics drivers](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The graphics drivers contains the following components:
 
 * Display Controller Driver
 MPLAB® Harmony Graphics Suite Drivers supports a wide range of displays, with a focus on LCDs. From QVGA to WVGA. It support multi-layer display controller, OLED, SPI, and parallel interfaces.
@@ -76,22 +76,6 @@ MPLAB® Harmony Graphics Suite Drivers provides support for single, two finger-t
 
 MPLAB® Harmony Graphics Suite supports the configuration and generation of the code from the designer, graphics library, and drivers through [graphics configurator](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). It produces custom code specific to the needs of a project. It provides a data setting environment to help bind modules, peripherals, widgets, memory, assets together into a final application for compilation.
 
-MPLAB® Harmony Graphics Suite Configurator tool contains the following code configuration and generation components:
-
-* libaria_harmony.h/c – These files provide the interface that binds libaria to the overall MPLAB Harmony framework. They contain the implementations for the standard state management, variable storage, and initialization and tasks functions. If the touch functionality is enabled then the touch bindings are also generated in libaria_harmony.c.
-
-* libaria_init.h/c - These files contain the main initialization functions for the library state and screens. The header file contains all predefined information for the library state including screen IDs, schemes, and widget pointers. The main initialization function initializes all schemes and screens, creates all screen objects, and sets the initial state of the library context. As each screen must be capable of being created at any time, each screen has a unique create function that can be called at any time by the library. The libaria_init.c file contains these create functions.
-
-* libaria_events.h/c – The event files contain the definitions and implementations of all enabled MHGC events. Each event implementation will contain all generated actions for that event.
-
-* libaria_macros.h/c – The macro files contain the definitions and implementations of all defined MHGC screen macros. A macro is similar to an event in that it can contain actions. However, it is meant to be called from an external source such as the main application.
-
-* libaria_config.h – This file contains configuration values for the library. These are controlled through settings defined in MHC.
-
-* gfx_display_def.c – This file contains generated definitions for enabled graphics displays.
-* gfx_driver_def.c – This file contains generated definitions for enabled graphics drivers.
-* gfx_processor_def.c – This file contains generated definitions for enabled graphics processors.
-* gfx_assets.h/c – These files contain generated asset data.
 
 </p>
 </details>
@@ -99,7 +83,7 @@ MPLAB® Harmony Graphics Suite Configurator tool contains the following code con
 <details><summary>Example Applications</summary>
 <p>
 
-MPLAB Harmony Graphics Suite comes with a set of examples that exercises both MHGS software and Microchip development kit hardware. The apps are meant to be either a quickstart solution, demonstration of features, best practices, or signature UI illustration. These apps provide functionality that customers can use immediately in their solutions.
+MPLAB Harmony Graphics Suite comes with a set of examples that exercises both MHGS software and [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards). The apps are meant to be either a quickstart solution, demonstration of features, best practices, or signature UI illustration. These apps provide functionality that customers can use immediately in their solutions.
 
 Apps included in a release have no special status other than to run on Microchip family of MCUs and MPUs. So a third-party app from other graphics toolkits may also be provided.
 
