@@ -5,6 +5,8 @@ A collection of application deep-dive tutorials are provided with MPLAB Harmony 
 
 A collection of application deep-dive tutorials are provided with MPLAB Harmony Graphics Suite to help users create graphics applications on their own hardware using Harmony 3.  There's no need to be an expert or have a MHC background; the only thing that is required is a bit of experience with [Microchip 32-bit products](https://www.microchip.com/design-centers/32-bit), your development board, your schematics, and a desire to learn. 
 
+If you have your own hardware, you can use MPLAB Harmony Graphics Suite 3, to create an optimize application for Microchip 32-bit products.
+
 Because we do not have your hardware, this guide will use [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards) to create applications. The kit will have a development board, display, and schematics. 
 
 Note: This tutorial does not use Board Support Packages or Graphics Templates. The use of Board Support Packages (BSPs) and Graphics Templates are used in all MPLAB Harmony Graphic Suite application distributions for ease of use. These components combine many steps into one easy click package. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) for more information.
