@@ -1,18 +1,14 @@
 # Summary
 
-This topic lists and describes the makeup of a MPLAB® Harmony Graphics Suite application. 
+A collection of applications are provided with MPLAB® Harmony Graphics Suite to help new users get started with MPLAB® Harmony Graphics Suite development. This page describes the makeup of a MPLAB® Harmony Graphics Suite application.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/architecture_harmony.png)
 
 # Description
 
-A collection of applications are provided with MPLAB® Harmony Graphics Suite to help new users get started with MPLAB® Harmony Graphics Suite development.
+A collection of applications are provided with MPLAB® Harmony Graphics Suite to help new users get started with MPLAB® Harmony Graphics Suite development. They are meant to be a scalable starting point, written to express one or more best MPLAB® Harmony Graphics Suite development practices. Each application has a special set of documentation communicating its architecture, configuration needs, building requirements, and running instructions. This page describes the makeup of a MPLAB® Harmony Graphics Suite application. 
 
-MPLAB® Harmony Graphics Suite includes a set of examples and demonstrations that cover nearly every aspect of Harmony graphics development. They are meant to be a scalable starting point, written to express one or more best MPLAB® Harmony Graphics Suite development practices.
-
-You can run the applications on Microchip development kit hardware. Each application has a special set of documentation communicating its architecture, configuration needs, building requirements, and running instructions. In addition, each documentation contains illustrations to best help understanding.
-
-The applications target a specific development kit. Each example is meant to illustrate how best to use MPLAB® Harmony Graphics Suite to do some particular task on that development kit, but for completeness the application will often use features from the suite that are generic across other development kits as well.
+Note: You can run the applications on [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards).  Each example is meant to illustrate how best to use MPLAB® Harmony Graphics Suite to do some particular task on that development kit, but for completeness the application will often use features from the suite that are generic across other development kits as well.
 
 ## Applications Naming Example
 
