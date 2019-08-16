@@ -1,9 +1,11 @@
 # Summary
-MPLAB Harmony Graphics Suite application development is an iterative process. A basic understanding of this process is helpful when referencing our released examples or building your own applications.
+A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications.
 
 # Description
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/iterative.png)
+
+MPLAB Harmony Graphics Suite application development is an iterative process. A basic understanding of this process is helpful when referencing our released examples or building your own applications.
 
 MPLAB Harmony Graphics Suite apps are developed using MPLAB Harmony Configurator. The configurator establishes a `harmony.prj` file for each application. The harmony.prj is used to store the PIC32 device name, dependent Harmony package information, as well as source to be used during compilation.
 
