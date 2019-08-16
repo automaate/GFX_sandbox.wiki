@@ -3,7 +3,7 @@ A collection of application deep-dive tutorials are provided with MPLAB Harmony 
 
 # Description
 
-A collection of application deep-dive tutorials are provided with MPLAB Harmony Graphics Suite to help users create graphics applications on their own hardware using Harmony 3.  There's no need to be an expert or have a MHC background; the only thing that is required is a bit of experience with PIC32 Bit microcontroller, your development board, schematics, and a desire to learn. 
+A collection of application deep-dive tutorials are provided with MPLAB Harmony Graphics Suite to help users create graphics applications on their own hardware using Harmony 3.  There's no need to be an expert or have a MHC background; the only thing that is required is a bit of experience with [Microchip 32-bit products](https://www.microchip.com/design-centers/32-bit), your development board, your schematics, and a desire to learn. 
 
 Because we do not have your hardware, this guide will use [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards) to create applications. The kit will have a development board, display, and schematics. 
 
