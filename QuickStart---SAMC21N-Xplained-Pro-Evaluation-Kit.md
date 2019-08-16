@@ -14,7 +14,7 @@ The instructions in this tutorial assume that you have already installed followi
 
 The instructions also assume that you have acquired following hardware:
 
-* [SAM C21N Xplained Ultra board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/ATSAMC21N-XPRO) 
+* [SAMC21N Xplained Pro Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/ATSAMC21N-XPRO) 
 * [High-Performance 4.3" WQVGA Display Module](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) 
 * [MPLAB® ICD4 In-Circuit Debugger](https://www.microchip.com/Developmenttools/ProductDetails/DV164045)
 * [ICD4/PICKit Adapter Board](https://www.microchip.com/DevelopmentTools/ProductDetails/AC102015)
