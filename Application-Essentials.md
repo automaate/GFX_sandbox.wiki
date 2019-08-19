@@ -194,7 +194,7 @@ Example projects showing MPLAB Harmony Graphics Suite in action.
 ### Description
 The aria_dashboard application presents an automotive dashboard example demonstrating the use of high-resolution graphics. It is the first MPU running MPLAB Harmony Graphics Suite.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_dashboard.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_aria_dashboard.png)
 
 The aria_showcase Demonstration application provides a subset of capabilities offered by the Aria User Interface Library using Low-Cost Controllerless (LCC).
 
