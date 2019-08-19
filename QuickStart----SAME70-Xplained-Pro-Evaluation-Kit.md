@@ -142,7 +142,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 * When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Welcome%20Dialog.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_gc_newproject.png)
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
 
