@@ -79,7 +79,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 3. **Project Settings.**  
 * set **Location:** field to `deep-dive`. This will create a directory for your deep-dive application.
 * Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
-* Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
+* Set **Name:** field to `app-deep-dive`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_namelocation.png)
@@ -116,6 +116,8 @@ Because this is a Harmony based application, you will need to use the Harmony Co
 
 A Harmony component will list its Current Consumers and Available Consumers when a right click occurs on the its circle icons. Now right click the Core Service icon on Harmony Core Service component, select Available Consumers, then select TIME. Next, click the TMR icon on TIME System Service component, then select TC0.
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_selectime.png)
+
 On completion, your Project Graph window should look at the following image:
 
 7. **Make Graphics Connections** 
@@ -123,6 +125,8 @@ On completion, your Project Graph window should look at the following image:
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. Under Available Components, **expand** Graphics>Middleware>Aria and **double click** Aria.
 
 Right click the GFX HAL icon on Aria component, select Satisfiers , then select GFX Core.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_gfx_hal_satis.png)
 
 Right click the Display Driver diamond icon on the GFX Core component, select Satisfiers , then select LCC.
 
@@ -148,7 +152,7 @@ Right click the Graphics Display icon on PDA TM4301B component, select GFX Core.
 
 You will need to tell Aria that touch is to be enabled. Select Aria, and click Configuration Options. Expand Code Generator Options and select "Enable Input Event Interface?"
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_gfx_core_pg.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_aria_enabletouch.png)
 
 The final Project Graphics should is illustrated below:
 
@@ -183,4 +187,4 @@ A compilation error could occur if a pin name is undefined.
 
 The demonstration will display the following UI:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/ddeep-dive_running.png) 
