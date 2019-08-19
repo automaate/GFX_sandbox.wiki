@@ -4,6 +4,8 @@ This topic covers key programmable elements found in a MPLAB Harmony Graphics Su
 ## Description
 If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
 
+<details><summary>Essentials</summary>
+<p>
 
 * **Pixel**: A pixel is a physical point in a raster image, or the smallest addressable element in an all-points addressable display device. The number of Pixels Per Inch (PPI) is a metric for how finely the image is displayed.
 
@@ -61,7 +63,12 @@ Several trends in today’s user interface designs can help keep a GUI design mo
 * **Interaction** – Each interactive element in the design should provide immediate and smooth feedback to the user. Event Management tools support the design of effective user interface.
 * **Soothing Colors** – Give preference to a GUI palette with a calm pastel colors and avoid bright colors. Flexible color schemes should be able to be customized for a desired look and feel.
 
-## Why use MPLAB Harmony Graphics?
+</p>
+</details>
+
+<details><summary>Why use MPLAB Harmony Graphics?</summary>
+<p>
+
 This section discusses the benefits of using the MPLAB Harmony Graphics Suite for embedded graphics development.
 ### Description
 Here are the key reasons to use MPLAB Harmony Graphics Suite:
@@ -135,7 +142,12 @@ MPLAB Harmony Graphics Suite is free to design with and use with our 32-bit micr
 ### Description
 There are no upfront costs and MPLAB Harmony Graphics Suite is royalty-free for use with all PIC32 and SAM MCUs. Full source code is available in each release of MPLAB Harmony and there are no restrictions on user customization of this source code. Finally, it works with the free version of the MPLAB XC32 Compiler so no additional investment in compiler upgrades is needed.
 
-### How Does MPLAB Harmony Graphics Work?
+</p>
+</details>
+
+<details><summary>How Does MPLAB Harmony Graphics Work?</summary>
+<p>
+
 Here is a brief description of how MPLAB Harmony Graphics Suite works.
 ### Description
 MPLAB Harmony Graphics Suite (MHGS) can be broken down into two parts: the development architecture and the application code architecture.
@@ -172,7 +184,12 @@ Touch Driver – Supports capacitive or resistive touch interface on the display
 
 **Graphics Accelerator Driver**- This software interfaces with graphics accelerator hardware, when it is available.
 
-### Example Graphics Projects
+</p>
+</details>
+
+<details><summary>Example Graphics Projects</summary>
+<p>
+
 Example projects showing MPLAB Harmony Graphics Suite in action.
 ### Description
 The aria_benchmark Demonstration application presents frame update rate metrics on the various rendering operations within the Aria User Interface library.
@@ -195,6 +212,8 @@ The aria_weather_forecast Demonstration provides a practical single-layered, sin
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_weather_forecast%20screen.png)
 
+</p>
+</details>
 
 ## Next Steps
 
