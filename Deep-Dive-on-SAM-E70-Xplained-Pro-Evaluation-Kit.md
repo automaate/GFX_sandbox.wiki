@@ -1,9 +1,10 @@
 # Summary
 
-This topic describes the basic steps to create a graphics-enabled application from scratch using
-[SAM E70 Xplained Pro Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113). It starts with a blank MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
+This tutorial describes the basic steps to create a MPLAB® Harmony  Graphics Suite application without using a Board Support Package (BSP) or Graphics Template. 
 
 # Description
+
+This tutorial describes the basic steps to create a MPLAB® Harmony  Graphics Suite application without using a Board Support Package (BSP) or Graphics Template.  The tutorial uses the [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113). It starts with a new MPLAB® Harmony project and finishes with a graphics application equivalent to aria_quickstart.
 
 The instructions in this tutorial assume that you have already installed following software:
 
@@ -13,11 +14,10 @@ The instructions in this tutorial assume that you have already installed followi
 
 The instructions also assume that you have acquired following hardware:
 
-* [SAM E70 Xplained Ultra board (DM320113)](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
-* [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
-    
-    Note: This display is the same display as included with the MEB 2 (DM320005-5), which can be used for this 
-          application.
+* [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
+* Display Module (choose one)
+    *   [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
+    *   [Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2). 
 * Standard USB A to micro-B cable.
 
 # Getting Started
@@ -74,15 +74,15 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog2.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_manageframework.png)
 
 3. **Project Settings.**  
-* The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
+* set **Location:** field to `deep-dive`. This will create a directory for your deep-dive application.
 * Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
 * Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_namelocation.png)
 
 4. **Configuration Settings.** 
 * Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
@@ -93,7 +93,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_configsettings.png)
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
@@ -104,53 +104,65 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 * Deselect all other packages.
 * Click **Launch**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_config_db_setup.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_confdbsetup.png)
 
 When Launch is complete, the Project Graph will display the following default components:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_default_pg.png)
 
-6. **Harmony Core Setup** 
+6. **Make Harmony Core Connections** 
 
-Because this is a Harmony based application, you will need to use the Harmony Core Service Component. Under Available Components, **expand** Harmony and **click** Core. When prompted to activate FreeRTOS, **click** No.
+Because this is a Harmony based application, you will need to use the Harmony Core Service Component. Under Available Components, **expand** Harmony and **click** Core. When prompted to activate FreeRTOS, **click** No. You will also need the Time System Service.  
 
-7. **GFX Core Setup** 
+A Harmony component will list its Current Consumers and Available Consumers when a right click occurs on the its circle icons. Now right click the Core Service icon on Harmony Core Service component, select Available Consumers, then select TIME. Next, click the TMR icon on TIME System Service component, then select TC0.
 
-Because this is a GFX enabled application, you will need to use the GFX Core Component. Under Available Components, **expand** Graphics and **click** GFX Core.
+On completion, your Project Graph window should look at the following image:
 
-GFX Core requires a display driver. Under Available Components, **expand** Graphics/Driver and **click** LCC. When displayed, right click the Display Driver red diamond icon. Using Satisfiers, **select** LCC.
+7. **Make Graphics Connections** 
 
-GFX Core requires a graphics library. Under Available Components, **expand** Graphics/Middleware and **click** Aria. When displayed, right click the Display Driver red diamond icon. Using Satisfiers, **select** GFX Core.
+Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. Under Available Components, **expand** Graphics>Middleware>Aria and **double click** Aria.
 
-8. **LCC Setup** 
+Right click the GFX HAL icon on Aria component, select Satisfiers , then select GFX Core.
 
-Because LCC display driver send data to the display module, you will need to setup communications viathe static memory controller (SMC). Under Available Components, **expand** Peripherals and **double click** SMC. When displayed, right click the SMC_CS red diamond icon. Using Satisfiers, **select** SMC.
+Right click the Display Driver diamond icon on the GFX Core component, select Satisfiers , then select LCC.
 
-When GFX Core and LCC setup is complete, the Project Graph will display the following components and connectors:
+Right click the SMC_CS diamond diamond icon on the LCC component, select Satisfiers , then select a SMC_CS0.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_gfx_core_pg.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_aria_project.png)
 
-9. **MaXTouch Setup** 
+9. **Make Touch Connections** 
 
 This is a touch enabled application. You will need to use the MaXTouch Controller. Under Available Components, **expand** Input/Touch and **double click** MaXTouch Controller. MaXTouch component will need an I2C driver, and the I2C driver will need the TWIHSO peripheral. Setup the Satisfiers for each.
 
-Let the Aria Graphics Library know that events are enabled. In the Project Graph, **select** Aria Component, under its Configuration options, under Code Generator Options, select "Enable Input Event Interface"
+Right click the Input System Service icon on MaxTouch Controller component, select Satisfiers , then select Input System Service.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_events_pg.png)
+Right click the DRV_I2C icon on maXTouch Controller component, select I2C. Then right click I2C icon on I2C component and select TWIHSO.
 
-When MaXTouch setup is complete, the Project Graph will display the following components and connectors:
+Right click touch panel on maXTouch Controller component, select PDA TM4301B.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_final_pg.png)
+If the display needs to be configured, then you will need to launch Display Manager.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_launch_displaymanager.png)
+
+Right click the Graphics Display icon on PDA TM4301B component, select GFX Core.
+
+You will need to tell Aria that touch is to be enabled. Select Aria, and click Configuration Options. Expand Code Generator Options and select "Enable Input Event Interface?"
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_gfx_core_pg.png)
+
+The final Project Graphics should is illustrated below:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_gfx_core_pg.png)
 
 10. **Pin Settings** 
 
-Using the SAM E70 schematic, the following PINs are required for successful hardware communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler error will display the name expected.
+Using the SAM E70 schematic obtained from the users guide, the following PINs are required for successful hardware communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
- ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_schematic.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_schematic.png)
 
 The final pin settings are as follows:
 
- ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_twi_pins.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_twi_pins.png)
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_ice_pins.png)
 
@@ -163,3 +175,12 @@ The final pin settings are as follows:
 
 11. **Generate Compile** 
 
+A compilation error could occur if a pin name is undefined. 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
+
+
+12. **Program and Run**
+
+The demonstration will display the following UI:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
