@@ -95,7 +95,7 @@ Apps included in a release have no special status other than to run on Microchip
 
 * [Getting started with Graphics](https://github.com/automaate/GFX_sandbox/wiki/Application-Essentials)
 * [Getting started with Configurator](https://github.com/automaate/GFX_sandbox/wiki/Configurator)
-* [Getting started with Composer](https://github.com/automaate/GFX_sandbox/wiki/MHGC-Composer)
+* [Getting started with Composer](https://github.com/automaate/GFX_sandbox/wiki/Composer)
 * [Getting started with Graphics Library](https://github.com/automaate/GFX_sandbox/wiki/Graphics-Library)
 * [Getting started with Display Manager](https://github.com/automaate/GFX_sandbox/wiki/Display-Manager)
 
