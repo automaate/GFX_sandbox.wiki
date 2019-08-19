@@ -198,7 +198,7 @@ The aria_dashboard application presents an automotive dashboard example demonstr
 
 The aria_showcase Demonstration application provides a subset of capabilities offered by the Aria User Interface Library using Low-Cost Controllerless (LCC).
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_showcase%20screen.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_aria_showcase.png)
 
 The aria_showcase_reloaded Demonstration application showcases the ready-to-use circular and graphing widgets that are available within MHGS: arc, circular slider, circular gauge, pie chart, bar graph and line graph. 
 
