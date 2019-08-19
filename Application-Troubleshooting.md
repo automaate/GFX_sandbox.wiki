@@ -1,3 +1,7 @@
+# Summary
+A collection of MPLAB® Harmony Graphics Suite Frequently Asked Questions (FAQs) and answers are provided for additional support on application development.
+
+# Description
 
 This topic provides answers to MPLAB® Harmony Graphics Suite Frequently Asked Questions (FAQs).  The answers are provided on this page or provided as links to external sites which provide support for graphics.
 
