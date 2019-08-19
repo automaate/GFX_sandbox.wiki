@@ -3,7 +3,6 @@
 
 The MPLAB® Harmony Graphics Suite graphics library provides the API for rendering optimized graphics on Microchip 32-bit PIC and SAM devices.
 
-
 # Description
 
 The MPLAB® Harmony Graphics Suite provides a graphics library API for creation, management, behaviors, and event handling of graphical elements. The library provides what is needed to create embedded GUI with interactive elements, smooth visual effects and low memory footprint. 
