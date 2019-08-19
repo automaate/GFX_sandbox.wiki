@@ -34,7 +34,7 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 
 SAM E70 Xplained Ultra board configuration is simply a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below: 
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_hardware_connection.png)
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/deep_dive_e70_connect.png)
  
 ### Configure the 4.3” WQVGA Display 
 * Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
