@@ -17,6 +17,8 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 
 # QuickStart Tutorials
 
+<!---
 * [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
+-->
 * [QuickStart on SAME70 Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart----SAME70-Xplained-Pro-Evaluation-Kit)
 
