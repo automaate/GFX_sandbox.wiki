@@ -187,4 +187,4 @@ A compilation error could occur if a pin name is undefined.
 
 The demonstration will display the following UI:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/ddeep-dive_running.png) 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_running.png) 
