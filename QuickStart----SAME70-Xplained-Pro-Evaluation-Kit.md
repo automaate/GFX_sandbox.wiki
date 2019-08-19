@@ -73,7 +73,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_chooseproject.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_manageframework.png)
 
 3. **Project Settings.**  
 * The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
@@ -81,7 +81,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 * Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog3.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_namelocation.png)
 
 4. **Configuration Settings.** 
 * Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
@@ -92,7 +92,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_new_project_dialog4.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_configsettings.png)
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
@@ -103,7 +103,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 * Deselect all other packages.
 * Click **Launch**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_config_db_setup.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_confdbsetup.png)
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
@@ -111,7 +111,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 * **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph1.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_default_pg.png)
 
 6. **Available Components BSP.**  
 * Expand **Board Support Packages (BSPs)**. 
