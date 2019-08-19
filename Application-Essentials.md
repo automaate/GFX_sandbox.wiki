@@ -1,5 +1,5 @@
 ## Summary
-This topic covers key programmable elements found in a MPLAB Harmony Graphics Suite application.
+MPLAB Harmony Graphics Suite is a embedded graphics library development tool for Microchip devices. It contains programmable elements found in most embedded graphics libraries.
 
 ## Description
 If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
