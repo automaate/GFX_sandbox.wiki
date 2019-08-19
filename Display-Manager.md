@@ -18,3 +18,6 @@ To start the MPLAB Harmony Graphics Display Manager:
 _MHC>Tools>Display Manager_
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_launch_display_manager.png)
+
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_display_manager.png)
