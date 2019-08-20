@@ -18,7 +18,7 @@ MPLAB Harmony Graphics Suite is not just a User Interface (UI) builder. It is a 
 <details><summary>Designer</summary>
 <p>
 
-MPLAB Harmony Graphics Suite has its own integrated GUI design tool, [MPLAB Harmony Graphics Composer (MHGC)](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get (WYSWYG) editor a complete layout can be created and managed. 
+MPLAB Harmony Graphics Suite has its own integrated GUI design tool, [MPLAB Harmony Graphics Composer (MHGC)](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get (WYSWYG) editor, a complete layout can be created and managed. 
 MHGC contains a number of integrated tools which support the collaboration workflow between designers and developers to help create quick to market solutions. MHGC is tightly coupled with the graphics library to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI). MPLAB Harmony Graphics Suite's MHGC tool contains the following GUI designer features:
 
 * Widget Layouts
@@ -83,9 +83,9 @@ MPLAB Harmony Graphics Suite supports the configuration and generation of the co
 <details><summary>Example Applications</summary>
 <p>
 
-MPLAB Harmony Graphics Suite comes with a set of examples that exercises both MHGS software and [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards). The apps are meant to be either a quickstart solution, demonstration of features, best practices, or signature UI illustration. These apps provide functionality that customers can use immediately in their solutions.
+MPLAB Harmony Graphics Suite comes with a set of examples that exercises both MHGS software and [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards). The apps are meant to be either a quickstart solution, demonstration of features, best practices, or a signature UI illustration. These apps provide functionality that customers can use immediately in their solution.
 
-Apps included in a release have no special status other than to run on Microchip family of MCUs and MPUs. So a third-party app from other graphics toolkits may also be provided.
+Apps included in a release have no special status other than to run on Microchip family of MCUs and MPUs. So a third-party app from other graphics toolkits may also be provided in the suite.
 
 </p>
 </details>
