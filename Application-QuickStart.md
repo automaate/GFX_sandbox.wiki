@@ -7,7 +7,7 @@ A collection of application quickstart tutorials are provided with MPLAB Harmony
 
 These quickstart tutorials are designed to use existing Board Support Packages (BSPs) and Graphics Template components. These components are scripts which auto-load into the project necessary Harmony components, make appropriate connections to other components, and configure static and run-time properties. With just a few clicks an application is available for use.
 
-Note: Complete applications are part of each MPLAB Harmony distribution. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [GFX Apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
+Note: Complete applications are part of each MPLAB Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
 ### QuickStart Application Demonstrate
 * Preferred Harmony Practices
