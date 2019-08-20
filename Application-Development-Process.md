@@ -19,11 +19,11 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit [
 
 ## New Project or Configuration
 
-The process of establishing an MPLAB Harmony Graphics Suite application starts with the creation of a new Harmony 3 project using the MPLAB Harmony Project Wizard in MPLAB X or New Configuration in standalone version of [MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Both tools provide an easy step by step method for establish your graphics application for 32-bit MCU or MPU. 
+The process of establishing an MPLAB Harmony Graphics Suite application starts with the creation of a new Harmony 3 project using the MPLAB Harmony Project Wizard in MPLAB X or New Configuration in standalone version of [MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Both tools provide an easy step by step method for establishing your graphics application for Microchip 32-bit MCU or MPU. 
 
 MHC establishes a project file for each application, it is: `harmony.prj`. The harmony.prj is used to store the device name, dependent Harmony package information, as well as C-compliant source code to be used during compilation.
 
-Once the project configuration is created, the remaining steps below are iterative. That is, the step can be repeated until the application meets its expected goals.
+Once the project configuration is created, the remaining steps below are iterative. That is, each step can be repeated until the application meets its expected goals.
 
 ## Configuration
 
@@ -33,12 +33,13 @@ The first iterative step is configuration. Configuration involves four component
 3. Component Option Setting
 4. Pin settings
 
-**1. Component Selecting.** A MPLAB Harmony application is made of functional software blocks. The MPLAB Harmony Configurator (MHC) tool provides a convenient GUI for selecting the software blocks. These blocks are added to the project potentially connected to other blocks to form a working pipeline of functionality. Eventually, each software block is inserted into the application project as C code written for specifically for the device selected for the project. 
+**1. Component Selecting.** A MPLAB Harmony application is made of functional software blocks. The MPLAB Harmony Configurator (MHC) tool provides a convenient GUI for selecting the software blocks. These blocks are added to the project graph and possibly connected to other blocks to form a working pipeline of functionality. Eventually, each software block is inserted into the application project as C code written for specifically for the device selected for the project. 
 
 MHC provides an easy drag-drop or double-click method for establish components for your graphics application. All available components are listed in the Available Component window. See illustration below:
+
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_available_components.png)
 
-**2. Component Dependency Satisfying.** Each component are considered to be hierarchical in nature. Some may be a producer and require the services of a component or a consumer and satisfy the dependency of other components. Other components are independent and require no connectivity.
+**2. Component Dependency Satisfying.** Each component are essentially hierarchical in nature. Some may be a producer requiring the services of another component, some may be a consumer and satisfy the dependency of other components, while other components are independent and require no component connectivity.
 
 Helpful red/green/yellow diamond icons will show the connection status. 
 * red - connection is required
