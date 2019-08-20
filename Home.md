@@ -1,25 +1,25 @@
 # **MPLAB® Harmony Graphics Suite**
 
 ## Summary
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) MPLAB® Harmony Graphics Suite is an extension of the MPLAB® ecosystem for creating embedded graphic firmware solutions on Microchip 32-bit microcontroller and microprocessor products. Find the [MPLAB Harmony Device Support](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) which include PIC32 and SAM family of devices.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) MPLAB® Harmony Graphics Suite is an extension of the MPLAB ecosystem for creating embedded graphic firmware solutions on Microchip 32-bit microcontroller and microprocessor products. Find the [MPLAB Harmony Device Support](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) which include PIC32 and SAM family of devices.
 
 ## License
 
-MPLAB® Harmony Graphics Suite is available for free. For information on what is included within a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
+MPLAB Harmony Graphics Suite is available for free. For information on what is included within a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
 ## Development Environment
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/graphics_suite.png)
 
-MPLAB® Harmony Graphics Suite is not just a User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market. It contains a graphics library written in C language, MPLAB Harmony drivers and hardware abstraction code, a Graphical User Interface (GUI) designer, and a application configurator. The suite produces efficient code that runs on Microchip PIC32 PIC and SAM devices.
+MPLAB Harmony Graphics Suite is not just a User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market. It contains a graphics library written in C language, MPLAB Harmony drivers and hardware abstraction code, a Graphical User Interface (GUI) designer, and a application configurator. The suite produces efficient code that runs on Microchip PIC32 PIC and SAM devices.
 
 ### Features
 
 <details><summary>Designer</summary>
 <p>
 
-MPLAB® Harmony Graphics Suite has its own integrated GUI design tool, [MPLAB®Harmony Graphics Composer (MHGC)](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get (WYSWYG) editor a complete layout can be created and managed. 
-MHGC contains a number of integrated tools which support the collaboration workflow between designers and developers to help create quick to market solutions. MHGC is tightly coupled with the graphics library to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI). MPLAB® Harmony Graphics Suite's MHGC tool contains the following GUI designer features:
+MPLAB Harmony Graphics Suite has its own integrated GUI design tool, [MPLAB Harmony Graphics Composer (MHGC)](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki).  It is used to design and build graphical user interfaces (GUIs) from widgets contain in the graphics library. With its what-you-see-what-you-get (WYSWYG) editor a complete layout can be created and managed. 
+MHGC contains a number of integrated tools which support the collaboration workflow between designers and developers to help create quick to market solutions. MHGC is tightly coupled with the graphics library to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI). MPLAB Harmony Graphics Suite's MHGC tool contains the following GUI designer features:
 
 * Widget Layouts
 * Asset and Image management
@@ -55,16 +55,16 @@ The graphics library supports a Graphics Processor Unit (GPU) platforms. The gra
 <details><summary>Dynamic Drivers</summary>
 <p>
 
-MPLAB® Harmony Graphics Suite provides capability to create custom drivers for low-level hardware communication. See: [graphics drivers](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The graphics drivers contains the following components:
+MPLAB Harmony Graphics Suite provides capability to create custom drivers for low-level hardware communication. See: [graphics drivers](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The graphics drivers contains the following components:
 
 * Display Controller Driver
-MPLAB® Harmony Graphics Suite Drivers supports a wide range of displays, with a focus on LCDs. From QVGA to WVGA. It support multi-layer display controller, OLED, SPI, and parallel interfaces.
+MPLAB Harmony Graphics Suite Drivers supports a wide range of displays, with a focus on LCDs. From QVGA to WVGA. It support multi-layer display controller, OLED, SPI, and parallel interfaces.
 
 * GPU Driver 
-MPLAB® Harmony Graphics Suite Drivers provides support for the PIC32MZ DA 2DGPU and the SAM GFX2D peripheral graphics accelerator.
+MPLAB Harmony Graphics Suite Drivers provides support for the PIC32MZ DA 2DGPU and the SAM GFX2D peripheral graphics accelerator.
 
 * Touch Screen Driver
-MPLAB® Harmony Graphics Suite Drivers provides support for single, two finger-touch, and gesture support for 2D maXTouch  Touch Screen controllers.
+MPLAB Harmony Graphics Suite Drivers provides support for single, two finger-touch, and gesture support for 2D maXTouch  Touch Screen controllers.
 
 * Camera Driver
 
@@ -74,7 +74,7 @@ MPLAB® Harmony Graphics Suite Drivers provides support for single, two finger-t
 <details><summary>Configurator</summary>
 <p>
 
-MPLAB® Harmony Graphics Suite supports the configuration and generation of the code from the designer, graphics library, and drivers through [graphics configurator](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). It produces custom code specific to the needs of a project. It provides a data setting environment to help bind modules, peripherals, widgets, memory, assets together into a final application for compilation.
+MPLAB Harmony Graphics Suite supports the configuration and generation of the code from the designer, graphics library, and drivers through [graphics configurator](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). It produces custom code specific to the needs of a project. It provides a data setting environment to help bind modules, peripherals, widgets, memory, assets together into a final application for compilation.
 
 
 </p>
@@ -101,18 +101,18 @@ Apps included in a release have no special status other than to run on Microchip
 
 ### Next Steps
 
-If you are new to MPLAB® Harmony, you should probably start with these tutorials.
+If you are new to MPLAB Harmony, you should probably start with these tutorials.
 
-* [Getting Started with MPLAB® Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
-* [MPLAB® Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
+* [Getting Started with MPLAB Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
+* [MPLAB Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
 * [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
 
-If you are new to MPLAB® Harmony Graphics Suite, you should probably start with these tutorials.
-* [Getting Started with MPLAB® Harmony Graphics Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
+If you are new to MPLAB Harmony Graphics Suite, you should probably start with these tutorials.
+* [Getting Started with MPLAB Harmony Graphics Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
 * [Creating a New Graphics Application in MHC](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
 
 
-If you are familiar with MPLAB® Harmony Graphics Suite
+If you are familiar with MPLAB Harmony Graphics Suite
    *   [Creating Graphics Application without MHC](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
    *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration-v2.06----3.04)
    *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
