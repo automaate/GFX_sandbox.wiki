@@ -56,7 +56,7 @@ Helpful red/green/yellow diamond icons will show the connection status.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_touch_pins.png)
 
-Note: There are two macro based components:  Board Support Support (BSP) and Graphics Templates. They are used to auto-set components, its dependencies, options, and pins based on the device selected. Graphics Templates specifically set specific graphics connectivity such as display boards, external memory, touch input, and run-time RTOS support. These packages are not required, but are provided for ease-of-use. See: [deep-dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive) to understand how to manually establish  connectivity using your hardware.
+Note: There are two macro based components for Microchip hardware:  Board Support Support (BSP) and Graphics Templates. They are used to auto-set components, its dependencies, options, and pins based on the device selected. Graphics Templates specifically set specific graphics connectivity such as display boards, external memory, touch input, and run-time RTOS support. These packages are not required, but are provided for ease-of-use. See: [deep-dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive) to understand how to manually establish  connectivity using your hardware.
 
 ## Display Managing
 
