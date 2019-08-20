@@ -1,17 +1,15 @@
 # Summary
-MPLAB Harmony v3 introduces new features and APIs of which aria_quickstart pic32mz_ef_sk_meb2 application and configuration can take advantage. This topic guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB Harmony v2.06 to MPLAB Harmony v3.04.
+This guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB Harmony v2.06 to MPLAB Harmony v3.04.
 
 # Description
-This document gives you an overview of the steps to migrate your apps to MPLAB Harmony v3 in four key phases.
+This guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB Harmony v2.06 to MPLAB Harmony v3.04. MPLAB Harmony v3 introduces new features and APIs of which aria_quickstart pic32mz_ef_sk_meb2 application and configuration can take advantage. This document gives you an overview of the steps to migrate your apps to MPLAB Harmony v3.
 
 ## Hardware Requirements and Setup
-The steps in this tutorial are designed to use the PIC32MZ EF Starter Kit
-and the Multimedia Expansion Board II (MEB-II). This section gives a brief description
-of those development boards and how to set them up for use with this topic.
+This section gives a brief description hardware requirements and setup information.
 
 ### Requirements
-* PIC32MZ DA Starter Kit - The PIC32MZ DA Starter Kit has a 200MHz PIC32MZ2048EFH144 microcontroller
-* Multimedia Expansion Board II (MEB-II)
+* [PIC32MZ Embedded Graphics with Stacked DRAM (DA) Starter Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/DM320010)
+* [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5)
 
 ### Hardware Setup
 
