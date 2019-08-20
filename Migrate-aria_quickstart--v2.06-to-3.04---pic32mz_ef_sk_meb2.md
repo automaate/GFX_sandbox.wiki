@@ -90,7 +90,7 @@ IDE version v5.20 or higher is used
 * Using the Project Graph and Available Components, **select** PIC32MZ EF Starter Kit BSP
 
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_select_ef_bsp.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/migration_select_ef_bsp.PNG)
 
 * Also under Available Components/Graphics/Templates **select** Aria Graphics w/PDA TM4301B Display
 
@@ -102,7 +102,7 @@ IDE version v5.20 or higher is used
 
 #### 4. Generate Harmony 3 Build files
 
-* **Set* aria_quickstart as Main Application
+* **Set** aria_quickstart as Main Application
 * **Generate** application files
 
 #### 5. Build and Run Project on hardware
