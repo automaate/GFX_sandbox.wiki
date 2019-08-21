@@ -108,7 +108,7 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials.
 * [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
 
 If you are new to MPLAB Harmony Graphics Suite, you should probably start with these tutorials.
-* [Getting Started with MPLAB Harmony Graphics Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
+* [Getting Started with MPLAB Harmony Graphics Suite](https://github.com/automaate/GFX_sandbox/wiki/Application-Development-Process)
 * [Creating a New Graphics Application in MHC](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
 
 
