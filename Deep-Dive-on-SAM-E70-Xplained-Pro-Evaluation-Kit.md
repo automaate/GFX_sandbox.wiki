@@ -176,14 +176,82 @@ The final pin settings are as follows:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_rgb_pins.png)
 
+11. **Create a UI design using the new project wizard** 
 
-11. **Generate Compile** 
+* When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_gc_newproject.png)
+
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
+
+* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
+
+12. In the New Project Wizard, for the **Color Mode** step, 
+* Select `RGB_565` 
+* Click **NEXT**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.PNG)
+
+13. For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.PNG)
+
+14. For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
+
+15. **Generate Compile** 
+
+Generate the application’s code for the first time. Select the **Generate Code** button of MHC’s window:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Code.png)
+
+Save the project’s configuration. Enter for **File name:** `sam_e70`.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_save_database.PNG)
+
+Select `USER_ALL` as the Merge Strategy : 
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Project%20USER_ALL.png)
+
+Click Generate: 
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Click%20Generate.png)
+
+Now the project’s initial software has been configured.
+
+**NOTE**: Here is a brief explanation of the different merge strategies that are available:
+* **ALL**: The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
+* **USER_ALL**: The user will always be prompted with a merge window for all generated files that contain user modifications.
+* **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain recent user modifications.
+* **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
+
 
 A compilation error could occur if a pin name is undefined. 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
 
 
-12. **Program and Run**
+16. **Program and Run**
+
+**Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
+
+* Under **Hardware Tool**, select `EDBG`. 
+* Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
+* Click OK.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
+
+17. Select **Run Main Project**. This button will build, program, and run the application.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
+
+18. The following image should appear on the display:
 
 The demonstration will display the following UI:
 
