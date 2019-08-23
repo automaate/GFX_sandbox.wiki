@@ -1,7 +1,7 @@
 # **MPLAB® Harmony Graphics Suite**
 
 ## Summary
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) MPLAB® Harmony Graphics Suite is an extension of the MPLAB ecosystem for creating embedded graphic firmware solutions on Microchip 32-bit microcontroller and microprocessor products. Find the [MPLAB Harmony Device Support](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) which include PIC32 and SAM family of devices.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) MPLAB® Harmony Graphics Suite is an extension of the MPLAB ecosystem for creating embedded graphic firmware solutions on Microchip 32-bit microcontroller and microprocessor products. Find [MPLAB Harmony Device Support](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) which include PIC32 and SAM family of devices.
 
 ## License
 
@@ -13,7 +13,7 @@ MPLAB Harmony Graphics Suite is available for free. For information on what is i
 
 MPLAB Harmony Graphics Suite is not just a User Interface (UI) builder. It is a rich integrated development environment which shortens your time to market. It contains a graphics library written in C language, MPLAB Harmony drivers and hardware abstraction code, a Graphical User Interface (GUI) designer, and a application configurator. The suite produces efficient code that runs on Microchip PIC32 PIC and SAM devices.
 
-### Features
+### Key Features
 
 <details><summary>Designer</summary>
 <p>
@@ -35,7 +35,7 @@ MHGC contains a number of integrated tools which support the collaboration workf
 <details><summary>Graphics Library</summary>
 <p>
 
-Graphics rendering is made available through the [graphics library](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The graphics library is a  raster paint engine which support the drawing of the UI design on display modules using specific display controllers. The graphics library is specifically built to run in low-powered MCU environments. The library contains the following components:
+Graphics rendering is made available through the [graphics library](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The graphics library is a 2-Dimensional (2D) raster paint engine which support the drawing of a complete UI design on display modules using specific display controllers. The graphics library is specifically built to run in low-powered low-resource environments. The library contains the following components:
 
 * Images
 The graphics library supports reading, decompression, and rendering of JPEG, PNG, and RAW, image formats.
@@ -47,7 +47,7 @@ The graphics library supports Unicode for the encoding of displayable text strin
 The graphics library supports multi-layer hardware platforms. The graphics library contain infrastructure that help separate UI components onto individual layers of a display controller.
 
 * Acceleration
-The graphics library supports a Graphics Processor Unit (GPU) platforms. The graphics library contain a hardware abstraction layer that helps to integrate hardware acceleration into applications.
+The graphics library supports a Graphics Processor Unit (GPU) platforms. The graphics library employs a hardware abstraction layer that helps to integrate hardware acceleration into applications.
 
 </p>
 </details>
@@ -55,7 +55,7 @@ The graphics library supports a Graphics Processor Unit (GPU) platforms. The gra
 <details><summary>Dynamic Drivers</summary>
 <p>
 
-MPLAB Harmony Graphics Suite provides capability to create custom drivers for low-level hardware communication. See: [graphics drivers](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The graphics drivers contains the following components:
+MPLAB Harmony Graphics Suite provides capability to create custom [graphics drivers](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki)for low-level hardware communication. The suite contains the following drivers:
 
 * Display Controller Driver
 MPLAB Harmony Graphics Suite Drivers supports a wide range of displays, with a focus on LCDs. From QVGA to WVGA. It support multi-layer display controller, OLED, SPI, and parallel interfaces.
@@ -75,7 +75,6 @@ MPLAB Harmony Graphics Suite Drivers provides support for single, two finger-tou
 <p>
 
 MPLAB Harmony Graphics Suite supports the configuration and generation of the code from the designer, graphics library, and drivers through [graphics configurator](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). It produces custom code specific to the needs of a project. It provides a data setting environment to help bind modules, peripherals, widgets, memory, assets together into a final application for compilation.
-
 
 </p>
 </details>
