@@ -1,6 +1,6 @@
 # Summary
 
-This tutorial describes the basic steps to create a MPLAB® Harmony  Graphics Suite application without using a Board Support Package (BSP) or Graphics Template. 
+This tutorial describes the basic steps to create a MPLAB® Harmony  Graphics Suite application without using a Harmony Board Support Package (BSP) or Graphics Template. 
 
 # Description
 
