@@ -16,9 +16,9 @@ The instructions also assume that you have acquired following hardware:
 
 * [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
 * Display Module (choose one)
-    *   [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
+    *   [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4)
     *   [Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2). 
-* Standard USB A to micro-B cable.
+* Standard USB A to micro-B cable
 
 # Deep-Dive on SAM E70
 
@@ -32,7 +32,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 ![](https://github.com/automaate/GFX_sandbox/blob/master/images/deep_dive_e70_connect.png)
  
 ### Configure the 4.3” WQVGA Display 
-* Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
+* Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_display_back.png)
 
@@ -48,13 +48,13 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 ### Creating New Project Tutorial Steps
 
 **Launch the MPLAB X IDE**
-From the File pull-down menu, 
-* Select **New Project**. This will display the New Project dialog window. 
+From the File pull-down menu:
+* Select **New Project**. This will display the New Project dialog window
 * Proceed to **Creating New Project Tutorial Steps**
 
 **Choose Project**
 
-In Categories window
+In Categories window:
 * Click **Microchip Embedded**
 In Projects window
 * Click **32-bit MPLAB Harmony Project**
@@ -66,7 +66,7 @@ In Projects window
 
 **Framework Selection** 
 
-* Set **Framework Path:** to your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation. 
+* Set **Framework Path:** to your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation
 * Select **Convert to Relative Path for Configuration**
 * Click **Next**
 
@@ -76,19 +76,19 @@ In Projects window
 
 **Project Settings**  
 
-* Set **Location:** field to `deep-dive`. This will create a directory for your deep-dive application.
-* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
-* Set **Name:** field to `app-deep-dive`. This will be the name of your application displayed in MPLAB X. 
+* Set **Location:** field to `deep-dive`. This will create a directory for your deep-dive application
+* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70
+* Set **Name:** field to `app-deep-dive`. This will be the name of your application displayed in MPLAB X
 * Click **Next**
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_namelocation.png)
 
 **Configuration Settings** 
 
-* Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
-* Select for **Device Family:** drop down, `ATSAM`. 
-* Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family.
-* Select for **Target Device:** drop down, `ATSAME70Q21B`. 
+* Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings
+* Select for **Device Family:** drop down, `ATSAM`
+* Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family
+* Select for **Target Device:** drop down, `ATSAME70Q21B`
 * Click **Finish**
 
 ![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
@@ -101,8 +101,8 @@ When **Finish** is clicked, the following message may be displayed while the con
 
 **Configuration Database Setup** 
 
-* Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
-* Deselect all other packages.
+* Select the following packages to load into the project:  `gfx`, `core`, and `bsp`
+* Deselect all other packages
 * Click **Launch**
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_confdbsetup.png)
@@ -114,9 +114,10 @@ When Launch is complete, the Project Graph will display the following default co
 **Make Harmony Core Connections** 
 
 Because this is a Harmony based application, you will need to use the Harmony Core Service Component. 
-Under Available Components
+
+Under Available Components:
 * **Expand** Harmony
-* **Click** Core. 
+* **Click** Core
 When prompted to activate FreeRTOS
 * **Click** No
 
@@ -127,7 +128,7 @@ A Harmony component will list its Current Consumers and Available Consumers when
 * Select Available Consumers
 * Select TIME
 * Click the TMR icon on TIME System Service component
-* Select TC0.
+* Select TC0
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_selectime.png)
 
@@ -158,7 +159,7 @@ This is a touch enabled application. You will need to use the MaXTouch Controlle
 
 * Right click the Input System Service icon on MaxTouch Controller component
 * Select Satisfiers
-* Select Input System Service.
+* Select Input System Service
 * Right click the DRV_I2C icon on maXTouch Controller component
 * Select I2C
 * Right click I2C icon on I2C component 
@@ -171,11 +172,11 @@ If the display needs to be configured, then you will need to launch Display Mana
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_launch_displaymanager.png)
 
 * Right click the Graphics Display icon on PDA TM4301B component
-* Select GFX Core.
+* Select GFX Core
 
-You will need to tell Aria that touch is to be enabled. 
+You will need to tell Aria that touch is to be enabled:
 * Select Aria
-* Click Configuration Options. 
+* Click Configuration Options
 * Expand Code Generator Options 
 * Select "Enable Input Event Interface?"
 
@@ -205,8 +206,8 @@ The final pin settings are as follows:
 
 **Create a UI design using the new project wizard** 
 
-When MHGC’s Welcome Dialog is displayed. 
-* Click the **Create a new project using the new project wizard** button.
+When MHGC’s Welcome Dialog is displayed:
+* Click the **Create a new project using the new project wizard** button
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_gc_newproject.png)
 
@@ -218,16 +219,16 @@ When MHGC’s Welcome Dialog is displayed.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 
-In the New Project Wizard, for the **Color Mode** step 
+In the New Project Wizard, for the **Color Mode** step:
 * Select `RGB_565` 
 * Click **NEXT**
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.png)
 
-For the **Memory Size** step, It is not recommended to change this setting for this tutorial.
+For the **Memory Size** step, It is not recommended to change this setting for this tutorial:
 * Click **NEXT** to accept the default Flash Memory Size 
 
-For the **Project Type** step, 
+For the **Project Type** step:
 * Choose the second option **create a new project using a basic template** 
 * Click **NEXT**
 
@@ -235,8 +236,8 @@ For the **Project Type** step,
 
 **Generate Compile** 
 
-Generate the application’s code for the first time. 
-* Select the **Generate Code** button of MHC’s window:
+Generate the application’s code for the first time:
+* Select the **Generate Code** button of MHC’s window
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Code.png)
 
@@ -268,15 +269,15 @@ A compilation error could occur if a pin name is undefined.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
-* Under **Hardware Tool**, select `EDBG`. 
-* Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
-* Click OK.
+* Under **Hardware Tool**, select `EDBG`
+* Under **Compiler Toolchain**, select XC32 compiler `V2.20`
+* Click OK
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
 **Run Main Project**
 
-Select **Run Main Project**. This button will build, program, and run the application.
+* Select **Run Main Project**. This button will build, program, and run the application
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
