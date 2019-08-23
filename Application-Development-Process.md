@@ -29,13 +29,17 @@ Once the project configuration is created, the remaining steps below are iterati
 
 The first iterative step is configuration.
 
-**Component Selecting** A MPLAB Harmony application is made of functional software blocks. The MPLAB Harmony Configurator (MHC) tool provides a convenient GUI for selecting the software blocks. These blocks are added to the project graph and possibly connected to other blocks to form a working pipeline of functionality. Eventually, each software block is inserted into the application project as C code written for specifically for the device selected for the project. 
+**Component Selecting** 
+
+A MPLAB Harmony application is made of functional software blocks. The MPLAB Harmony Configurator (MHC) tool provides a convenient GUI for selecting the software blocks. These blocks are added to the project graph and possibly connected to other blocks to form a working pipeline of functionality. Eventually, each software block is inserted into the application project as C code written for specifically for the device selected for the project. 
 
 MHC provides an easy drag-drop or double-click method for establish components for your graphics application. All available components are listed in the Available Component window. See illustration below:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_available_components.png)
 
-**Component Dependency Satisfying** Each component are essentially hierarchical in nature. Some may be a producer requiring the services of another component, some may be a consumer and satisfy the dependency of other components, while other components are independent and require no component connectivity.
+**Component Dependency Satisfying** 
+
+Each component are essentially hierarchical in nature. Some may be a producer requiring the services of another component, some may be a consumer and satisfy the dependency of other components, while other components are independent and require no component connectivity.
 
 Helpful red/green/yellow diamond icons will show the connection status. 
 * red - connection is required
@@ -44,11 +48,15 @@ Helpful red/green/yellow diamond icons will show the connection status.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_satisfiers.png)
 
-**Component Option Setting** When selected, a component advertises its options under the Configuration Options window. A component can produce code that can take on various personalities at initialization or runtime. Options should be set appropriate to the needs of the application.
+**Component Option Setting** 
+
+When selected, a component advertises its options under the Configuration Options window. A component can produce code that can take on various personalities at initialization or runtime. Options should be set appropriate to the needs of the application.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_i2c_component_options.png)
 
-**Pin settings** Not only are components connected to software modules, but connected to hardware pins. A critical step is to connect the software to peripherals, memory, graphics display,  or other items. The use of a board schematic is needed to appropriately perform pin settings.
+**Pin settings** 
+
+Not only are components connected to software modules, but connected to hardware pins. A critical step is to connect the software to peripherals, memory, graphics display,  or other items. The use of a board schematic is needed to appropriately perform pin settings.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_touch_pins.png)
 
