@@ -57,7 +57,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 # Creating New Project Tutorial Steps
 
-1. **Choose Project.**
+**Choose Project.**
 
 * In Categories: window, Click **Microchip Embedded**
 * In Projects window, Click **32-bit MPLAB Harmony Project**
@@ -67,7 +67,8 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
-2. **Framework Selection.** 
+**Framework Selection.** 
+
 * Set **Framework Path:** to your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation. 
 * Select **Convert to Relative Path for Configuration**
 * Click **Next**.
@@ -76,7 +77,8 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_manageframework.png)
 
-3. **Project Settings.**  
+**Project Settings.**  
+
 * set **Location:** field to `deep-dive`. This will create a directory for your deep-dive application.
 * Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
 * Set **Name:** field to `app-deep-dive`. This will be the name of your application displayed in MPLAB X. 
@@ -84,7 +86,8 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_namelocation.png)
 
-4. **Configuration Settings.** 
+**Configuration Settings.** 
+
 * Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
 * Select for **Device Family:** drop down, `ATSAM`. 
 * Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family.
@@ -99,7 +102,8 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
 
-5. **Configuration Database Setup.** 
+**Configuration Database Setup.** 
+
 * Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
 * Deselect all other packages.
 * Click **Launch**.
@@ -110,47 +114,53 @@ When Launch is complete, the Project Graph will display the following default co
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_default_pg.png)
 
-6. **Make Harmony Core Connections** 
+**Make Harmony Core Connections** 
 
-Because this is a Harmony based application, you will need to use the Harmony Core Service Component. Under Available Components, **expand** Harmony and **click** Core. When prompted to activate FreeRTOS, **click** No. You will also need the Time System Service.  
+Because this is a Harmony based application, you will need to use the Harmony Core Service Component. 
+* Under Available Components, **expand** Harmony and **click** Core. 
+* When prompted to activate FreeRTOS, **click** No. You will also need the Time System Service.  
 
-A Harmony component will list its Current Consumers and Available Consumers when a right click occurs on the its circle icons. Now right click the Core Service icon on Harmony Core Service component, select Available Consumers, then select TIME. Next, click the TMR icon on TIME System Service component, then select TC0.
+A Harmony component will list its Current Consumers and Available Consumers when a right click occurs on the its circle icons. 
+* Right click the Core Service icon on Harmony Core Service component, select Available Consumers, then select TIME. 
+* Next, click the TMR icon on TIME System Service component, then select TC0.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_selectime.png)
 
 On completion, your Project Graph window should look at the following image:
 
-7. **Make Graphics Connections** 
+**Make Graphics Connections** 
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. Under Available Components, **expand** Graphics>Middleware>Aria and **double click** Aria.
 
-Right click the GFX HAL icon on Aria component, select Satisfiers , then select GFX Core.
+* Right click the GFX HAL icon on Aria component, select Satisfiers , then select GFX Core.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_gfx_hal_satis.png)
 
-Right click the Display Driver diamond icon on the GFX Core component, select Satisfiers , then select LCC.
+* Right click the Display Driver diamond icon on the GFX Core component, select Satisfiers , then select LCC.
 
-Right click the SMC_CS diamond diamond icon on the LCC component, select Satisfiers , then select a SMC_CS0.
+* Right click the SMC_CS diamond diamond icon on the LCC component, select Satisfiers , then select a SMC_CS0.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_aria_project.png)
 
-9. **Make Touch Connections** 
+**Make Touch Connections** 
 
 This is a touch enabled application. You will need to use the MaXTouch Controller. Under Available Components, **expand** Input/Touch and **double click** MaXTouch Controller. MaXTouch component will need an I2C driver, and the I2C driver will need the TWIHSO peripheral. Setup the Satisfiers for each.
 
-Right click the Input System Service icon on MaxTouch Controller component, select Satisfiers , then select Input System Service.
+* Right click the Input System Service icon on MaxTouch Controller component, select Satisfiers , then select Input System Service.
 
-Right click the DRV_I2C icon on maXTouch Controller component, select I2C. Then right click I2C icon on I2C component and select TWIHSO.
+* Right click the DRV_I2C icon on maXTouch Controller component, select I2C. Then right click I2C icon on I2C component and select TWIHSO.
 
-Right click touch panel on maXTouch Controller component, select PDA TM4301B.
+* Right click touch panel on maXTouch Controller component, select PDA TM4301B.
 
 If the display needs to be configured, then you will need to launch Display Manager.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_launch_displaymanager.png)
 
-Right click the Graphics Display icon on PDA TM4301B component, select GFX Core.
+* Right click the Graphics Display icon on PDA TM4301B component, select GFX Core.
 
-You will need to tell Aria that touch is to be enabled. Select Aria, and click Configuration Options. Expand Code Generator Options and select "Enable Input Event Interface?"
+You will need to tell Aria that touch is to be enabled. 
+* Select Aria, and click Configuration Options. 
+* Expand Code Generator Options and select "Enable Input Event Interface?"
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_aria_enabletouch.png)
 
@@ -158,7 +168,7 @@ The final Project Graphics should is illustrated below:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_gfx_core_pg.png)
 
-10. **Pin Settings** 
+**Pin Settings** 
 
 Using the SAM E70 schematic obtained from the users guide, the following PINs are required for successful hardware communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
@@ -176,7 +186,7 @@ The final pin settings are as follows:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_e70_rgb_pins.png)
 
-11. **Create a UI design using the new project wizard** 
+**Create a UI design using the new project wizard** 
 
 * When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
 
@@ -190,31 +200,27 @@ The final pin settings are as follows:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 
-12. In the New Project Wizard, for the **Color Mode** step, 
+In the New Project Wizard, for the **Color Mode** step, 
 * Select `RGB_565` 
 * Click **NEXT**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.png)
 
-13. For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
+* For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.png)
-
-14. For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
+* For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
 
-15. **Generate Compile** 
+**Generate Compile** 
 
-Generate the application’s code for the first time. Select the **Generate Code** button of MHC’s window:
+* Generate the application’s code for the first time. Select the **Generate Code** button of MHC’s window:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Code.png)
 
-Save the project’s configuration. Enter for **File name:** `sam_e70`.
+* Save the project’s configuration. Enter for **File name:** `sam_e70`.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_save_database.PNG)
-
-Select `USER_ALL` as the Merge Strategy : 
+* Select `USER_ALL` as the Merge Strategy : 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Project%20USER_ALL.png)
 
@@ -230,12 +236,11 @@ Now the project’s initial software has been configured.
 * **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain recent user modifications.
 * **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
 
-
 A compilation error could occur if a pin name is undefined. 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
 
 
-16. **Program and Run**
+**Program and Run**
 
 **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
 
@@ -247,11 +252,15 @@ A compilation error could occur if a pin name is undefined.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
-17. Select **Run Main Project**. This button will build, program, and run the application.
+**Run Main Project**
+
+Select **Run Main Project**. This button will build, program, and run the application.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
-18. The following image should appear on the display:
+**Observe Display**
+
+The following image should appear on the display:
 
 The demonstration will display the following UI:
 
