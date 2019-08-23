@@ -149,7 +149,7 @@ Because this is a GFX enabled application, you will need to select a graphics li
 * Select Satisfiers 
 * Select SMC_CS0
 
-On completion, your Project Graph window should look at the following image:
+On completion, your Project Graph window should look similar to the following image:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_aria_project.png)
 
