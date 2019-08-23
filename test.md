@@ -26,6 +26,9 @@ this is interesting information
 
 # Set-up a project
 
+``` important::  Touchpad drivers must return the last X/Y coordinates even when the state is *LV_INDEV_STATE_REL*.
+```
+
 ## Get the library
 
 LittlevGL Graphics Library is available on GitHub: [https://github.com/littlevgl/lvgl](https://github.com/littlevgl/lvgl). 
