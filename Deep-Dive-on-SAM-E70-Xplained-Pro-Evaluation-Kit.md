@@ -23,7 +23,7 @@ The instructions also assume that you have acquired following hardware:
 # Deep-Dive on SAM E70
 
 ## Install MHC
-To install MHC, follow the [Harmony V3 MHC installation guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Upon completion, proceed to **Configure Hardware** steps below.
+To install MHC, follow the [Harmony V3 MHC installation guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Upon completion, proceed to **Configure Hardware**.
 
 ## Configure Hardware
 
