@@ -126,8 +126,6 @@ A Harmony component will list its Current Consumers and Available Consumers when
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_selectime.png)
 
-On completion, your Project Graph window should look at the following image:
-
 **Make Graphics Connections** 
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. Under Available Components, **expand** Graphics>Middleware>Aria and **double click** Aria.
@@ -139,6 +137,8 @@ Because this is a GFX enabled application, you will need to select a graphics li
 * Right click the Display Driver diamond icon on the GFX Core component, select Satisfiers , then select LCC.
 
 * Right click the SMC_CS diamond diamond icon on the LCC component, select Satisfiers , then select a SMC_CS0.
+
+On completion, your Project Graph window should look at the following image:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_aria_project.png)
 
@@ -259,8 +259,6 @@ Select **Run Main Project**. This button will build, program, and run the applic
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
 **Observe Display**
-
-The following image should appear on the display:
 
 The demonstration will display the following UI:
 
