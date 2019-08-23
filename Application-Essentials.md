@@ -39,8 +39,10 @@ A brief discussion of the growth and importance of graphics in modern embedded s
 ### Description
 The arrival of smartphones that incorporate feature-rich graphics and easy-to-use touch interfaces has changed user expectations for all types of products, from coffee makers to industrial control panels. Users now expect intuitive, touch-enabled user interfaces with rich colors and crisp designs in the simplest of products. Simple gestures like swipes and pinching are all part of the touch interactivity experience. When compared to designs of a decade ago, modern embedded graphics are significantly more sophisticated.
 
-When adding graphics to modern designs, a full-color display with touch capabilities has become a necessity. Every Graphical User Interface (GUI) involves three elements: images, text and geometric shapes. The use of fonts allows customization of text. Image formats such as JPEG or PNG may be used in lieu of raw uncompressed images, depending on the demands of the application. Graphics libraries with the capability to draw simple geometric shapes like circles and rectangles allow you to trade Central Processing Unit (CPU) cycles for storage and memory space.
+When adding graphics to modern designs, a full-color display with touch capabilities has become a necessity. Every Graphical User Interface (GUI) involves three elements: images, text and geometric shapes. The use of fonts allows customization of text. Image formats such as JPEG or PNG may be used in lieu of raw uncompressed images, depending on the demands of the application. Graphics libraries with the capability to draw simple geometric shapes like circles and rectangles allow you to trade processing cycles for storage and memory space.
+
 Modern graphics libraries use parameterized data structures called widgets to manage the three essential graphic elements. Widgets may also be used to create interactive touch elements such as buttons, slider bars or list wheels. Widgets are grouped into screens. Whether widgets are drawn in front or behind (the z-order) within the screen must be managed as well. One goal of any well-designed and organized GUI is to minimize pixel redraws that can occur when objects overlap.
+
 To build screens using widgets, a What-You-See-Is-What-You-Get (WYSIWIG) design tool is essential. The GUI design tool should provide a pixel-exact representation of screen objects and provide quick iterations of object edits. There are many components that a good GUI design should have.
 
 * **Language** – The GUI should support the user’s preferred language.
@@ -79,12 +81,17 @@ Here are the key reasons to use MPLAB Harmony Graphics Suite:
 MPLAB Harmony Graphics Suite is tightly integrated with MPLAB X Integrated Development Environment to provide an enhanced, interactive development environment.
 ### Description
 The GUI Editor provides an exact representation of the graphical design, eliminating the Tweak/Generate/Build/Load/Run iterative cycle needed when the physical display was the only way to see the design. It has the best multi-language font and string support of any available graphics suite.  In today’s worldwide market, it is essential that adding localization features be straightforward and quick. Strings are stored as an array of pointers to a glyph lookup table rather than an array of glyphs. This greatly reduces the cost of multi-language support using non-ASCII encoded fonts, such as Chinese and other languages with non-Roman alphabets.
+
 A full set of internal tools is provided to manage all the assets needed to build a GUI, including fonts, strings and images. Images can be imported into the application in one format and stored in an alternate format. Images can be compressed to trade off smaller memory footprint for more image processing.
+
 The memory footprint of all assets can be optimized using the Memory Configuration tool. This tool enables image compression or format translation to the image assets that use up the most memory. The Heap Estimator tool estimates heap usage for all widgets and image decoders used the application, minimizing wasted memory from a heap allocation.
 Support for multiple graphic layers and double buffering is built into the tool suite and can be enabled using a few mouse clicks. Animation using sprites is easily accomplished using double buffering. Video is also supported. Support for both on-chip and off-chip display drivers is provided.
+
 The Display Manager supports color encoding schemes from 8 bits per pixel using an 8-bit global Lookup Table (LUT) to 32 bits per pixel (32-bit RGBA blending). Using the global LUT replaces every pixel color value in frame buffers and images with just one byte that addresses a location in the global palette LUT. The Global Palette tool optimizes LUT values based on the images and color schemes used in the design to minimize posterization. Using the global palette LUT allows for double buffering on small memory devices, greatly improving graphics performance.
+
 Multiple widget color schemes are supported, allowing easy and low-overhead customization of the interface’s look.
 Managing application events, such as touches or swipes, is critical to building an effective GUI. The Event Manager tool supports events within the graphics stack and between the graphics stack and the application layer. In many cases, especially for events from one graphics widget to another, the Event Manager tool eliminates the need to write any code. In most other cases, an event code template is built by the Event Manager that can be customized to fully implement the required GUI behavior.
+
 MPLAB Harmony Graphics Suite provides a full set of graphical design elements or widgets:
 
 
@@ -135,10 +142,12 @@ Because all MPLAB Harmony Graphics Suite tools are tightly integrated into the M
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20Harmony%20Design%20Flow.png)
 
 The graphics library is optimized to utilize MPLAB Harmony Graphics Suite’s capabilities. It’s not a one-design-fits-all-processors library; it is focused solely on PIC32 or SAM devices. This library can take full advantage of PIC32 or SAM device features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller, when these features are available in the target processor.
+
 The available graphics application examples provide optimized graphic designs that wring the maximum graphics performance out of each target processor. The Advanced Topics section in the documentation discusses additional performance-enhancing techniques, such as “Draw Pipeline Options” and “Improving Touch Performance with Phantom Buttons.”
 
 ### It's Free
 MPLAB Harmony Graphics Suite is free to design with and use with our 32-bit microcontrollers.
+
 ### Description
 There are no upfront costs and MPLAB Harmony Graphics Suite is royalty-free for use with all PIC32 and SAM MCUs. Full source code is available in each release of MPLAB Harmony and there are no restrictions on user customization of this source code. Finally, it works with the free version of the MPLAB XC32 Compiler so no additional investment in compiler upgrades is needed.
 
@@ -149,12 +158,15 @@ There are no upfront costs and MPLAB Harmony Graphics Suite is royalty-free for 
 <p>
 
 Here is a brief description of how MPLAB Harmony Graphics Suite works.
+
 ### Description
+
 MPLAB Harmony Graphics Suite (MHGS) can be broken down into two parts: the development architecture and the application code architecture.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
 
 During graphics development, MHGS is launched from MPLAB Harmony Configurator (MHC). MHC supports the basic setup of the application’s code, including system clock setup, selection and configuration of drivers and display setup. MHGS supports the design of the application’s graphics, including font, string, and image management. The setup of color schemes and widgets is also supported by MHGS.
+
 To design a GUI, use the drag-and-drop interface in the GUI Editor and MHGS configures all the code needed to initialize, configure, and manage a context. Then MHC can generate the code.
 
 MHGC tools include:
