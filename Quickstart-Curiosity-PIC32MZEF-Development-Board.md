@@ -1,5 +1,3 @@
-https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104
-
 # Summary
 
 This topic describes the basic steps to create a graphics-enabled application from scratch using
@@ -33,25 +31,22 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 
 ## Configure Hardware
 
-PIC22 Curiosity 2.0 board configuration is connected to the display using the display ribbon cable. Programming connection is a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below: 
+PIC32 Curiosity 2.0 board configuration is connected to the display using the display ribbon cable. Programming connection is a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below: 
 
 ![](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_pic32ef_wqvga.png)
-
-
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_connect.png)
  
 ### Configure the 4.3” WQVGA Display 
-* Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
+* Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used with the PIC32 Curiosity 2.0 board.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_display_back.png)
 
 * Release the ribbon cable from the interposer board. 
-* Release the black clamp on the E70’s J2 connector and turn the display over. 
+* Release the black clamp on the PIC32MZEF’s J2 connector and turn the display over. 
 * Insert the ribbon cable into J2 and close the clamp.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_ribbon_cable.png)
 
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board.
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the PIC32 MZ EF board.
 
 ## Run MPLABX
 
@@ -82,22 +77,22 @@ PIC22 Curiosity 2.0 board configuration is connected to the display using the di
 
 3. **Project Settings.**  
 * The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
-* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
-* Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
+* Set **Folder:** field to `pic32_mzef`. This will be the name of the MPLAB X project folder configured for PIC32 Curiosity 2.0 board. 
+* Set **Name:** field to `my_quickstart`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_namelocation.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_namelocation.png)
 
 4. **Configuration Settings.** 
-* Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
-* Select for **Device Family:** drop down, `ATSAM`. 
-* Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family.
-* Select for **Target Device:** drop down, `ATSAME70Q21B`. 
+* Set **Name:** field to `pic32_mzef`. This will create a PIC32MZ folder for configuration settings.
+* Select for **Device Family:** drop down, `PIC32MZ`. 
+* Select for **Device Filter:** `2048`. This optional step helps narrow the possible device target selections to only this family.
+* Select for **Target Device:** drop down, `PIC32MZ2048EFM144`. 
 * Click **Finish**.
 
-![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
+![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `PIC32MZ2048EFM144` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_configsettings.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_configsettings.png)
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
@@ -116,15 +111,15 @@ PIC22 Curiosity 2.0 board configuration is connected to the display using the di
 
 * **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_default_pg.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_pg1.png)
 
 6. **Available Components BSP.**  
 * Expand **Board Support Packages (BSPs)**. 
-* Double-click **SAM E70 Xplained Ultra BSP** component.
+* Double-click **PIC32MZ Curiosity 2.0 BSP** component.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components1.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_bsp.png)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph2.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_pg2.png)
 
 7. **Available Components Template.** 
 * Expand **Graphics/Templates**. 
@@ -139,7 +134,7 @@ PIC22 Curiosity 2.0 board configuration is connected to the display using the di
 
 * **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_project_graph3.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_pg3.PNG)
 
 8. Launch the **Graphics Composer** from the MHC/Tools Menu:
 
@@ -179,9 +174,9 @@ The MHGC window will display the following image:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Code.png)
 
-Save the project’s configuration. Enter for **File name:** `sam_e70`.
+Save the project’s configuration. Enter for **File name:** `pic32_mzef`.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_save_database.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzcu_savedb.png)
 
 Select `USER_ALL` as the Merge Strategy : 
 
