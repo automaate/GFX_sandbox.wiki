@@ -31,7 +31,7 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 
 ## Configure Hardware
 
-PIC32 Curiosity 2.0 board configuration is connected to the display using the display ribbon cable. Programming connection is a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below: 
+PIC32 Curiosity 2.0 board is connected to the display using the display ribbon cable. Programming is a board to PC link using a standard USB A to micro-B cable. The connection, illustrated below, provides power and debug communication.
 
 ![](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_pic32ef_wqvga.png)
  
@@ -46,7 +46,7 @@ PIC32 Curiosity 2.0 board configuration is connected to the display using the di
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_ribbon_cable.png)
 
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the PIC32 MZ EF board.
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the Curiosity PIC32MZEF board.
 
 ## Run MPLABX
 
