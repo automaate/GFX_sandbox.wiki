@@ -5,7 +5,7 @@
 
 ## License
 
-MPLAB® Harmony Graphics Suite and its preferred graphics library is available for free. [Download using MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki).  A licensing plan may be required, if you [integrate with a 3rd-party graphics library](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). For information on what is included in a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please [read release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
+MPLAB® Harmony Graphics Suite and its preferred graphics library is available for free. [Download using MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki).  A licensing plan may be required, if you [integrate with a 3rd-party graphics library](https://github.com/automaate/GFX_sandbox/wiki/Integrate-a-3rd-party-Graphics-Library). For information on what is included in a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please [read release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
 ## Try a pre-built
 [Flash a quickstart demo](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) or [flash a signature application](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps). 
