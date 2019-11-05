@@ -1,13 +1,18 @@
 # **MPLAB® Harmony Graphics Suite**
 
 ## Summary
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) MPLAB® Harmony Graphics Suite is an extension of the MPLAB ecosystem for creating embedded graphic firmware solutions on Microchip 32-bit microcontroller and microprocessor products. Find [MPLAB Harmony Device Support](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) which include PIC32 and SAM family of devices.
+![Microchip Technology](images/mhgs.png) MPLAB® Harmony Graphics Suite is an extension of the MPLAB ecosystem for creating embedded graphic firmware solutions on Microchip 32-bit microcontroller and microprocessor products. [Find MPLAB® Harmony device support](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) which include PIC32 and SAM family of devices.
 
 ## License
 
-MPLAB Harmony Graphics Suite is available for free. For information on what is included in a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
+MPLAB® Harmony Graphics Suite and its preferred graphics library is available for free. [Download using MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki).  A licensing plan may be required, if you [integrate with a 3rd-party graphics library](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). For information on what is included in a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please [read release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
-## Development Environment
+## Try a pre-built
+[Flash a quickstart demo](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) or [flash a signature application](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/gfx_apps). 
+
+
+
+## What is MPLAB® Harmony Graphics Suite?
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/graphics_suite.png)
 
