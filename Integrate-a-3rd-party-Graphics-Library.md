@@ -10,7 +10,7 @@ Blank is component within MHC. It is a gui-less library facility through which a
 
 # Third-party QuickStart Tutorials
 
-* [emWin QuickStart on Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5)
+* [emWin QuickStart on Multimedia Expansion Board II](https://github.com/automaate/GFX_sandbox/wiki/emWin-QuickStart-on-Multimedia-Expansion-Board-II)
 
 
 ### Next Steps
