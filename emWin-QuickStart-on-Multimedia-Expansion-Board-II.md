@@ -40,7 +40,7 @@ On the MEB II, the EBIWE and LCD_PCLK (J9) must be jumpered to use the internal 
  
 Connect the PIC32MZ EF Starter Kit to the MEB II board 
 
-![](images/mebii_mzef_connection.png)
+![](images/pic32_mzef_mebii_under.png)
 
 ### Configure the 4.3” WQVGA Display 
 * Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
