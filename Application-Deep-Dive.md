@@ -25,7 +25,7 @@ Note: This tutorial does not use Board Support Packages or Graphics Templates. T
 # Deep Dive Tutorials
 
 * [Deep-Dive on SAME70 Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/Deep-Dive-on-SAM-E70-Xplained-Pro-Evaluation-Kit)
-
+* [Deep Dive Curiosity 2.0 PIC32MZEF Development Board](https://github.com/automaate/GFX_sandbox/wiki/Deep-Dive-Curiosity-2.0-PIC32MZEF-Development-Board)
 
 ### Next Steps
 
