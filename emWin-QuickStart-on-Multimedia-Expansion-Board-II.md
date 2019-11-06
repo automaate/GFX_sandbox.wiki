@@ -1,9 +1,11 @@
 # Summary
 
 This topic describes the basic steps to create a graphics-enabled application from scratch using
-[SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113). It starts with a blank MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
+[Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5). It starts with a new MPLAB® project and finishes with a graphics application equivalent to emwin_quickstart.
 
 # Description
+
+The emWin quickstart guide will use the GUIBuilder designer instead of the Aria graphics composer designer.  GUIBuilder creates a layout from emWin widgets and generates a “resource array” into one or more .C files.
 
 The instructions in this tutorial assume that you have already installed following software:
 
@@ -13,7 +15,7 @@ The instructions in this tutorial assume that you have already installed followi
 
 The instructions also assume that you have acquired following hardware:
 
-* [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
+* [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) 
 * Display Module (choose one)
     *   [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
     *   [Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2). 
@@ -31,10 +33,15 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 
 ## Configure Hardware
 
-SAM E70 Xplained Ultra board configuration is simply a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below: 
+On the MEB II, the EBIWE and LCD_PCLK (J9) must be jumpered to use the internal SRAM for graphics frame buffer. The J9 jumper is located on the bottom of the MEB II board, beneath where the starter kit is plugged into the board. Refer to the following figure for the exact location.
 
-![](images/quickstart_e70_connect.png)
+
+![](images/QSG%209-Internal%20Memory.png)
  
+Connect the PIC32MZ EF Starter Kit to the MEB II board 
+
+![](images/mebii_mzef_connection.png)
+
 ### Configure the 4.3” WQVGA Display 
 * Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
 
@@ -77,22 +84,23 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 **Project Settings.**  
 * The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
-* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
-* Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
+* Set **Folder:** field to `pic32mzef_mebii`. This will be the name of the MPLAB X project folder configured for SAM E70. 
+* Set **Name:** field to `my_quickstart`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
-![Microchip Technology](images/quickstart_namelocation.png)
+![Microchip Technology](images/pic32_mzef_mebii.png)
 
 **Configuration Settings.** 
-* Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
-* Select for **Device Family:** drop down, `ATSAM`. 
-* Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family.
-* Select for **Target Device:** drop down, `ATSAME70Q21B`. 
+* Set **Name:** field to `mzef_mebii`. This will create a mzef_mebii folder for configuration settings.
+* Select for **Device Family:** drop down, `PIC32MZ`. 
+* Select for **Device Filter:** `2048`. This optional step helps narrow the possible device target selections to only this family.
+* Select for **Target Device:** drop down, `PIC32MZ2048EFM144`. 
 * Click **Finish**.
 
 ![Note](images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
-![Microchip Technology](images/quickstart_configsettings.png)
+![Microchip Technology](images/pic32_mzef_mebii_confsettings.png)
+)
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
@@ -111,15 +119,15 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 * **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
 
-![Microchip Technology](images/quickstart_e70_default_pg.png)
+![Microchip Technology](images/quickstart_mzcu_pg1.png)
 
 **Available Components BSP.**  
 * Expand **Board Support Packages (BSPs)**. 
-* Double-click **SAM E70 Xplained Ultra BSP** component.
+* Double-click **PIC32MZ EF Starter Kit BSP** component.
 
-![Microchip Technology](images/cnga_available_components1.png)
+![Microchip Technology](images/pic32_mzef_mebii_bsp.png)
 
-![Microchip Technology](images/cnga_project_graph2.png)
+![Microchip Technology](images/pic32_mzef_mebii_pg2.png)
 
 **Available Components Template.** 
 * Expand **Graphics/Templates**. 
@@ -132,89 +140,23 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
    * "...automatically make these connections?", select Yes. 
    * "...deactivate these components?", select Yes.
 
+* **Deactivate**. This emWin solution leverage much of the Aria hal, but not the Aria library. Remove Aria library from the Project Graph.
+
+![Microchip Technology](images/pic32_mzef_mebii_rmaria.png)
+
+* **Deactivate**. This emWin solution leverage much of the Aria hal, but not the Aria library. Remove Aria library from the Project Graph.
+
+* **Activate**. Add Aria Graphics Library to the Project Graph.
+
+![Microchip Technology](images/pic32_mzef_mebii_addemwin.png)
+
 * **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
 
-![Microchip Technology](images/cnga_project_graph3.png)
+![Microchip Technology](images/pic32_mzef_mebii_pg3.png)
 
-**Graphics Composer**
+**GUIBuilder**
 
-Launch the **Graphics Composer** from the MHC/Tools Menu:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Launch%20MHGC.png)
-
-* When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
-
-![Microchip Technology](images/quickstart_gc_newproject.png)
-
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
-
-* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
-
-In the New Project Wizard, for the **Color Mode** step, 
-* Select `RGB_565` 
-* Click **NEXT**.
-
-![Microchip Technology](images/cnga_color_mode.png)
-
-**Memory Size**
-
-For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
-
-![Microchip Technology](images/cnga_memory_size.png)
-
-**Project Type**
-
-For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
-
-![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
-
-The MHGC window will display the following image:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
-
-**Generate Code**
-
-Generate the application’s code for the first time. Select the **Generate Code** button of MHC’s window:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Generate%20Code.png)
-
-Save the project’s configuration. Enter for **File name:** `sam_e70`.
-
-![Microchip Technology](images/cnga_save_database.png)
-
-Select `USER_ALL` as the Merge Strategy : 
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Generate%20Project%20USER_ALL.png)
-
-Click Generate: 
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Click%20Generate.png)
-
-Now the project’s initial software has been configured.
-
-**NOTE**: Here is a brief explanation of the different merge strategies that are available:
-* **ALL**: The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
-* **USER_ALL**: The user will always be prompted with a merge window for all generated files that contain user modifications.
-* **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain recent user modifications.
-* **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
-
-**Project Properties dialog.**
-
-Right mouse click on the project’s name and bring up the Project Properties dialog
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
-
-* Under **Hardware Tool**, select `EDBG`. 
-* Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
-* Click OK.
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
-
-**Run Main Project**
+Copy the `emwin_gui` folder, `app.c` and `app.h` file from the `gfx/apps/emwin_quickstart` folder under your MPLAB Harmony release distribution. These files are required to render the appropriate UI screens.
 
 Select **Run Main Project**. This button will build, program, and run the application.
 
@@ -224,7 +166,7 @@ Select **Run Main Project**. This button will build, program, and run the applic
 
 The following image should appear on the display:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
+![Microchip Technology](images/pic32_mzef_mebii_home.png)
 
 Next Steps
 * Learn how to add events to the project: [Adding Event to a Graphics Application ](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Adding-Event-to-a-Graphics-Application)
