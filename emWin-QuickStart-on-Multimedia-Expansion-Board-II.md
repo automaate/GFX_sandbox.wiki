@@ -36,7 +36,7 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 On the MEB II, the EBIWE and LCD_PCLK (J9) must be jumpered to use the internal SRAM for graphics frame buffer. The J9 jumper is located on the bottom of the MEB II board, beneath where the starter kit is plugged into the board. Refer to the following figure for the exact location.
 
 
-![](images/QSG%209-Internal%20Memory.png)
+![](images/pic32_mzef_mebii_j9right.png)
  
 Connect the PIC32MZ EF Starter Kit to the MEB II board 
 
