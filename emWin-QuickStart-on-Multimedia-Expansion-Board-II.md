@@ -36,22 +36,22 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 On the MEB II, the EBIWE and LCD_PCLK (J9) must be jumpered to use the internal SRAM for graphics frame buffer. The J9 jumper is located on the bottom of the MEB II board, beneath where the starter kit is plugged into the board. Refer to the following figure for the exact location.
 
 
-![](images/pic32_mzef_mebii_j9right.png)
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_j9right.png)
  
 Connect the PIC32MZ EF Starter Kit to the MEB II board 
 
-![](images/pic32_mzef_mebii_under.png)
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_under.png)
 
 ### Configure the 4.3” WQVGA Display 
 * Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
 
-![Microchip Technology](images/quickstart_e70_display_back.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_display_back.png)
 
 * Release the ribbon cable from the interposer board. 
 * Release the black clamp on the E70’s J2 connector and turn the display over. 
 * Insert the ribbon cable into J2 and close the clamp.
 
-![Microchip Technology](images/quickstart_e70_ribbon_cable.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_ribbon_cable.png)
 
 ![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board.
 
@@ -69,7 +69,7 @@ Connect the PIC32MZ EF Starter Kit to the MEB II board
 * In Projects window, Click **32-bit MPLAB Harmony Project**
 * Click **Next**. 
 
-![Microchip Technology](images/quickstart_chooseproject.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_chooseproject.png)
 
 ![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
@@ -80,7 +80,7 @@ Connect the PIC32MZ EF Starter Kit to the MEB II board
 
 ![Important](images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
 
-![Microchip Technology](images/quickstart_manageframework.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_manageframework.png)
 
 **Project Settings.**  
 * The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
@@ -88,7 +88,7 @@ Connect the PIC32MZ EF Starter Kit to the MEB II board
 * Set **Name:** field to `my_quickstart`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
-![Microchip Technology](images/pic32_mzef_mebii.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii.png)
 
 **Configuration Settings.** 
 * Set **Name:** field to `mzef_mebii`. This will create a mzef_mebii folder for configuration settings.
@@ -99,41 +99,41 @@ Connect the PIC32MZ EF Starter Kit to the MEB II board
 
 ![Note](images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
-![Microchip Technology](images/pic32_mzef_mebii_confsettings.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_confsettings.png)
 )
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
-![Microchip Technology](images/cnga_launching_configurator.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
 
 **Configuration Database Setup.** 
 * Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
 * Deselect all other packages.
 * Click **Launch**.
 
-![Microchip Technology](images/deep-dive_confdbsetup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_confdbsetup.png)
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
-![Microchip Technology](images/cnga_launching_configurator.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
 
 * **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
 
-![Microchip Technology](images/quickstart_mzcu_pg1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_pg1.png)
 
 **Available Components BSP.**  
 * Expand **Board Support Packages (BSPs)**. 
 * Double-click **PIC32MZ EF Starter Kit BSP** component.
 
-![Microchip Technology](images/pic32_mzef_mebii_bsp.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_bsp.png)
 
-![Microchip Technology](images/pic32_mzef_mebii_pg2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pg2.png)
 
 **Available Components Template.** 
 * Expand **Graphics/Templates**. 
 * Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
 
-![Microchip Technology](images/cnga_available_components2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components2.png)
 
 * Several dialogs will be displayed during the process. When prompted to:
    * "...activate these components?", select Yes. 
@@ -142,17 +142,17 @@ Connect the PIC32MZ EF Starter Kit to the MEB II board
 
 * **Deactivate**. This emWin solution leverage much of the Aria hal, but not the Aria library. Remove Aria library from the Project Graph.
 
-![Microchip Technology](images/pic32_mzef_mebii_rmaria.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_rmaria.png)
 
 * **Deactivate**. This emWin solution leverage much of the Aria hal, but not the Aria library. Remove Aria library from the Project Graph.
 
 * **Activate**. Add Aria Graphics Library to the Project Graph.
 
-![Microchip Technology](images/pic32_mzef_mebii_addemwin.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_addemwin.png)
 
 * **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
 
-![Microchip Technology](images/pic32_mzef_mebii_pg3.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pg3.png)
 
 **GUIBuilder**
 
@@ -160,13 +160,13 @@ Copy the `emwin_gui` folder, `app.c` and `app.h` file from the `gfx/apps/emwin_q
 
 Select **Run Main Project**. This button will build, program, and run the application.
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
 **UI Display**
 
 The following image should appear on the display:
 
-![Microchip Technology](images/pic32_mzef_mebii_home.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_home.png)
 
 Next Steps
 * Learn how to add events to the project: [Adding Event to a Graphics Application ](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Adding-Event-to-a-Graphics-Application)
