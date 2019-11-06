@@ -169,4 +169,4 @@ The following image should appear on the display:
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_home.png)
 
 Next Steps
-* Learn how to add events to the project: [Adding Event to a Graphics Application ](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Adding-Event-to-a-Graphics-Application)
+* Learn more about emWin Tools: [Bitmap Converter, Font Converter](https://www.segger.com/products/user-interface/emwin/tools/tools-overview/#c27529)
