@@ -20,21 +20,6 @@ The instructions also assume that you have acquired following hardware:
     *   [Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2). 
 * Standard USB A to micro-B cable.
 
-# Deep-Dive on Curiosity PIC32MZEF 
-
-There are 3 primary steps to creating a graphics application for your hardware.
-
-1. Create a new project and configure clock for PIC32MZ EF.
-2. Configure Harmony components for graphics middleware and drivers
-3. Configure pins for external graphics communication
-4. Generate Code
-5. Add application code to project
-6. Build, program and observe outputs
-
-
-
-
-
 ## 1.1 Install the MPLAB® Harmony Configurator (MHC) Plug-in in the MPLAB® X IDE
 
 1. Verify that MHC is installed
@@ -65,7 +50,23 @@ PIC32 Curiosity 2.0 board is connected to the display using the display ribbon c
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the Curiosity PIC32MZEF board.
 
-## 1.2 Create MPLAB Harmony v3 Project using MPLAB X IDE
+
+# Deep-Dive on Curiosity PIC32MZEF 
+
+The primary steps to create a graphics application for your hardware are:
+
+1. Create a new project and configure clock for PIC32MZ EF.
+    1.1 Create MPLAB Harmony v3 Project using MPLAB X IDE
+    1.2 Verify Clock Settings
+2. Configure Harmony components for graphics middleware and drivers
+3. Configure pins for external graphics communication
+4. Generate Code
+5. Add application code to project
+6. Build, program and observe outputs
+
+# 1. Create a new project and configure clock for PIC32MZ EF.
+
+## 1.1 Create MPLAB Harmony v3 Project using MPLAB X IDE
 
 1. Select **File > New Project** from the main IDE menu.
 
@@ -120,11 +121,19 @@ Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/launched_mhc_view.png)
 
-8. Before proceeding, set up the compiler toolchain. Click on the **Projects** tab on the top left pane. Right click on the project name **my_quickstart** and go to **Properties**.
+8. Before proceeding, set up the compiler toolchain. Click on the **Projects** tab on the top left pane. Right click on the project name **my_board** and go to **Properties**.
 
 Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Click on **Apply** and then click on **OK**.
 
-## Make Core Component Connections 
+## 1.2 Verify Clock Settings
+
+1. Launch **Clock Easy View** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_open.png)
+
+# 2. Configure Harmony components for graphics middleware and drivers
+
+## 2.1 Make Core Component Connections 
 
 1. Because this is a Harmony based application, you will need to use the Harmony Core Service Component. 
 
@@ -147,7 +156,7 @@ A Harmony component will list its Current Consumers and Available Consumers when
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coretimer.png)
 
-**Make Graphics Connections** 
+## 2.1 Make Graphics Connections
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use emWin. 
 
@@ -197,8 +206,7 @@ The final Project Graphics should is illustrated below:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_deepfinal.png)
 
-## Pin Settings
-
+# 3. Configure pins for external graphics communication
 
 Using the Curiosity PIC32MZ EF 2.0 Development Board schematic obtained from the [user guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
@@ -220,7 +228,7 @@ For appropriate pin settings, see Graphics Connector/GFX Card Interface Table 1-
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_reset.png)
 
-## Generate Code
+# 4. Generate Code
 
 1. When done, before generating code, click Save MHC State as shown below.
 
@@ -248,7 +256,7 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 8. Build the code by clicking on the **Clean and Build** icon ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/build.png) and verify that the project builds successfully.
 
-## Add emWin application code to the project
+# 5. Add application code to project
 
 The application is already developed and is available in the main.c, app.c, and app.h. The app.c file contains the application logic. It also contains placeholders that you will populate with necessary code in the next step.
 
@@ -256,7 +264,7 @@ The application is already developed and is available in the main.c, app.c, and 
 
 You are now ready to build the code!
 
-# Build, program and observe the outputs
+# 6. Build, program and observe outputs
 
 1. Verify that the display is connected to GFX Connector on the Curiosity PIC32MZ EF 2.0 Development Board.
 
