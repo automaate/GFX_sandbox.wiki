@@ -127,9 +127,15 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 ## 1.2 Verify Clock Settings
 
-1. Launch **Clock Easy View** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
+1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_open.png)
+
+A new tab, Clock Diagram, is opened in the project’s main window.
+
+2. Click on the Clock Diagram tab, scroll to the right and verify that the **Main Clock** is set to 200 MHz.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_setup.png)
 
 # 2. Configure Harmony components for graphics middleware and drivers
 
@@ -258,9 +264,9 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 # 5. Add application code to project
 
-The application is already developed and is available in the main.c, app.c, and app.h. The app.c file contains the application logic. It also contains placeholders that you will populate with necessary code in the next step.
+The application is already developed and is available in the `main.c`, `app.c`, and `app.h`. The app.c file contains the application logic. It also contains placeholders that you will populate with necessary code in the next step.
 
-* Go to the getting_started C:\Harmony3\gfx\apps\emwin_quickstart\firmware\src folder and replace (over-write) the pre-developed main.c, app.c, and app.h file to your firmware\src folder.  Also, copy the emwin folder from C:\Harmony3\gfx\apps\emwin_quickstart\firmware\src to your firmware\src folder.
+* Go to the getting_started `C:\Harmony3\gfx\apps\emwin_quickstart\firmware\src` folder and replace (over-write) the pre-developed main.c, app.c, and app.h file to your firmware\src folder.  Also, copy the emwin folder from C:\Harmony3\gfx\apps\emwin_quickstart\firmware\src to your firmware\src folder.
 
 You are now ready to build the code!
 
@@ -302,4 +308,4 @@ A compilation error could occur if a pin name is undefined.
 
 The demonstration will display the following UI:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_running.png) 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_emwin.png) 
