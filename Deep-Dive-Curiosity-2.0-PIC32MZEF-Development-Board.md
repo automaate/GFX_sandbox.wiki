@@ -288,6 +288,10 @@ You are now ready to build the code!
 
 The deep-dive should build and program successfully.
 
+The demonstration will display the following UI:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_emwin.png) 
+
 # Observations
 
 You observed that the application displayed the home screen. You were able to change screens and control widgets.
@@ -306,6 +310,3 @@ A compilation error could occur if a pin name is undefined.
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
 
 
-The demonstration will display the following UI:
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_emwin.png) 
