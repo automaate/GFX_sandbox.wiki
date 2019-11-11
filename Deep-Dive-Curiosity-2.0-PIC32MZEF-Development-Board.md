@@ -1,10 +1,10 @@
 # Summary
 
-This topic describes the basic steps using schematics to create a graphics-enabled application on the [Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104). These steps do not use Harmony Board Support Package (BSP) or Graphics Template.
+This topic describes the basic steps to create a graphics-enabled application on the [Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104) using schematics found in the [Curiosity PIC32MZ EF 2.0 Development Board Users Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf). These steps do not use Harmony Board Support Package (BSP) or Graphics Template.
 
 # Description
 
-The Harmony Board Support Package (BSP) and Graphics Template serve as convenience facilities which automatically configure the MPLAB Harmony software specific to the device. While these facilities exist for our developments kits, they may not work for customer boards. This guide uses the Curiosity 2.0 PIC32MZEF and schematics to demonstration software configuration without a BSP.
+The Harmony Board Support Package (BSP) and Graphics Template serve as convenience facilities which automatically configure the MPLAB Harmony software specific to the device. While these facilities exist for our developments kits, they may not work for customer boards. This guide uses the Curiosity 2.0 PIC32MZEF and schematics to demonstration software configuration without a BSP. An understanding of this guide will help a customer create a graphics application using their schematics on their PIC32MZEF solution.
 
 The instructions in this tutorial assume that you have already installed following software:
 
