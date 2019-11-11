@@ -8,55 +8,30 @@ The Harmony Board Support Package (BSP) and Graphics Template serve as convenien
 
 The demonstration will render the following image on the display:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_emwin.png) 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
 
 # Materials
 
-## Hardware
-|Tool |Description|
+## Hardware 
+
+|Hardware|Description|
 |----|----|
-| [Curiosity 2.0 PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104)| |
-| 4.3" WQVGA Display Module | [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). |
-|  | [Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2) |
-| Standard USB A to micro-B cable||
+| [Curiosity 2.0 PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104)|Development Board |
+| [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). | High-Performance 4.3" WQVGA Display Module |
+| [WQVGA Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2) |  Alternative High-Performance 4.3" WQVGA Display Module if an MEB-II board is available |
+| Standard USB A to micro-B cable| PC debugging connector. |
 
-## Software
+> **_NOTE:_** The Curiosity PIC32MZ EF 2.0 Development Board includes an on-board Embedded Debugger (EDBG), which requires no additional hardware to get started. For programming/debugging, the EDBG connects to the host PC through the USB micro-B connector on the Curiosity PIC32MZ EF 2.0 Development Board.
 
-
-
-
-The instructions in this tutorial assume that you have already installed following software:
-
-* [MPLAB® X Integrated Development Environment](https://www.microchip.com/mplab/mplab-x-ide) v5.15 or later
-* [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) v2.20 or later
-* [MPLAB® Harmony 3 Configurator](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
-
-The instructions also assume that you have acquired following hardware:
-
-* [Curiosity 2.0 PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104)
-* 4.3" WQVGA Display Module (choose one)
-    *   [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
-    *   [Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2). 
-* Standard USB A to micro-B cable.
-
-## 1.1 Install the MPLAB® Harmony Configurator (MHC) Plug-in in the MPLAB® X IDE
-
-1. Verify that MHC is installed
-* Launch MPLAB X IDE from the Windows® Start Menu. Close any projects and files that are currently open.
-* Go to **Tools > Embedded**
-* You will see MPLAB® Harmony 3 Configurator in the menu
-
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/mhc_setup.png)
-
-If you don't see it in the menu, [install MHC.](https://microchipdeveloper.com/harmony3:mhc-overview#install).
-
-## Configure Hardware
+<details><summary>Hardware Setup</summary>
+<p>
 
 PIC32 Curiosity 2.0 board is connected to the display using the display ribbon cable. Programming is a board to PC link using a standard USB A to micro-B cable. The connection, illustrated below, provides power and debug communication.
 
 ![](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_pic32ef_wqvga.png)
  
-### Configure the 4.3” WQVGA Display 
+If your WQVGA display cable is connected to a interposer board, following these steps:
+
 * Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used with the PIC32 Curiosity 2.0 board.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_display_back.png)
@@ -68,7 +43,22 @@ PIC32 Curiosity 2.0 board is connected to the display using the display ribbon c
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_ribbon_cable.png)
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the Curiosity PIC32MZEF board.
+</p>
+</details>
 
+## Software
+
+|Software|Description|Install|
+|----|----|----|
+| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
+| [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) | v2.20 or later | [Install Compiler](https://microchipdeveloper.com/install:xc32)|
+| [MPLAB® Harmony 3 ](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| v3.5 or later | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
+
+
+> **_NOTE:_** This project has been verified to work with the following versions of software tools:
+MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
+
+> **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
 
 # Deep-Dive on Curiosity PIC32MZEF 
 
@@ -83,9 +73,9 @@ The primary steps to create a graphics application for your hardware are:
 5. Add application code to project
 6. Build, program and observe outputs
 
-# 1. Create a new project and configure clock for PIC32MZ EF.
+## 1. Create a new project and configure clock for PIC32MZ EF
 
-## 1.1 Create MPLAB Harmony v3 Project using MPLAB X IDE
+### 1.1 Create MPLAB Harmony v3 Project using MPLAB X IDE
 
 1. Select **File > New Project** from the main IDE menu.
 
@@ -144,7 +134,7 @@ Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Click on **Apply** and then click on **OK**.
 
-## 1.2 Verify Clock Settings
+### 1.2 Verify Clock Settings
 
 1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
 
@@ -156,9 +146,9 @@ A new tab, Clock Diagram, is opened in the project’s main window.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_setup.png)
 
-# 2. Configure Harmony components for graphics middleware and drivers
+## 2. Configure Harmony components for graphics middleware and drivers
 
-## 2.1 Make Core Component Connections 
+### 2.1 Make Core Component Connections 
 
 1. Because this is a Harmony based application, you will need to use the Harmony Core Service Component. 
 
@@ -181,7 +171,7 @@ A Harmony component will list its Current Consumers and Available Consumers when
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coretimer.png)
 
-## 2.1 Make Graphics Connections
+### 2.1 Make Graphics Connections
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use emWin. 
 
@@ -231,7 +221,7 @@ The final Project Graphics should is illustrated below:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_deepfinal.png)
 
-# 3. Configure pins for external graphics communication
+## 3. Configure pins for external graphics communication
 
 Using the Curiosity PIC32MZ EF 2.0 Development Board schematic obtained from the [user guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
@@ -253,7 +243,7 @@ For appropriate pin settings, see Graphics Connector/GFX Card Interface Table 1-
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_reset.png)
 
-# 4. Generate Code
+## 4. Generate Code
 
 1. When done, before generating code, click Save MHC State as shown below.
 
@@ -281,7 +271,7 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 8. Build the code by clicking on the **Clean and Build** icon ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/build.png) and verify that the project builds successfully.
 
-# 5. Add application code to project
+## 5. Add application code to project
 
 The application is already developed and is available in the `main.c`, `app.c`, and `app.h`. The app.c file contains the application logic. It also contains placeholders that you will populate with necessary code in the next step.
 
@@ -289,7 +279,7 @@ The application is already developed and is available in the `main.c`, `app.c`, 
 
 You are now ready to build the code!
 
-# 6. Build, program and observe outputs
+## 6. Build, program and observe outputs
 
 1. Verify that the display is connected to GFX Connector on the Curiosity PIC32MZ EF 2.0 Development Board.
 
@@ -311,17 +301,17 @@ The demonstration will display the following UI:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_emwin.png) 
 
-# Observations
+## Observations
 
 You observed that the application displayed the home screen. You were able to change screens and control widgets.
 
-# Review
+## Review
 
 You have successfully created a deep-dive application using MPLAB Harmony v3 on Curiosity PIC32MZ EF 2.0. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
 
 In this application, you used MPLAB® Harmony Configurator (MHC) to configure Curiosity PIC32MZ EF 2.0. You used MHC to add and coonnect components. You used Pin Configurator to set up the pins for display and maxTouch controller.=.
 
-# Summary
+## Summary
 
 This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a Curiosity PIC32MZ EF 2.0 Development Board with MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
