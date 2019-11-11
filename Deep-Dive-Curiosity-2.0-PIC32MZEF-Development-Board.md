@@ -277,7 +277,7 @@ The UI design is already developed. Use Graphics Composer to insert the design i
 
 Launch the **Graphics Composer** from the MHC/Tools Menu:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Launch%20MHGC.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Launch%20MHGC.png)
 
 * When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
 
@@ -285,33 +285,33 @@ Launch the **Graphics Composer** from the MHC/Tools Menu:
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 
 * In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 
 In the New Project Wizard, for the **Color Mode** step, 
 * Select `RGB_565` 
 * Click **NEXT**.
 
-![Microchip Technology](images/cnga_color_mode.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.png)
 
 **Memory Size**
 
 For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
 
-![Microchip Technology](images/cnga_memory_size.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.png)
 
 **Project Type**
 
 For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
 
-![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
 
 The MHGC window will display the following image:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
 
 You are now ready to build the code!
 
