@@ -4,7 +4,26 @@ This topic describes the basic steps to create a graphics-enabled application on
 
 # Description
 
-The Harmony Board Support Package (BSP) and Graphics Template serve as convenience facilities which automatically configure the MPLAB Harmony software specific to the device. While these facilities exist for our developments kits, they may not work for customer boards. This guide uses the Curiosity 2.0 PIC32MZEF and schematics to demonstration software configuration without a BSP. An understanding of this guide will help a customer create a graphics application using their schematics on their PIC32MZEF solution.
+The Harmony Board Support Package (BSP) and Graphics Template serve as convenience facilities which automatically configure the MPLAB Harmony software specific to the device. While these facilities exist for our developments kits, they may not work for customer boards. An understanding of this guide will help a customer create a graphics application using their schematics on their PIC32MZEF solution.
+
+The demonstration will render the following image on the display:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_emwin.png) 
+
+# Materials
+
+## Hardware
+|Tool |Description|
+|----|----|
+| [Curiosity 2.0 PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104)| |
+| 4.3" WQVGA Display Module | [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). |
+|  | [Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2) |
+| Standard USB A to micro-B cable||
+
+## Software
+
+
+
 
 The instructions in this tutorial assume that you have already installed following software:
 
