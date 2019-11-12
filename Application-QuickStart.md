@@ -22,7 +22,7 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 -->
 * [QuickStart on SAME70 Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart----SAME70-Xplained-Pro-Evaluation-Kit)
 * [QuickStart on Curiosity 2.0 PIC32MZEF Development Board](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Curiosity-2.0-PIC32MZEF-Development-Board)
-* [Deep Dive Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/Deep-Dive-Curiosity-2.0-PIC32MZEF-Development-Board)
+* [QuickStart on Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/Deep-Dive-Curiosity-2.0-PIC32MZEF-Development-Board)
 
 
 ### Next Steps
