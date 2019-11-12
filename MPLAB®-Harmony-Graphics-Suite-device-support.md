@@ -1,6 +1,6 @@
 ## Summary
 
-MPLAB® Harmony Graphics Suite produces highly integrated and tightly coupled solutions for Microchip 32-bit microcontrollers and microprocessors using  [graphics development boards](https://www.microchip.com/design-centers/graphics/development-boards). Together, MPLAB® Harmony Graphics Suite examples on Microchip development boards provide customers a headstart on their designs.
+MPLAB® Harmony Graphics Suite produces highly integrated and tightly coupled solutions for Microchip 32-bit microcontrollers and microprocessors using  [graphics development boards](https://www.microchip.com/design-centers/graphics/development-boards). Together, the MPLAB® Harmony Graphics Suite examples on Microchip development boards provide customers a headstart on their designs.
 
 ## Quickstart and Utility Examples
 
