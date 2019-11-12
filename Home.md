@@ -1,11 +1,11 @@
 # **MPLAB® Harmony Graphics Suite**
 
 ## Summary
-![Microchip Technology](images/mhgs.png) MPLAB® Harmony Graphics Suite is an extension of the MPLAB ecosystem for creating embedded graphic firmware solutions on Microchip 32-bit microcontroller and microprocessor products. [Find MPLAB® Harmony device support](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support) which include PIC32 and SAM family of devices.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png)MPLAB® Harmony Graphics Suite is a free fast to market, graphics software development environment for [MPLAB Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony). Find [MPLAB® Harmony Graphics Suite device support](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support).
 
 ## License
 
-MPLAB® Harmony Graphics Suite and its preferred graphics library is available for free. [Download using MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki).  A licensing plan may be required, if you [integrate with a 3rd-party graphics library](https://github.com/automaate/GFX_sandbox/wiki/Integrate-a-3rd-party-Graphics-Library). For information on what is included in a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please [read release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
+MPLAB® Harmony Graphics Suite is available for free. [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#install).  A licensing plan may be required, if you [integrate with a 3rd-party graphics library](https://github.com/automaate/GFX_sandbox/wiki/Integrate-a-3rd-party-Graphics-Library). For information on what is included in a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please [read release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
 ## Try a pre-built
 [Flash a quickstart demo](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) or [flash a signature application](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps). 
