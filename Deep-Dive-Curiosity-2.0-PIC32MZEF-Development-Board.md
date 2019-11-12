@@ -83,19 +83,24 @@ The primary steps to create a graphics application for your hardware are:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_creation_setup.png)
 
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If “32-Bit MPLAB Harmony 3 Project” is not displayed, [install MHC](https://microchipdeveloper.com/harmony3:mhc-overview#install).
+> **_NOTE:_** If “32-Bit MPLAB Harmony 3 Project” is not displayed, [install MHC](https://microchipdeveloper.com/harmony3:mhc-overview#install).
 
 3. In the **Framework Path** edit box, browse to the folder you downloaded the framework to. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
 
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
+> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_path_setup.png)
 
 4. In the **Project Settings** window, apply the following settings:
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
-    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “pic32_mzef” to create a pic32_mzef.X folder.
-    * **Name**: Enter the project’s logical name as “my_board”. This is the name that will be shown from within the MPLAB X IDE.
+    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**pic32_mzef**” to create a **pic32_mzef.X** folder.
+
+> **_NOTE:_** This must be a valid directory name for your operating system.
+
+    * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB X IDE.
+
+> **_NOTE:_**  The Path box is read-only. It will update as you make changes to the other entries.
 
     * Click Next to proceed to Configuration Settings.
 
@@ -105,22 +110,20 @@ The primary steps to create a graphics application for your hardware are:
 
     * **Name**: Enter the configuration name as “pic32_mzef”.
     * **Target Device**: Select “**PIC32MZ2048EFM144**” as the target device.
+
+> **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
+
     * After selecting the target device, click **Finish** to launch the MHC.
-
-
-![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `PIC32MZ2048EFM144` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_setup_finish.png)
 
-* When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
+> **_NOTE:_** The New Project Wizard opens a Configuration Database Setup window to allow you to review the packages that will be used by the current project.
 
 6. While the MHC tool launches, it will ask for the packages to be loaded. In the **Load** checkboxes list, select the **gfx**, **core**, and **bsp** packages and unselect all other packages.
 
-Click **Launch** to launch the MHC Configurator tool with the selected packages.
-
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhc_launch_step.png)
+
+Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
@@ -132,7 +135,13 @@ Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 8. Before proceeding, set up the compiler toolchain. Click on the **Projects** tab on the top left pane. Right click on the project name **my_board** and go to **Properties**.
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_view.png)
+
 Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Click on **Apply** and then click on **OK**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/xc32_setup.png)
+
+
 
 ### 1.2 Verify Clock Settings
 
@@ -142,7 +151,7 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 A new tab, Clock Diagram, is opened in the project’s main window.
 
-2. Click on the Clock Diagram tab, scroll to the right and verify that the **Main Clock** is set to 200 MHz.
+2. Click on the Clock Diagram tab, scroll to the right and verify that **SYSCLK** is set to 200 MHz.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_setup.png)
 
@@ -161,7 +170,7 @@ Double click or drag and drop **Core** to add the Harmony Core Service to the pr
 
 2. You will also need the Time System Service.  
 
-A Harmony component will list its Current Consumers and Available Consumers when a right click occurs on the its circle icons. 
+> **_NOTE:_** Harmony components lists Current Consumers and Available Consumers when a right click occurs on the circle icons. 
 
 * On the Harmony Core Service component, right click the Core Service icon on Harmony Core Service component, select **Available Consumers**, then select **TIME**.
 
@@ -171,55 +180,51 @@ A Harmony component will list its Current Consumers and Available Consumers when
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coretimer.png)
 
-### 2.1 Make Graphics Connections
+### 2.1 Make Graphic Component Connections
 
-Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use emWin. 
+Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. 
 
-1. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop RTC to add the emWin graphics library to the project graph. Double click or  and **double click** emWin.
+1. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Aria to add the Aria graphics library to the project graph.
 
-2. On the emWin component, right click the GFX HAL, select Satisfiers, and select GFX Core.
+2. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_halselect.png)
 
-3. On the GFX Core component, right click the Display Driver icon, select Satisfiers, and select LCC.
+3. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **LCC**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_lccselect.png)
 
-4. On the LCC component, right click EBI_CS diamond icon, select Satisfiers, and select EBI (ebi).
+4. On the **LCC** component, right click **EBI_CS** diamond icon, select **Satisfiers**, and select **EBI (ebi)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_ebiselect.png)
 
-5. On the GFX Core component, right click Graphics Display diamond icon, select Satisfiers, and select PDA TM4301B. (gfx_disp_pdatm4301b_480x272).
+5. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_4301select.png)
 
-6. On the PDA TM4301B component, right click Touch Panel diamond icon, select Satisfiers, and select MaXTouch Controller. (gfx_maxtouch_controller).
+6. On the PDA TM4301B component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_mxtselect.png)
 
-7. On the MaXTouch Controller component, right click DRV_I2C  diamond icon, select Satisfiers, and select I2C (drv_i2c).
+7. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2cselect.png)
 
-8. On the MaXTouch Controller component, right click Input System Service circle icon, select Satisfiers, and select Input System Service (sys_input).
+8. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_sysinselect.png)
 
-9. On the I2C Driver component, right click Input I2C diamond icon, select Satisfiers, and select I2C1 (i2c1).
+9. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **I2C1 (i2c1)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2c1select.png)
 
-On completion, your Project Graph window should look similar to the following image:
+On completion, your **Project Graph** window should look similar to the following image:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_aria_project.png)
 
-If the display needs to be configured, then you will need to launch Display Manager.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
+If the display needs to be configured, then you will need to launch **Display Manager**.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_launch_displaymanager.png)
-
-The final Project Graphics should is illustrated below:
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_deepfinal.png)
 
 ## 3. Configure pins for external graphics communication
 
@@ -229,17 +234,25 @@ For appropriate pin settings, see Graphics Connector/GFX Card Interface Table 1-
 
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/open_pin_configuration.png)
+
 2. Select the MHC Pin Settings tab and sort the entries by Port names as shown below.
 
-* Scroll down to the RB6 (Pin #) as shown below and 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/ports_pin_setup.png)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_backlight.png)
+* Scroll down to the RB6 (Pin #37) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INTF_PIN_BACKLIGHT**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
 
-* Scroll down to the RB6 (Pin #) as shown below and 
+* Scroll down to the RD0 (Pin #104) as shown below. Set **Function** to **GPIO**, set **Name** field to **BSP_MAXTOUCH_CHG**. Set **DIRECTION** to **IN**. Set **LATCH** to **LOW**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_mxtchg.png)
 
-* Scroll down to the RB6 (Pin #) as shown below and 
+* Scroll down to the RJ14 (Pin #29) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_RESET**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
+
+* Scroll down to the RJ14 (Pin #51) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_HSYNC**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
+
+* Scroll down to the RK1 (Pin #52) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_VSYNC**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
+
+* Scroll down to the RK3 (Pin #53) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_DE**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_reset.png)
 
