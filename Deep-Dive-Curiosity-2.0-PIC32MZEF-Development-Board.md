@@ -230,7 +230,13 @@ If the display needs to be configured, then you will need to launch **Display Ma
 
 Using the Curiosity PIC32MZ EF 2.0 Development Board schematic obtained from the [user guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
-For appropriate pin settings, see Graphics Connector/GFX Card Interface Table 1-9. Graphics Pinout.
+For appropriate pin settings, see **1.11 Graphics Connector/GFX Card Interface** Table 1-9. Graphics Pinout.
+
+The following images communicate the Pin Description to Port Mapping needed assign the appropriate names in the Pin Settings configuration table. It is helpful that customers create create a similar table of ports for their boards.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_3.png)
 
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
 
@@ -238,7 +244,7 @@ For appropriate pin settings, see Graphics Connector/GFX Card Interface Table 1-
 
 2. Select the MHC Pin Settings tab and sort the entries by Port names as shown below.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/ports_pin_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/ports_pins_setup.png)
 
 * Scroll down to the RB6 (Pin #37) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INTF_PIN_BACKLIGHT**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
 
@@ -255,6 +261,15 @@ For appropriate pin settings, see Graphics Connector/GFX Card Interface Table 1-
 * Scroll down to the RK3 (Pin #53) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_DE**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_reset.png)
+
+* Scroll to the RC3 (Pin #12) as shown below. Set **Function** to **EBIWE**
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_pixelclk.png)
+
+For LCD Data lines 0 - 15, scroll to the (Pin ID). Set **Function** to **EBID<Pin ID#>**
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_lcd15.png)
+
 
 ## 4. Generate Code
 
@@ -344,11 +359,12 @@ You are now ready to build the code!
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/make_and_program.png)
 
-The deep-dive should build and program successfully.
+The deep-dive should build and program successfully. A compilation error could occur if a pin name is undefined. For example: 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
 
 The demonstration will display the following UI:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_emwin.png) 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
 
 ## Observations
 
@@ -358,13 +374,11 @@ You observed that the application displayed the home screen. You were able to ch
 
 You have successfully created a deep-dive application using MPLAB Harmony v3 on Curiosity PIC32MZ EF 2.0. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
 
-In this application, you used MPLAB® Harmony Configurator (MHC) to configure Curiosity PIC32MZ EF 2.0. You used MHC to add and coonnect components. You used Pin Configurator to set up the pins for display and maxTouch controller.=.
+In this application, you used MPLAB® Harmony Configurator (MHC) to configure Curiosity PIC32MZ EF 2.0. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
 
 ## Summary
 
 This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a Curiosity PIC32MZ EF 2.0 Development Board with MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
-A compilation error could occur if a pin name is undefined. 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
 
 
