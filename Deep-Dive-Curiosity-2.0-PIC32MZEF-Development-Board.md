@@ -4,7 +4,7 @@ This topic describes the basic steps to create a graphics-enabled application on
 
 # Description
 
-The Harmony Board Support Package (BSP) and Graphics Template serve as convenience facilities which automatically configure the MPLAB Harmony software specific to the device. While these facilities exist for our developments kits, they may not work for customer boards. An understanding of this guide will help a customer create a graphics application using their schematics on their PIC32MZEF solution.
+The Harmony Board Support Package (BSP) and Graphics Template serve as convenience facilities which automatically configure the MPLAB Harmony software specific to the device. While these facilities exist for our developments kits, they may not work for customer boards. An understanding of this guide will help a PIC32MZEF customer create a graphics application using their schematics.
 
 The demonstration will render the following image on the display:
 
@@ -65,8 +65,8 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 The primary steps to create a graphics application for your hardware are:
 
 1. Create a new project and configure clock for PIC32MZ EF.
-    1.1 Create MPLAB Harmony v3 Project using MPLAB X IDE
-    1.2 Verify Clock Settings
+    *  Create MPLAB Harmony v3 Project using MPLAB X IDE
+    *  Verify Clock Settings
 2. Configure Harmony components for graphics middleware and drivers
 3. Configure pins for external graphics communication
 4. Generate Code
