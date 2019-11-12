@@ -5,6 +5,10 @@ This topic describes the basic steps to create a graphics-enabled application fr
 
 # Description
 
+The demonstration will render the following image on the display:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
+
 The instructions in this tutorial assume that you have already installed following software:
 
 * [MPLAB® X Integrated Development Environment](https://www.microchip.com/mplab/mplab-x-ide) v5.15 or later
