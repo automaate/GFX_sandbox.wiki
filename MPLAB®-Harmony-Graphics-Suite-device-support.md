@@ -1,6 +1,8 @@
-# MPLAB® Harmony Graphic Suite Device Family Support
+## Summary
 
-## Quickstart and Utility Support
+MPLAB® Harmony Graphics Suite produces highly integrated and tightly coupled solutions for Microchip 32-bit microcontrollers and microprocessors using  [graphics development boards](https://www.microchip.com/design-centers/graphics/development-boards). Together, MPLAB® Harmony Graphics Suite examples on Microchip development boards provide customers a headstart on their designs.
+
+## Quickstart and Utility Examples
 
 The following table lists [ basic and utility applications](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and the development boards on which they run.
 
@@ -14,7 +16,7 @@ The following table lists [ basic and utility applications](https://github.com/M
 | legato_quickstart            |   |   | x | x |   | x | x | x |
 
 
-## Signature and Feature Support
+## Signature and Feature Examples
 
 The following table lists [ signature and feature applications](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and the development boards on which they run.
 
