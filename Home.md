@@ -5,12 +5,13 @@
 
 ## License
 
-MPLAB® Harmony Graphics Suite is available for free. [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#install).  A licensing plan may be required, if you [integrate with a 3rd-party graphics library](https://github.com/automaate/GFX_sandbox/wiki/Integrate-a-3rd-party-Graphics-Library). For information on what is included in a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please [read release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
+MPLAB® Harmony Graphics Suite is available for free. [Download MPLAB Harmony v3 Framework](https://microchipdeveloper.com/harmony3:mhc-overview#install).  A licensing plan may be required, if you integrate with a [supported 3rd-party graphics library](https://github.com/automaate/GFX_sandbox/wiki/Integrate-a-3rd-party-Graphics-Library).
 
-## Try a pre-built
-[Flash a quickstart demo](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) or [flash a signature application](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps). 
+## Release
+For information on what is included in a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
-
+## Quickstart
+Flash a [quickstart demo](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) on one of our [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support).
 
 ## What is MPLAB® Harmony Graphics Suite?
 
