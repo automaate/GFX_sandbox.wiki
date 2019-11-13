@@ -1,19 +1,19 @@
 # **MPLAB® Harmony Graphics Suite**
 
 ## Summary
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png)MPLAB® Harmony Graphics Suite is a free fast to market graphics software development environment for [MPLAB Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of devices. See a list of [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support).
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png)MPLAB Harmony Graphics Suite is a free fast to market graphics software development environment for [MPLAB Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of devices. See a list of [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support).
 
 ## License
 
-MPLAB® Harmony Graphics Suite is available for free. A licensing plan may be required, if you integrate with a [supported 3rd-party graphics library](https://github.com/automaate/GFX_sandbox/wiki/Integrate-a-3rd-party-Graphics-Library).
+MPLAB® Harmony Graphics Suite is available for free. Read Microchip's MPLAB Harmony v3 Integrated Software Framework non-exclusive [software agreement](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/mplab_harmony_license.md).
 
 ## Download
-[Download](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB Harmony v3 Framework. For information on what is included in a [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
+[Download](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB Harmony v3 Framework. For information on what is included in a MPLAB Harmony Graphics Suite [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read MPLAB Harmony Graphics Suite [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
 ## Quickstart
 Flash a [quickstart demo](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) on one of our [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support).
 
-## What is MPLAB® Harmony Graphics Suite?
+## What is MPLAB Harmony Graphics Suite?
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/graphics_suite.png)
 
