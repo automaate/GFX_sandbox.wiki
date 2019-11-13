@@ -11,7 +11,7 @@ MPLAB® Harmony Graphics Suite is available for free. Read Microchip's MPLAB Har
 [Download](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB Harmony v3 Framework. For information on what is included in a MPLAB Harmony Graphics Suite [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read MPLAB Harmony Graphics Suite [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
 ## Quickstart
-Flash a [quickstart demo](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps). See a list of [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support).
+Flash a [quickstart demo](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Demonstrations). See a list of [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support).
 
 ## What is MPLAB Harmony Graphics Suite?
 
