@@ -13,7 +13,7 @@ Many developers will look for a working reference demonstration on a development
 
 # QuickStart Tutorials
 
-file:///C:/Harmony3/gfx/docs/frames.html?frmname=topic&frmfile=00007.html
+[Quickstart guides](file:///C:/Harmony3/gfx/docs/frames.html?frmname=topic&frmfile=00007.html)
 
 <!---
 * [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
