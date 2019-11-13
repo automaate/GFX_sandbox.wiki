@@ -1,8 +1,12 @@
 ## Summary
 
-MPLAB® Harmony Graphics Suite produces highly integrated and tightly coupled applications for Microchip 32-bit microcontrollers and microprocessors using  [graphics development boards](https://www.microchip.com/design-centers/graphics/development-boards). Pre-built applications, running on development boards, provide customers a working headstart on their designs.
+A pairing of applications and development boards are provided with MPLAB® Harmony Graphics Suite to offer pre-built device support. Customer can use these as working reference designs.
 
-## Quickstart and Utility Examples
+## Description
+
+A key enabler for customers is to leverage a working example. MPLAB® Harmony Graphics Suite contains two sets of working examples:  quickstart applications and signature applications. Quickstart applications demonstrate rendering of a simple UI onto a display. Touch is supported on most quickstart applications. Signature applications demonstrate key features or advance capabilities of the Suite.
+
+## Quickstart Examples
 
 The following table below  lists [ basic and utility applications](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) built using MPLAB® Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, [download help_harmony_gfx.chm](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/doc) and click Examples and Demonstrations.
 
@@ -16,7 +20,7 @@ The following table below  lists [ basic and utility applications](https://githu
 | legato_quickstart            |   |   | x | x |   | x | x | x |
 
 
-## Signature and Feature Examples
+## Signature Examples
 
 The following table below lists [ signature and feature applications](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) built using MPLAB® Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, [download help_harmony_gfx.chm](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/doc) and click Examples and Demonstrations.
 
