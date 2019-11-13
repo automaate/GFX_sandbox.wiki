@@ -13,7 +13,7 @@ Many developers will look for a working reference demonstration on a development
 
 # QuickStart Tutorials
 
-[Quickstart guides]('./html/00000.html')
+[Quickstart guides]('https://github.com/automaate/GFX_sandbox/wiki/html/00000.html')
 
 <!---
 * [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
