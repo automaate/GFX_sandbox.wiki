@@ -165,7 +165,7 @@ Double click or drag and drop **Core** to add the Harmony Core Service to the pr
 
 * On the Time System Service component, right click the TMR icon, select CORE_TIMER(core_timer).
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coretimer.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_time_tc0.png)
 
 ### 2.1 Make Graphic Component Connections
 
@@ -175,15 +175,15 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 2. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_halselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_aria_gfxcore.png)
 
 3. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **LCC**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_lccselect.png)
 
-4. On the **LCC** component, right click **EBI_CS** diamond icon, select **Satisfiers**, and select **EBI (ebi)**.
+4. On the **LCC** component, right click **SMC_CS** diamond icon, select **Satisfiers**, and select **SMC**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_ebiselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_smc_cs_smc.png)
 
 5. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
 
@@ -201,13 +201,13 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_sysinselect.png)
 
-9. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **I2C1 (i2c1)**.
+9. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **TWIHS0**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2c1select.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_i2c_twihs0.png)
 
 On completion, your **Project Graph** window should look similar to the following image:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_aria_project.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_final_project_view.png)
 
 If the display needs to be configured, then you will need to launch **Display Manager**.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
 
