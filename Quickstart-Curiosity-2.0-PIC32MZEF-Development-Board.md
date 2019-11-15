@@ -108,7 +108,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 4. In the **Project Settings** window, apply the following settings:
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
-    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**pic32_mzef**” to create a **same70.X** folder.
+    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**pic32_mzef**” to create a **pic32_mzef.X** folder.
 
 > **_NOTE:_** This must be a valid directory name for your operating system.
 
@@ -118,7 +118,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
     * Click Next to proceed to Configuration Settings.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/sam70_newprj3.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_newprj3.png)
 
 5. Follow the steps below to set the project’s Configuration Settings.
 
@@ -129,7 +129,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
     * After selecting the target device, click **Finish** to launch the MHC.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/sam70_newprj4.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_newprj4.png)
 
 > **_NOTE:_** The New Project Wizard opens a Configuration Database Setup window to allow you to review the packages that will be used by the current project.
 
@@ -145,7 +145,7 @@ Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 7. The MHC plugin’s main window for the project will be displayed. This is the initial project graph.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_initial_project_view.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_initial_project_graph.png)
 
 8. Before proceeding, set up the compiler toolchain. Click on the **Projects** tab on the top left pane. Right click on the project name **my_board** and go to **Properties**.
 
@@ -153,7 +153,7 @@ Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Click on **Apply** and then click on **OK**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_xc32_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_xc32_setup.png)
 
 ## Verify Clock Settings
 
