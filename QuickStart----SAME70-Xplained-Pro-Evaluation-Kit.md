@@ -12,6 +12,14 @@ The demonstration will render the following image on the display:
 
 # Materials
 
+
+## Documentation
+
+|Documentation|Description|
+|----|----|
+|[Curiosity PIC32MZ EF 2.0 Development Board Users Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf) | User Guide with Schematics|
+
+
 ## Hardware 
 
 |Hardware|Description|
@@ -60,9 +68,11 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 > **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
 
-## 1. Create a new project and configure clock
+# Quickstart Steps
 
-### 1.1 Create MPLAB Harmony v3 Project using MPLAB X IDE
+## Create a new project and configure clock
+
+### Create MPLAB Harmony v3 Project using MPLAB X IDE
 
 1. Select **File > New Project** from the main IDE menu.
 
@@ -130,7 +140,7 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 
 
-### 1.2 Verify Clock Settings
+### Verify Clock Settings
 
 1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
 
@@ -142,9 +152,9 @@ A new tab, Clock Diagram, is opened in the project’s main window.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_clock_configuration_setup.png)
 
-## 2. Configure Harmony components for graphics middleware and drivers
+## Select and Configure Harmony Components for Graphics Middleware and Drivers
 
-### 2.1 Make Core Component Connections 
+### Make Software Component Connections 
 
 1. Because this is a Harmony based application, you will need to use the Harmony Core Service Component. 
 
@@ -167,41 +177,40 @@ Double click or drag and drop **Core** to add the Harmony Core Service to the pr
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_time_tc0.png)
 
-### 2.1 Make Graphic Component Connections
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. 
 
-1. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Aria to add the Aria graphics library to the project graph.
+3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Aria to add the Aria graphics library to the project graph.
 
-2. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
+4. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_aria_gfxcore.png)
 
-3. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **LCC**.
+5. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **LCC**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_lccselect.png)
 
-4. On the **LCC** component, right click **SMC_CS** diamond icon, select **Satisfiers**, and select **SMC**.
+6. On the **LCC** component, right click **SMC_CS** diamond icon, select **Satisfiers**, and select **SMC**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_smc_cs_smc.png)
 
-5. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
+7. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_4301select.png)
 
-6. On the PDA TM4301B component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
+8. On the PDA TM4301B component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_mxtselect.png)
 
-7. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
+9. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2cselect.png)
 
-8. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
+10. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_sysinselect.png)
 
-9. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **TWIHS0**.
+11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **TWIHS0**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_i2c_twihs0.png)
 
@@ -213,7 +222,7 @@ If the display needs to be configured, then you will need to launch **Display Ma
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_launch_displaymanager.png)
 
-## 3. Configure pins for external graphics communication
+### Make Hardware Connections 
 
 Using the Curiosity PIC32MZ EF 2.0 Development Board schematic obtained from the [user guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
@@ -258,7 +267,7 @@ For LCD Data lines 0 - 15, scroll to the (Pin ID). Set **Function** to **EBID<Pi
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_lcd15.png)
 
 
-## 4. Generate Code
+### Generate Code
 
 1. When done, before generating code, click Save MHC State as shown below.
 
@@ -286,7 +295,7 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 8. Build the code by clicking on the **Clean and Build** icon ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/build.png) and verify that the project builds successfully.
 
-## 5. Add application UI code to project
+### Add application UI code to project
 
 The UI design is already developed. Use Graphics Composer to insert the design into your project.
 
@@ -330,7 +339,7 @@ The MHGC window will display the following image:
 
 You are now ready to build the code!
 
-## 6. Build, program and observe outputs
+### Build, program and observe outputs
 
 1. Verify that the display is connected to GFX Connector on the Curiosity PIC32MZ EF 2.0 Development Board.
 
