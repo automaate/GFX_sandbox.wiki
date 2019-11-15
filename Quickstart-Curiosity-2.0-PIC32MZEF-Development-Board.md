@@ -2,8 +2,6 @@
 
 [Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
 
-# Summary
-
 This guide describes the basic steps to create a graphics-enabled application using the
 [Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104). In this guide, you will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
@@ -188,7 +186,7 @@ Double click or drag and drop **Core** to add the Harmony Core Service to the pr
 
 * On the Time System Service component, right click the TMR icon, select CORE_TIMER(core_timer).
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_time_tc0.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coretimer.png)
 
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. 
@@ -203,9 +201,9 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_lccselect.png)
 
-6. On the **LCC** component, right click **SMC_CS** diamond icon, select **Satisfiers**, and select **SMC**.
+6. On the **LCC** component, right click **EBI_CS** diamond icon, select **Satisfiers**, and select **EBI (ebi)**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_smc_cs_smc.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_ebiselect.png)
 
 7. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
 
@@ -223,9 +221,9 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_sysinselect.png)
 
-11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **TWIHS0**.
+11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **I2C1 (i2c1)**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_i2c_twihs0.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2c1select.png)
 
 On completion, your **Project Graph** window should look similar to the following image:
 
@@ -389,173 +387,6 @@ In this application, you used MPLAB® Harmony Configurator (MHC) to configure Cu
 
 This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a Curiosity PIC32MZ EF 2.0 Development Board with MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
-
-
-
-
-## Run MPLABX
-
-* **Launch the MPLAB X IDE**. 
-    * From the File pull-down menu, select **New Project**. This will display the New Project dialog window. 
-    * Proceed to **Creating New Project Tutorial Steps**
-
-# Creating New Project Tutorial Steps
-
-1. **Choose Project.**
-
-* In Categories: window, Click **Microchip Embedded**
-* In Projects window, Click **32-bit MPLAB Harmony Project**
-* Click **Next**. 
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_chooseproject.png)
-
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
-
-2. **Framework Selection.** 
-* Set **Framework Path:** to your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation. 
-* Select **Convert to Relative Path for Configuration**
-* Click **Next**.
-
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_manageframework.png)
-
-3. **Project Settings.**  
-* The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
-* Set **Folder:** field to `pic32_mzef`. This will be the name of the MPLAB X project folder configured for PIC32 Curiosity 2.0 board. 
-* Set **Name:** field to `my_quickstart`. This will be the name of your application displayed in MPLAB X. 
-* Click **Next**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_namelocation.png)
-
-4. **Configuration Settings.** 
-* Set **Name:** field to `pic32_mzef`. This will create a PIC32MZ folder for configuration settings.
-* Select for **Device Family:** drop down, `PIC32MZ`. 
-* Select for **Device Filter:** `2048`. This optional step helps narrow the possible device target selections to only this family.
-* Select for **Target Device:** drop down, `PIC32MZ2048EFM144`. 
-* Click **Finish**.
-
-![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `PIC32MZ2048EFM144` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_configsettings.png)
-
-* When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
-
-5. **Configuration Database Setup.** 
-* Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
-* Deselect all other packages.
-* Click **Launch**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_confdbsetup.png)
-
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
-
-* **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_pg1.png)
-
-6. **Available Components BSP.**  
-* Expand **Board Support Packages (BSPs)**. 
-* Double-click **PIC32MZ Curiosity 2.0 BSP** component.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_bsp.png)
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_pg2.png)
-
-7. **Available Components Template.** 
-* Expand **Graphics/Templates**. 
-* Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_available_components2.PNG)
-
-* Several dialogs will be displayed during the process. When prompted to:
-   * "...activate these components?", select Yes. 
-   * "...automatically make these connections?", select Yes. 
-   * "...deactivate these components?", select Yes.
-
-* **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_mzcu_pg3.PNG)
-
-8. Launch the **Graphics Composer** from the MHC/Tools Menu:
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Launch%20MHGC.png)
-
-* When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_gc_newproject.png)
-
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
-
-* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
-
-9. In the New Project Wizard, for the **Color Mode** step, 
-* Select `RGB_565` 
-* Click **NEXT**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.PNG)
-
-10. For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.PNG)
-
-11. For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
-
-The MHGC window will display the following image:
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
-
-12. Generate the application’s code for the first time. Select the **Generate Code** button of MHC’s window:
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Code.png)
-
-Save the project’s configuration. Enter for **File name:** `pic32_mzef`.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzcu_savedb.png)
-
-Select `USER_ALL` as the Merge Strategy : 
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Generate%20Project%20USER_ALL.png)
-
-Click Generate: 
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Click%20Generate.png)
-
-Now the project’s initial software has been configured.
-
-**NOTE**: Here is a brief explanation of the different merge strategies that are available:
-* **ALL**: The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
-* **USER_ALL**: The user will always be prompted with a merge window for all generated files that contain user modifications.
-* **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain recent user modifications.
-* **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
-
-13. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
-
-* Under **Hardware Tool**, select `EDBG`. 
-* Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
-* Click OK.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
-
-14. Select **Run Main Project**. This button will build, program, and run the application.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
-
-15. The following image should appear on the display:
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
 
 Next Steps
 * Learn how to add events to the project: [Adding Event to a Graphics Application ](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Adding-Event-to-a-Graphics-Application)
