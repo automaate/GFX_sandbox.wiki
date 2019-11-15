@@ -12,7 +12,7 @@ The demonstration will render the following image on the display:
 <details><summary>Who should use this guide</summary>
 <p>
 
-This guide is intended for developers who are building applications a custom SAME70 board similar to or the same as the [Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104) and the [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
+This guide is intended for developers who are building applications a custom PIC32MZEF board similar to or the same as the [Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104) and the [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
 
 </p>
 </details>
@@ -31,8 +31,7 @@ This guide is intended for developers who are building applications a custom SAM
 
 |Documentation|Description|
 |----|----|
-|[SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) | User Guide with Schematics|
-
+|[PIC32MZ EF Curiosity Development Board User’s Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005282B.pdf) | User guide and schematics|
 
 ## Hardware 
 
