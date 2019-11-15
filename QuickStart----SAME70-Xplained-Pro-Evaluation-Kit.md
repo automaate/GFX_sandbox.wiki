@@ -3,9 +3,7 @@
 [Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
 
 This guide describes the basic steps to create a graphics-enabled application using the
-[SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113).
-
-In this guide, you will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
+[SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113). In this guide, you will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
 The demonstration will render the following image on the display:
 
@@ -33,7 +31,7 @@ This guide is intended for developers who are building applications a custom SAM
 
 |Documentation|Description|
 |----|----|
-|[SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) | User Guide with Schematics|
+|[SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf) | User Guide with Schematics|
 
 
 ## Hardware 
@@ -61,7 +59,7 @@ If your WQVGA display cable is connected to a interposer board, following these 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_display_back.png)
 
 * Release the ribbon cable from the interposer board. 
-* Release the black clamp on the PIC32MZEF’s J2 connector and turn the display over. 
+* Release the black clamp on the J2 connector and turn the display over. 
 * Insert the ribbon cable into J2 and close the clamp.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_ribbon_cable.png)
