@@ -7,7 +7,7 @@ This guide describes the basic steps to create a graphics-enabled application us
 
 The demonstration will render the following image on the display:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_running.png)
 
 <details><summary>Who should use this guide</summary>
 <p>
