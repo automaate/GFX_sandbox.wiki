@@ -14,7 +14,7 @@ The demonstration will render the following image on the display:
 <details><summary>Who should use this guide</summary>
 <p>
 
-This guide is intended for developers who are building applications a custom SAME70 board similar to or the same as the [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) and the [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
+This guide is intended for developers who are building applications a custom SAME70 board similar to or the same as the [Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104) and the [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
 
 </p>
 </details>
@@ -74,9 +74,9 @@ If your WQVGA display cable is connected to a interposer board, following these 
 
 |Software|Description|Install|
 |----|----|----|
-| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
+| [MPLAB® X Integrated Development Environment](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
 | [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) | v2.20 or later | [Install Compiler](https://microchipdeveloper.com/install:xc32)|
-| [MPLAB® Harmony 3 ](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| v3.5 or later | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
+| [MPLAB® Harmony 3](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| v3.5 or later | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
 
 
 > **_NOTE:_** This project has been verified to work with the following versions of software tools:
@@ -108,7 +108,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 4. In the **Project Settings** window, apply the following settings:
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
-    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**same70**” to create a **same70.X** folder.
+    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**pic32_mzef**” to create a **same70.X** folder.
 
 > **_NOTE:_** This must be a valid directory name for your operating system.
 
@@ -122,8 +122,8 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 5. Follow the steps below to set the project’s Configuration Settings.
 
-    * **Name**: Enter the configuration name as “same70”.
-    * **Target Device**: Select “**ATSAME70Q21B**” as the target device.
+    * **Name**: Enter the configuration name as “pic32_mzef”.
+    * **Target Device**: Select “**PIC32MZ2048EFM144**” as the target device.
 
 > **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
 
