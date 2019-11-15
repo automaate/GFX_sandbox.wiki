@@ -106,7 +106,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 5. Follow the steps below to set the project’s Configuration Settings.
 
     * **Name**: Enter the configuration name as “same70”.
-    * **Target Device**: Select “**ATSAMA5D21**” as the target device.
+    * **Target Device**: Select “**ATSAME70Q21B**” as the target device.
 
 > **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
 
