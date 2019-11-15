@@ -1,5 +1,5 @@
 # Summary
-A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly.
+A collection of application quickstart guides are provided with MPLAB Harmony Graphics Suite to help users create applications quickly.
 
 # Description
 
