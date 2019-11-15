@@ -163,9 +163,9 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 A new tab, Clock Diagram, is opened in the project’s main window.
 
-2. Click on the Clock Diagram tab, scroll to the right and verify that the Processor Clock (HCLK) and Master Clock (MCK) is set to 300 MHz and 150 MHz, respectively.
+2. Click on the Clock Diagram tab, scroll to the right and verify that SYSCLK is set to 200 MHz.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_clock_configuration_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_setup.png)
 
 ## Configure Software
 
