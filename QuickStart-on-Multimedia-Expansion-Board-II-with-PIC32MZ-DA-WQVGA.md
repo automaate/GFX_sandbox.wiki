@@ -1,48 +1,61 @@
-# Summary
 
-This topic describes the basic steps to create a graphics-enabled application on the [Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104) using schematics found in the [Curiosity PIC32MZ EF 2.0 Development Board Users Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf). These steps do not use Harmony Board Support Package (BSP) or Graphics Template.
-
-# Description
-
-The Harmony Board Support Package (BSP) and Graphics Template serve as convenience facilities which automatically configure the MPLAB Harmony software specific to the device. While these facilities exist for our developments kits, they may not work for customer boards. An understanding of this guide will help a PIC32MZEF customer create a graphics application using their schematics.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) This guide describes the basic steps to create a graphics-enabled application using the [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) with [PIC32MZ Embedded Graphics with Stacked DRAM (DA) Starter Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/DM320010). In this guide, you will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
 The demonstration will render the following image on the display:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_running.png)
 
-# Materials
+<details><summary>Who should use this guide</summary>
+<p>
+
+This guide is intended for developers who are building applications on a custom PIC32MZ DA setup similar to or the same as components on the [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) and [PIC32MZ Embedded Graphics with Stacked DRAM (DA) Starter Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/DM320010). 
+
+</p>
+</details>
+
+<details><summary>What this guide contains</summary>
+<p>
+THis guide contains the primary steps to create a graphics application for your PIC32MZ DA hardware. They are:
+
+1. Create a new project and configure clock for PIC32MZ DA.
+    *  Create MPLAB Harmony v3 Project using MPLAB X IDE
+    *  Verify Clock Settings
+2. Configure Harmony components for graphics middleware and drivers
+3. Configure pins for external graphics communication
+4. Generate Code
+5. Add application code to project
+6. Build, program and observe outputs
+</p>
+</details>
+
+<details><summary>Materials you will need</summary>
+<p>
+
+## Documentation
+
+|Documentation|Description|
+|----|----|
+|[Multimedia Expansion Board II (MEB II) User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005148B.pdf) | Board User Guide with Schematics|
+|[PIC32MZ DA Family Starter Kit User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005311A.pdf) | MCU User Guide with Schematics|
 
 ## Hardware 
 
 |Hardware|Description|
 |----|----|
-| [Curiosity 2.0 PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104)|Development Board |
-| [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). | High-Performance 4.3" WQVGA Display Module |
-| [WQVGA Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2) |  Alternative High-Performance 4.3" WQVGA Display Module if an MEB-II board is available |
-| Standard USB A to micro-B cable| PC debugging connector. |
+| [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5)|Development Board |
+[PIC32MZ Embedded Graphics with Stacked DRAM (DA) Starter Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/DM320010)
+| Standard USB A to mini-B cable| PC debugging connector. |
 
-> **_NOTE:_** The Curiosity PIC32MZ EF 2.0 Development Board includes an on-board Embedded Debugger (EDBG), which requires no additional hardware to get started. For programming/debugging, the EDBG connects to the host PC through the USB micro-B connector on the Curiosity PIC32MZ EF 2.0 Development Board.
+> **_NOTE:_** The PIC32 Starter Kit includes an on-board debugger, which requires no additional hardware to get started. For programming/debugging, the debug port connects to the host PC through the USB mini-B connector on the PIC32 Starter Kit.
 
 <details><summary>Hardware Setup</summary>
 <p>
 
-PIC32 Curiosity 2.0 board is connected to the display using the display ribbon cable. Programming is a board to PC link using a standard USB A to micro-B cable. The connection, illustrated below, provides power and debug communication.
+On the MEB II, the EBIWE and LCD_PCLK (J9) must be jumpered to use the internal SRAM for graphics frame buffer. The J9 jumper is located on the bottom of the MEB II board, beneath where the starter kit is plugged into the board. Refer to the following figure for the exact location. 
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_pic32ef_wqvga.png)
- 
-If your WQVGA display cable is connected to a interposer board, following these steps:
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_j9right.png)
 
-* Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used with the PIC32 Curiosity 2.0 board.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_display_back.png)
-
-* Release the ribbon cable from the interposer board. 
-* Release the black clamp on the PIC32MZEF’s J2 connector and turn the display over. 
-* Insert the ribbon cable into J2 and close the clamp.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_ribbon_cable.png)
-
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the Curiosity PIC32MZEF board.
+> **_NOTE:_** The board and display are powered by a Mini-B – USB A cable from PC to the “USB Debug” port on the MEB II board.
 </p>
 </details>
 
@@ -60,20 +73,14 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 > **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
 
-# Deep-Dive on Curiosity PIC32MZEF 
+</p>
+</details>
 
-The primary steps to create a graphics application for your hardware are:
+# QuickStart steps
 
-1. Create a new project and configure clock for PIC32MZ EF.
-    *  Create MPLAB Harmony v3 Project using MPLAB X IDE
-    *  Verify Clock Settings
-2. Configure Harmony components for graphics middleware and drivers
-3. Configure pins for external graphics communication
-4. Generate Code
-5. Add application code to project
-6. Build, program and observe outputs
+## Create a new MPLAB Harmony v3 project
 
-## 1. Create a new project and configure clock for PIC32MZ EF
+1. Select **File > New Project** from the main IDE menu.
 
 ### 1.1 Create MPLAB Harmony v3 Project using MPLAB X IDE
 
@@ -94,7 +101,7 @@ The primary steps to create a graphics application for your hardware are:
 4. In the **Project Settings** window, apply the following settings:
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
-    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**pic32_mzef**” to create a **pic32_mzef.X** folder.
+    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**pic32_mzda**” to create a **pic32_mzda.X** folder.
 
 > **_NOTE:_** This must be a valid directory name for your operating system.
 
@@ -104,24 +111,24 @@ The primary steps to create a graphics application for your hardware are:
 
     * Click Next to proceed to Configuration Settings.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_naming_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_newprj3.png)
 
 5. Follow the steps below to set the project’s Configuration Settings.
 
-    * **Name**: Enter the configuration name as “pic32_mzef”.
+    * **Name**: Enter the configuration name as “pic32_mzda”.
     * **Target Device**: Select “**PIC32MZ2048EFM144**” as the target device.
 
 > **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
 
     * After selecting the target device, click **Finish** to launch the MHC.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_setup_finish.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_newprj4.png)
 
 > **_NOTE:_** The New Project Wizard opens a Configuration Database Setup window to allow you to review the packages that will be used by the current project.
 
 6. While the MHC tool launches, it will ask for the packages to be loaded. In the **Load** checkboxes list, select the **gfx**, **core**, and **bsp** packages and unselect all other packages.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhc_launch_step.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_launch_step.png)
 
 Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
@@ -135,7 +142,7 @@ Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 8. Before proceeding, set up the compiler toolchain. Click on the **Projects** tab on the top left pane. Right click on the project name **my_board** and go to **Properties**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_view.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_initial_project_graph.png)
 
 Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Click on **Apply** and then click on **OK**.
 
@@ -151,11 +158,17 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 A new tab, Clock Diagram, is opened in the project’s main window.
 
-2. Click on the Clock Diagram tab, scroll to the right and verify that **SYSCLK** is set to 200 MHz.
+2. Click on the Clock Diagram tab, scroll to the right and verify that **SYSCLK** is set to 200 MHz. Verify that REFCLK5 is ON and set to 200000000 Hz
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_setup.png)
 
-## 2. Configure Harmony components for graphics middleware and drivers
+3. Verify that GLCD REFCLK5 is ON and set to 200000000 Hz. The REFCLK5 setting effects the Pixel Clock (Hz) via the Pixel Clock Divider. By default, the Pixel Clock Divider is set to 4 which produces a Pixel Clock of 50Hz when REFCLK5 is set to 200000000 Hz.
+
+> **_NOTE:_** If your display requires a different pixel clock, you can change the divider using GLCD Configuration Options menu. This is illustrated below.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_refclk.png)
+
+## Configure Software
 
 ### 2.1 Make Core Component Connections 
 
@@ -172,49 +185,47 @@ Double click or drag and drop **Core** to add the Harmony Core Service to the pr
 
 > **_NOTE:_** Harmony components lists Current Consumers and Available Consumers when a right click occurs on the circle icons. 
 
-* On the Harmony Core Service component, right click the Core Service icon on Harmony Core Service component, select **Available Consumers**, then select **TIME**.
+* On the **Harmony Core Service** component, right click the **Core Service** icon, select **Available Consumers**, then select **TIME**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_timeselect.png)
 
-* On the Time System Service component, right click the TMR icon, select CORE_TIMER(core_timer).
+* On the **Time System Service** component, right click the **TMR** diamond icon, select **CORE_TIMER(core_timer)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coretimer.png)
 
-### 2.1 Make Graphic Component Connections
-
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. 
 
-1. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Aria to add the Aria graphics library to the project graph.
+3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Aria to add the Aria graphics library to the project graph.
 
-2. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
+4. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_halselect.png)
 
-3. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **LCC**.
+5. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **LCC**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_lccselect.png)
 
-4. On the **LCC** component, right click **EBI_CS** diamond icon, select **Satisfiers**, and select **EBI (ebi)**.
+6. On the **LCC** component, right click **EBI_CS** diamond icon, select **Satisfiers**, and select **EBI (ebi)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_ebiselect.png)
 
-5. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
+7. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_4301select.png)
 
-6. On the PDA TM4301B component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
+8. On the PDA TM4301B component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_mxtselect.png)
 
-7. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
+9. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2cselect.png)
 
-8. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
+10. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_sysinselect.png)
 
-9. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **I2C1 (i2c1)**.
+11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **I2C1 (i2c1)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2c1select.png)
 
@@ -226,17 +237,21 @@ If the display needs to be configured, then you will need to launch **Display Ma
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_launch_displaymanager.png)
 
-## 3. Configure pins for external graphics communication
+## Configure Hardware
 
-Using the Curiosity PIC32MZ EF 2.0 Development Board schematic obtained from the [user guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
+Using the Multimedia Expansion Board II schematics obtained from the [Multimedia Expansion Board II (MEB II) User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005148B.pdf) and [PIC32MZ DA Family Starter Kit User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005311A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
-For appropriate pin settings, see **1.11 Graphics Connector/GFX Card Interface** Table 1-9. Graphics Pinout.
+> **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
 
-The following images communicate the Pin Description to Port Mapping needed assign the appropriate names in the Pin Settings configuration table. It is helpful that customers create create a similar table of ports for their boards.
+For appropriate pin requirements, see **1.11 Graphics Connector/GFX Card Interface** Table 1-9. Graphics Pinout.
+The following table communicate the Pin Description to Port Mapping needed assign the appropriate names in the Pin Settings configuration table. It is helpful that customers create create a similar table of ports for their boards.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_1.png)
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_2.png)
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_3.png)
+| Pin Number | Signal | Pin Type | Component | Description | Name |
+| --- | --- | --- | --- |--- |
+| M11| RA14| n/a  | Touch | Touch Interrupt|SCL1 |
+| N11| RA15| n/a  | Touch | Touch Interrupt|SDA1 |
+| B9 | RB1| Input| EBI-SRAM/Display | Touch Interrupt |BSP_MAXTOUCH_CHG|
+| M3 | RE3| Output| EBI-SRAM/Display | Display Backlight |TM4301B_BACKLIGHT|
 
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
 
@@ -244,32 +259,19 @@ The following images communicate the Pin Description to Port Mapping needed assi
 
 2. Select the MHC Pin Settings tab and sort the entries by Port names as shown below.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/ports_pins_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_ports_pins_setup.png)
 
-* Scroll down to the RB6 (Pin #37) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INTF_PIN_BACKLIGHT**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
+* Scroll down to the RA14(Pin #M11) as shown below. Set **Function** to **SCL1**, set **Name** field to **SCL1**.
 
-* Scroll down to the RD0 (Pin #104) as shown below. Set **Function** to **GPIO**, set **Name** field to **BSP_MAXTOUCH_CHG**. Set **DIRECTION** to **IN**. Set **LATCH** to **LOW**.
+* Scroll down to the RA15(Pin #N11) as shown below. Set **Function** to **SDA1**, set **Name** field to **SDA1**. 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_mxtchg.png)
 
-* Scroll down to the RJ14 (Pin #29) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_RESET**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
+* Scroll down to the RB1 (Pin #B9) as shown below. Set **Function** to **GPIO**, set **Name** field to **BSP_MAXTOUCH_CHG**. Set **DIRECTION** to **In**.
 
-* Scroll down to the RJ14 (Pin #51) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_HSYNC**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
-
-* Scroll down to the RK1 (Pin #52) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_VSYNC**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
-
-* Scroll down to the RK3 (Pin #53) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_DE**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
+* Scroll down to the RE3(Pin #M3) as shown below. Set **Function** to **GPIO**, set **Name** field to **TM4301B_BACKLIGHT**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_reset.png)
-
-* Scroll to the RC3 (Pin #12) as shown below. Set **Function** to **EBIWE**
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_pixelclk.png)
-
-For LCD Data lines 0 - 15, scroll to the (Pin ID). Set **Function** to **EBID<Pin ID#>**
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_lcd15.png)
-
 
 ## 4. Generate Code
 
