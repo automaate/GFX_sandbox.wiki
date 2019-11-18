@@ -1,9 +1,6 @@
-# Summary
-A collection of application quickstart guides are provided with MPLAB Harmony Graphics Suite to help users create applications quickly. 
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
 
-# Description
-
-A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly. These guides were created using [Microchip supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support), however, customer are expected to reference any guide to quickstart their custom designs.
+A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly. These guides were created using [Microchip supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support). Although these guides run on Microchip boards, customers are expected to reference any board and application to quickstart their custom designs.
 
 Note: Complete applications are part of each MPLAB Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
