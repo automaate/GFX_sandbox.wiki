@@ -2,7 +2,8 @@
 
 [Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
 
-This guide describes the basic steps to create a graphics-enabled application using the
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) This guide describes the basic steps to create a graphics-enabled application using the
 [Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104). In this guide, you will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
 The demonstration will render the following image on the display:
