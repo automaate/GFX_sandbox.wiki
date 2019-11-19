@@ -110,7 +110,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 5. Follow the steps below to set the project’s Configuration Settings.
 
     * **Name**: Enter the configuration name as “pic32_mzda”.
-    * **Target Device**: Select “**PIC32MZ2048EFM144**” as the target device.
+    * **Target Device**: Select “**PIC32MZ2064DAR169**” as the target device.
     * Click **Finish** to launch the MHC.
 
 > **_NOTE:_** You can select the **Device Family** or enter a **Device Filter** to filter the list in **Target Device** in order to make it easier to locate the desired device.
@@ -137,7 +137,7 @@ Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Click on **Apply** and then click on **OK**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/xc32_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_xc32_setup.png)
 
 
 
@@ -145,7 +145,7 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_open.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_clock_configuration_open.png)
 
 A new tab, Clock Diagram, is opened in the project’s main window.
 
@@ -161,7 +161,7 @@ A new tab, Clock Diagram, is opened in the project’s main window.
 
 ## Configure Software
 
-### 2.1 Make Core Component Connections 
+### Make Core Component Connections 
 
 1. Because this is a Harmony based application, you will need to use the Harmony Core Service Component. 
 
@@ -172,11 +172,11 @@ Double click or drag and drop **Core** to add the Harmony Core Service to the pr
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_nortos.png)
 
-2. You will also need the Time System Service.  
+2. You will also need the **Time System Service**.  
 
 > **_NOTE:_** Harmony components lists Current Consumers and Available Consumers when a right click occurs on the circle icons. 
 
-* On the **Harmony Core Service** component, right click the **Core Service** icon, select **Available Consumers**, then select **TIME**.
+* On the **Harmony Core Service** component, right click the **Core Service** icon, select **Available Consumers**, then select **TIME(sys_time)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_timeselect.png)
 
@@ -184,27 +184,23 @@ Double click or drag and drop **Core** to add the Harmony Core Service to the pr
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coretimer.png)
 
-Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. 
+Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Aria**. 
 
-3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Aria to add the Aria graphics library to the project graph.
+3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop **Aria** to add the Aria graphics library to the project graph.
 
-4. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
+4. On the **Aria** component, right click the **GFX HAL** diamond icon, select **Satisfiers**, and select **GFX Core**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_halselect.png)
 
-5. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **LCC**.
+5. On the **GFX Core** component, right click the **Display Driver** diamond icon icon, select **Satisfiers**, and select **GLCD**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_lccselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_glcdselect.png)
 
-6. On the **LCC** component, right click **EBI_CS** diamond icon, select **Satisfiers**, and select **EBI (ebi)**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_ebiselect.png)
-
-7. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
+6. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_4301select.png)
 
-8. On the PDA TM4301B component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
+7. On the PDA TM4301B component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_mxtselect.png)
 
@@ -222,7 +218,7 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 On completion, your **Project Graph** window should look similar to the following image:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_aria_project.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_project_graph.png)
 
 If the display needs to be configured, then you will need to launch **Display Manager**.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
 
@@ -230,18 +226,40 @@ If the display needs to be configured, then you will need to launch **Display Ma
 
 ## Configure Hardware
 
-Using the Multimedia Expansion Board II schematics obtained from the [Multimedia Expansion Board II (MEB II) User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005148B.pdf) and [PIC32MZ DA Family Starter Kit User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005311A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
+Using the Multimedia Expansion Board II schematics obtained from the [Multimedia Expansion Board II (MEB II) User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005148B.pdf) and [PIC32MZ DA Family Starter Kit User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005311A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch driver require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
 > **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
 
-For appropriate pin requirements, see **1.11 Graphics Connector/GFX Card Interface** Table 1-9. Graphics Pinout.
+For appropriate pin requirements, 
+
+see **1.11 Graphics Connector/GFX Card Interface** Table 1-9. Graphics Pinout.
 The following table communicate the Pin Description to Port Mapping needed assign the appropriate names in the Pin Settings configuration table. It is helpful that customers create create a similar table of ports for their boards.
 
-| Pin Number | Signal | Pin Type | Component | Description | Name |
-| --- | --- | --- | --- |--- |
+#### MEB-II J1 Connector - FIGURE A-6:STARTER KIT CONNECTOR 
+
+| Pin Number | Function|
+| --- | --- | 
+| 93 | INT1/Touch_INT |
+| 124| SCL1/TOUCH_SCL |
+| 126| SDA1/TOUCH_SDA |
+
+#### Starter Kit Connector  - FIGURE A-10:PIC32MZ DA SK BASE BOARD SCHEMATICS (3 OF 5)
+| Pin Number | Pin ID|
+| --- | --- | 
+| 93 | RB1 |
+| 124| RA14 |
+| 126| RA15 |
+
+#### Starter Kit Connector  - FIGURE A-10:PIC32MZ DA SK BASE BOARD SCHEMATICS (3 OF 5)
+| Pin Number | Pin ID|
+| --- | --- | 
+| 93 | RB1 |
+| 124| RA14 |
+| 126| RA15 |
+
 | M11| RA14| n/a  | Touch | Touch Interrupt|SCL1 |
 | N11| RA15| n/a  | Touch | Touch Interrupt|SDA1 |
-| B9 | RB1| Input| EBI-SRAM/Display | Touch Interrupt |BSP_MAXTOUCH_CHG|
+| 93| RB1| Input| EBI-SRAM/Display | Touch Interrupt |BSP_MAXTOUCH_CHG|
 | M3 | RE3| Output| EBI-SRAM/Display | Display Backlight |TM4301B_BACKLIGHT|
 
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
