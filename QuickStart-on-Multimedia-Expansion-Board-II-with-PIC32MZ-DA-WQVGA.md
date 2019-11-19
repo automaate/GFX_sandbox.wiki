@@ -242,6 +242,7 @@ The following table communicate the Pin Description to Port Mapping needed assig
 | 93 | INT1/Touch_INT |
 | 124| SCL1/TOUCH_SCL |
 | 126| SDA1/TOUCH_SDA |
+| 3 | LCD_BLEN |
 
 #### Starter Kit Connector  - FIGURE A-10:PIC32MZ DA SK BASE BOARD SCHEMATICS (3 OF 5)
 | Pin Number | Pin ID|
@@ -249,18 +250,15 @@ The following table communicate the Pin Description to Port Mapping needed assig
 | 93 | RB1 |
 | 124| RA14 |
 | 126| RA15 |
+| 3 | RE3|
 
-#### Starter Kit Connector  - FIGURE A-10:PIC32MZ DA SK BASE BOARD SCHEMATICS (3 OF 5)
-| Pin Number | Pin ID|
-| --- | --- | 
-| 93 | RB1 |
-| 124| RA14 |
-| 126| RA15 |
-
-| M11| RA14| n/a  | Touch | Touch Interrupt|SCL1 |
-| N11| RA15| n/a  | Touch | Touch Interrupt|SDA1 |
-| 93| RB1| Input| EBI-SRAM/Display | Touch Interrupt |BSP_MAXTOUCH_CHG|
-| M3 | RE3| Output| EBI-SRAM/Display | Display Backlight |TM4301B_BACKLIGHT|
+#### MCU Connection - TABLE 4:    PIN NAMES FOR 169-PIN DEVICE
+| Ball/Pin Number | Pin ID| Name| Function|Direction|Latch|
+| --- | --- | --- | --- | --- | --- | 
+| B9| RB1 | BSP_MAXTOUCH_CHG | GPIO | In| |
+| M11| RA14 | SCL1 | SCL1 ||
+| N11| RA15 | SDA1 | SDA1 ||
+| M3 | RE3| TM4301B_BACKLIGHT| GPIO| OUT| High|
 
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
 
@@ -274,13 +272,15 @@ The following table communicate the Pin Description to Port Mapping needed assig
 
 * Scroll down to the RA15(Pin #N11) as shown below. Set **Function** to **SDA1**, set **Name** field to **SDA1**. 
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_mxtchg.png)
-
 * Scroll down to the RB1 (Pin #B9) as shown below. Set **Function** to **GPIO**, set **Name** field to **BSP_MAXTOUCH_CHG**. Set **DIRECTION** to **In**.
 
 * Scroll down to the RE3(Pin #M3) as shown below. Set **Function** to **GPIO**, set **Name** field to **TM4301B_BACKLIGHT**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_reset.png)
+3. If you are using the MEB-II board, verify that your pins are as illustrated below. If you are using a custom board and schematic, your pins settings may have a different Pin Number and Pin ID.
+
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pinsettings1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pinsettings2.png)
 
 ## 4. Generate Code
 
