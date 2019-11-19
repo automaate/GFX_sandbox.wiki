@@ -15,7 +15,7 @@ This guide is intended for developers who are building applications on a custom 
 
 <details><summary>What this guide contains</summary>
 <p>
-THis guide contains the primary steps to create a graphics application for your PIC32MZ DA hardware. They are:
+You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart. Here are the primary steps to create a graphics application for your PIC32MZ DA hardware:
 
 1. Create a new project and configure clock for PIC32MZ DA.
     *  Create MPLAB Harmony v3 Project using MPLAB X IDE
@@ -82,11 +82,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 1. Select **File > New Project** from the main IDE menu.
 
-### 1.1 Create MPLAB Harmony v3 Project using MPLAB X IDE
-
-1. Select **File > New Project** from the main IDE menu.
-
-2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
+2. In the **Categories** pane, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_creation_setup.png)
 
@@ -100,16 +96,14 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 4. In the **Project Settings** window, apply the following settings:
 
-    * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
+    * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: **C:\microchip\harmony\v3**.
     * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**pic32_mzda**” to create a **pic32_mzda.X** folder.
 
-> **_NOTE:_** This must be a valid directory name for your operating system.
-
     * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB X IDE.
+    * Click **Next** to proceed to Configuration Settings.
 
-> **_NOTE:_**  The Path box is read-only. It will update as you make changes to the other entries.
+> **_NOTE:_** **Folder** must be a valid directory name for your operating system. The **Path** box is read-only. It will update as you make changes to the other entries.
 
-    * Click Next to proceed to Configuration Settings.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_newprj3.png)
 
@@ -117,14 +111,13 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
     * **Name**: Enter the configuration name as “pic32_mzda”.
     * **Target Device**: Select “**PIC32MZ2048EFM144**” as the target device.
+    * Click **Finish** to launch the MHC.
 
-> **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
-
-    * After selecting the target device, click **Finish** to launch the MHC.
+> **_NOTE:_** You can select the **Device Family** or enter a **Device Filter** to filter the list in **Target Device** in order to make it easier to locate the desired device.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_newprj4.png)
 
-> **_NOTE:_** The New Project Wizard opens a Configuration Database Setup window to allow you to review the packages that will be used by the current project.
+> **_NOTE:_** The **New Project Wizard** opens a Configuration Database Setup window to allow you to review the packages that will be used by the current project.
 
 6. While the MHC tool launches, it will ask for the packages to be loaded. In the **Load** checkboxes list, select the **gfx**, **core**, and **bsp** packages and unselect all other packages.
 
@@ -138,11 +131,9 @@ Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 7. The MHC plugin’s main window for the project will be displayed. This is the initial project graph.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/launched_mhc_view.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_initial_project_graph.png)
 
 8. Before proceeding, set up the compiler toolchain. Click on the **Projects** tab on the top left pane. Right click on the project name **my_board** and go to **Properties**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_initial_project_graph.png)
 
 Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Click on **Apply** and then click on **OK**.
 
