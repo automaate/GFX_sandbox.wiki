@@ -1,4 +1,4 @@
-# Application Quickstarts
+# Application Migration
 
 [Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
 
