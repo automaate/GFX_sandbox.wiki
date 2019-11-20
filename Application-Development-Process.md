@@ -1,13 +1,14 @@
-# Summary
-A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process.
+# Application Development Process
 
-# Description
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/iterative.png)
 
-A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process. The development process is an iterative activity as illustrated above. A basic understanding of this process is helpful when building your own applications or referencing [GFX examples](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps).
+The development process is an iterative activity as illustrated above. A basic understanding of this process is helpful when building your own applications or referencing [GFX examples](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps).
 
-Note: Complete applications are part of each MPLAB Harmony distribution. Visit [quickstart examples](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature examples](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information. Each application contains a architecture diagram, project graphics, building instructions, and hardware configuration documentation. See: [Graphics Demonstration Explained](https://github.com/automaate/GFX_sandbox/wiki/Application-Components).
+Note: Complete applications are part of each MPLAB Harmony distribution. Visit [Examples and Demonstrations](https://automaate.github.io/GFX_sandbox/frames.html?frmname=topic&frmfile=index.html) and [feature examples](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information. Each application contains a architecture diagram, project graphics, building instructions, and hardware configuration documentation. See: [Graphics Demonstration Explained](https://github.com/automaate/GFX_sandbox/wiki/Application-Components).
 
 # MPLAB Harmony Graphics Suite Development Process
 
