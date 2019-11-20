@@ -1,11 +1,10 @@
-# Summary
-A collection of MPLAB® Harmony Graphics Suite Frequently Asked Questions (FAQs) and answers are provided for additional support on application development.
+# Application Troubleshooting
 
-# Description
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
 
-This topic provides answers to MPLAB Harmony Graphics Suite Frequently Asked Questions (FAQs).  The answers are provided on this page or provided as links to external sites which provide support for graphics.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) A collection of MPLAB® Harmony Graphics Suite Frequently Asked Questions (FAQs) and answers are provided for additional support on application development.
 
-There are a number of problems you might encounter in the course of using MPLAB Harmony Graphics Suite. Many problems are resolved once you become more familiar on how MPLAB Harmony Graphics Suite works, while others might require you to dig deeper into the suite.
+You may encounter an issue in the course of using MPLAB Harmony Graphics Suite. Many issues are resolved once you become more familiar on how MPLAB Harmony Graphics Suite works, while others might require you to dig deeper into the suite.
 
 The following list has been compiled over the course of years of MPLAB Harmony Graphics Suite usage. If you can't find a reference to the problem you're having here, try looking in the [MPLAB Harmony Forum](https://www.microchip.com/forums/f291.aspx).
 
