@@ -1,7 +1,9 @@
-## Summary
-MPLAB Harmony Graphics Suite is a embedded graphics library development tool for Microchip devices. It contains programmable elements found in most embedded graphics libraries.
+# Application Migration
 
-## Description
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) MPLAB Harmony Graphics Suite is a embedded graphics library development tool for Microchip devices. It contains programmable elements found in most embedded graphics libraries.
+
 If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
 
 <details><summary>Essentials</summary>
