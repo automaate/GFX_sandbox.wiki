@@ -1,3 +1,6 @@
+# About this guide
+
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) This guide describes the basic steps to create a graphics-enabled application using the [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) with [PIC32MZ Embedded Graphics with Stacked DRAM (DA) Starter Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/DM320010). You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
@@ -98,12 +101,10 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: **C:\microchip\harmony\v3**.
     * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**pic32_mzda**” to create a **pic32_mzda.X** folder.
-
     * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB X IDE.
     * Click **Next** to proceed to Configuration Settings.
 
 > **_NOTE:_** **Folder** must be a valid directory name for your operating system. The **Path** box is read-only. It will update as you make changes to the other entries.
-
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_newprj3.png)
 
@@ -140,7 +141,6 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_xc32_setup.png)
 
 
-
 ### Verify Clock Settings
 
 1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
@@ -149,13 +149,13 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 A new tab, **Clock Diagram**, is opened in the project’s main window.
 
-2. Click on the Clock Diagram tab, scroll to the right and verify that **SYSCLK** is set to 200 MHz. Verify that REFCLK5 is ON and set to 200000000 Hz
+2. Click on the **Clock Diagram** tab, scroll to the right and verify that **SYSCLK** is set to 200 MHz. Verify that **REFCLK5** is ON and set to 200000000 Hz
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_setup.png)
 
-3. Verify that GLCD REFCLK5 is ON and set to 200000000 Hz. The REFCLK5 setting effects the Pixel Clock (Hz) via the Pixel Clock Divider. By default, the Pixel Clock Divider is set to 4 which produces a Pixel Clock of 50Hz when REFCLK5 is set to 200000000 Hz.
+3. Verify that GLCD **REFCLK5** is ON and set to 200000000 Hz. The REFCLK5 setting effects the **Pixel Clock (Hz)** via the Pixel Clock Divider. By default, the **Pixel Clock Divider** is set to 4 which produces a Pixel Clock of 50Hz when REFCLK5 is set to 200000000 Hz.
 
-> **_NOTE:_** If your display requires a different pixel clock, you can change the divider using GLCD Configuration Options menu. This is illustrated below.
+> **_NOTE:_** If your display requires a different pixel clock, you can change the divider using **GLCD** Configuration Options menu. This is illustrated below.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_refclk.png)
 
@@ -200,7 +200,7 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_4301select.png)
 
-7. On the PDA TM4301B component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
+7. On the **PDA TM4301B** component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_mxtselect.png)
 
@@ -246,11 +246,13 @@ If the display timing needs to be configured, then you will need to launch **Dis
 
 In this step, you will need to connect the PIC32MZ DA to the external touch controller and display modules.
 
-If you are using the MEB II board, please reference the Multimedia Expansion Board II schematics obtained from the [Multimedia Expansion Board II (MEB II) User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005148B.pdf) and [PIC32MZ DA Family Starter Kit User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005311A.pdf). The pin mapping table below is made available for convenience.
-
-If you are using your custom board, create a pin mapping table similar to the table below.
+If you are using the MEB II board, please reference the Multimedia Expansion Board II schematics obtained from the [Multimedia Expansion Board II (MEB II) User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005148B.pdf) and [PIC32MZ DA Family Starter Kit User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005311A.pdf). 
 
 > **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
+
+> **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
+
+The pin mapping table below is made available for convenience.
 
 #### Required Pin Settings
 | Ball/Pin Number | Pin ID| Name| Function|Direction|Latch|
@@ -268,18 +270,7 @@ If you are using your custom board, create a pin mapping table similar to the ta
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_ports_pins_setup.png)
 
-* Scroll down to the RA14(Pin #M11) as shown below. Set **Function** to **SCL1**, set **Name** field to **SCL1**.
-
-* Scroll down to the RA15(Pin #N11) as shown below. Set **Function** to **SDA1**, set **Name** field to **SDA1**. 
-
-* Scroll down to the RB1 (Pin #B9) as shown below. Set **Function** to **GPIO**, set **Name** field to **BSP_MAXTOUCH_CHG**. Set **DIRECTION** to **In**.
-
-* Scroll down to the RE3(Pin #M3) as shown below. Set **Function** to **GPIO**, set **Name** field to **TM4301B_BACKLIGHT**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
-
-3. If you are using the MEB-II board, verify that your pins are as illustrated below. If you are using a custom board and schematic, your pins settings may have a different Pin Number and Pin ID.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pinsettings1.png)
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pinsettings2.png)
+3. Use the table above to establish your Pin Settings.
 
 ##  Add application UI code to project
 
@@ -323,25 +314,99 @@ The MHGC window will display the following image:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
 
-## Generate the code
+## Generate Code
+
+1. When done, before generating code, click Save MHC State as shown below.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_state.png)
+
+2. Save the configuration in its default location when prompted.
+
+3. Generate the code as shown below.
+
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step1.png)
 
-1. Click on the Generate button in the Generate Project window, keeping the default settings as shown below. If prompted for saving the configuration, click Save.
+4. Click on the Generate button in the Generate Project window, keeping the default settings as shown below. If prompted for saving the configuration, click Save.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step2.png)
 
-2. As the code is generated, MHC displays the progress as shown below.
+5. As the code is generated, MHC displays the progress as shown below.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step3.png)
 
-3. Examine the generated code.
+6. Examine the generated code.
 
 MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project
 
-4. Navigate to the Projects tab to view the project tree structure.
+7. Navigate to the Projects tab to view the project tree structure.
 
-5. Build the code by clicking on the **Clean and Build** icon ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/build.png) and verify that the project builds successfully.
+## Add application UI code to project
+
+The UI design is already developed. Use Graphics Composer to insert the design into your project.
+
+Launch the **Graphics Composer** from the MHC/Tools Menu:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Launch%20MHGC.png)
+
+* When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
+
+![Microchip Technology](images/quickstart_gc_newproject.png)
+
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
+
+* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
+
+In the New Project Wizard, for the **Color Mode** step, 
+* Select `RGB_565` 
+* Click **NEXT**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.png)
+
+**Memory Size**
+
+For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.png)
+
+**Project Type**
+
+For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
+
+The MHGC window will display the following image:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
+
+You are now ready to build the code!
+
+## Build, program and observe outputs
+
+1. Verify that the display is connected to GFX Connector on the Curiosity PIC32MZ EF 2.0 Development Board.
+
+2. The Curiosity PIC32MZ EF 2.0 Development Board allows using the Embedded Debugger (EDBG ) for debugging. Connect the Type-A male to micro-B USB cable to micro-B DEBUG USB port to power and debug the Curiosity PIC32MZ EF 2.0 Development Board.
+
+3. Go to **File > Project Properties** and make sure that the EDBG is selected as the debugger under the **Hardware Tools** and XC32 (v2.20) is selected as the **Compiler Toolchain** for XC32.
+
+4. Clean and build your application by clicking on the **Clean and Build** button as shown below.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clean_and_build_icon.png)
+
+5. Program your application to the device, by clicking on the **Make and Program** button as shown below.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/make_and_program.png)
+
+The deep-dive should build and program successfully. A compilation error could occur if a pin name is undefined. For example: 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
+
+The demonstration will display the following UI:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
 
 ## Build, program and observe outputs
 
@@ -370,13 +435,13 @@ You observed that the application displayed the home screen. You were able to ch
 
 ## Review
 
-You have successfully created a deep-dive application using MPLAB Harmony v3 on Curiosity PIC32MZ EF 2.0. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
+You have successfully created an application using MPLAB Harmony v3 on PIC32MZ DA WQVGA. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
 
-In this application, you used MPLAB® Harmony Configurator (MHC) to configure Curiosity PIC32MZ EF 2.0. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
+In this application, you used MPLAB® Harmony Configurator (MHC) to configure PIC32MZ DA WQVGA. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
 
 ## Summary
 
-This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a Curiosity PIC32MZ EF 2.0 Development Board with MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
+This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a Multimedia Expansion Board II with PIC32MZ DA WQVGA using MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
 
 
