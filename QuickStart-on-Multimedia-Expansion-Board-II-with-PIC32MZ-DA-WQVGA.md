@@ -147,7 +147,7 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_clock_configuration_open.png)
 
-A new tab, Clock Diagram, is opened in the project’s main window.
+A new tab, **Clock Diagram**, is opened in the project’s main window.
 
 2. Click on the Clock Diagram tab, scroll to the right and verify that **SYSCLK** is set to 200 MHz. Verify that REFCLK5 is ON and set to 200000000 Hz
 
@@ -204,15 +204,15 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_mxtselect.png)
 
-9. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
+8. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2cselect.png)
 
-10. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
+9. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_sysinselect.png)
 
-11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **I2C1 (i2c1)**.
+10. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **I2C1 (i2c1)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2c1select.png)
 
@@ -226,33 +226,15 @@ If the display needs to be configured, then you will need to launch **Display Ma
 
 ## Configure Hardware
 
-Using the Multimedia Expansion Board II schematics obtained from the [Multimedia Expansion Board II (MEB II) User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005148B.pdf) and [PIC32MZ DA Family Starter Kit User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005311A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch driver require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
+In this step, you will need to connect the PIC32MZ DA to the external touch controller and display modules.
+
+If you are using the MEB II board, please reference the Multimedia Expansion Board II schematics obtained from the [Multimedia Expansion Board II (MEB II) User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005148B.pdf) and [PIC32MZ DA Family Starter Kit User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/70005311A.pdf). The pin mapping table below is made available for convenience.
+
+If you are using your custom board, create a pin mapping table similar to the table below.
 
 > **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
 
-For appropriate pin requirements, 
-
-see **1.11 Graphics Connector/GFX Card Interface** Table 1-9. Graphics Pinout.
-The following table communicate the Pin Description to Port Mapping needed assign the appropriate names in the Pin Settings configuration table. It is helpful that customers create create a similar table of ports for their boards.
-
-#### MEB-II J1 Connector - FIGURE A-6:STARTER KIT CONNECTOR 
-
-| Pin Number | Function|
-| --- | --- | 
-| 93 | INT1/Touch_INT |
-| 124| SCL1/TOUCH_SCL |
-| 126| SDA1/TOUCH_SDA |
-| 3 | LCD_BLEN |
-
-#### Starter Kit Connector  - FIGURE A-10:PIC32MZ DA SK BASE BOARD SCHEMATICS (3 OF 5)
-| Pin Number | Pin ID|
-| --- | --- | 
-| 93 | RB1 |
-| 124| RA14 |
-| 126| RA15 |
-| 3 | RE3|
-
-#### MCU Connection - TABLE 4:    PIN NAMES FOR 169-PIN DEVICE
+#### Required Pin Settings
 | Ball/Pin Number | Pin ID| Name| Function|Direction|Latch|
 | --- | --- | --- | --- | --- | --- | 
 | B9| RB1 | BSP_MAXTOUCH_CHG | GPIO | In| |
@@ -278,39 +260,10 @@ The following table communicate the Pin Description to Port Mapping needed assig
 
 3. If you are using the MEB-II board, verify that your pins are as illustrated below. If you are using a custom board and schematic, your pins settings may have a different Pin Number and Pin ID.
 
-
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pinsettings1.png)
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pinsettings2.png)
 
-## 4. Generate Code
-
-1. When done, before generating code, click Save MHC State as shown below.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_state.png)
-
-2. Save the configuration in its default location when prompted.
-
-3. Generate the code as shown below.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step1.png)
-
-4. Click on the Generate button in the Generate Project window, keeping the default settings as shown below. If prompted for saving the configuration, click Save.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step2.png)
-
-5. As the code is generated, MHC displays the progress as shown below.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step3.png)
-
-6. Examine the generated code.
-
-MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project
-
-7. Navigate to the Projects tab to view the project tree structure.
-
-8. Build the code by clicking on the **Clean and Build** icon ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/build.png) and verify that the project builds successfully.
-
-## 5. Add application UI code to project
+##  Add application UI code to project
 
 The UI design is already developed. Use Graphics Composer to insert the design into your project.
 
@@ -352,25 +305,41 @@ The MHGC window will display the following image:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
 
-You are now ready to build the code!
+## Generate the code
 
-## 6. Build, program and observe outputs
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step1.png)
 
-1. Verify that the display is connected to GFX Connector on the Curiosity PIC32MZ EF 2.0 Development Board.
+1. Click on the Generate button in the Generate Project window, keeping the default settings as shown below. If prompted for saving the configuration, click Save.
 
-2. The Curiosity PIC32MZ EF 2.0 Development Board allows using the Embedded Debugger (EDBG ) for debugging. Connect the Type-A male to micro-B USB cable to micro-B DEBUG USB port to power and debug the Curiosity PIC32MZ EF 2.0 Development Board.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step2.png)
 
-3. Go to **File > Project Properties** and make sure that the EDBG is selected as the debugger under the **Hardware Tools** and XC32 (v2.20) is selected as the **Compiler Toolchain** for XC32.
+2. As the code is generated, MHC displays the progress as shown below.
 
-4. Clean and build your application by clicking on the **Clean and Build** button as shown below.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step3.png)
+
+3. Examine the generated code.
+
+MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project
+
+4. Navigate to the Projects tab to view the project tree structure.
+
+5. Build the code by clicking on the **Clean and Build** icon ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/build.png) and verify that the project builds successfully.
+
+## Build, program and observe outputs
+
+1. Connect the Type-A male to mini-B USB cable to micro-B DEBUG USB port to power and debug the PIC32MZ DA Starter Kit.
+
+2. Go to **File > Project Properties** and make sure that the EDBG is selected as the debugger under the **Hardware Tools** and XC32 (v2.20) is selected as the **Compiler Toolchain** for XC32.
+
+3. Clean and build your application by clicking on the **Clean and Build** button as shown below.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clean_and_build_icon.png)
 
-5. Program your application to the device, by clicking on the **Make and Program** button as shown below.
+4. Program your application to the device, by clicking on the **Make and Program** button as shown below.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/make_and_program.png)
 
-The deep-dive should build and program successfully. A compilation error could occur if a pin name is undefined. For example: 
+The application should build and program successfully. A compilation error could occur if a pin name is undefined. For example: 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
 
 The demonstration will display the following UI:
