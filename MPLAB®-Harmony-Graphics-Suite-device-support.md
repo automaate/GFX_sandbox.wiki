@@ -8,7 +8,7 @@ A key enabler for customers is to leverage a working example. MPLAB® Harmony Gr
 
 ## Quickstart Examples
 
-The following table below lists [ basic and utility applications](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) built using MPLAB® Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, [download help_harmony_gfx.chm](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/doc) and click Examples and Demonstrations.
+The following table below lists [ basic and utility applications](https://automaate.github.io/GFX_sandbox/frames.html?frmname=topic&frmfile=index.html) built using MPLAB® Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://automaate.github.io/GFX_sandbox/frames.html?frmname=topic&frmfile=index.html).
 
 | Applications | [SAM D21N Xplained Pro](https://www.microchip.com/DevelopmentTools/ProductDetails/ATSAMD21-XPRO) |[SAM C21N Xplained Pro](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAMC21-XPRO) | [SAM E54 Xplained Pro](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) | [SAM E70 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME70-XPLD) | [SAM A5D2 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/atsama5d2c-xult) | [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) |SAM 9x60 Evaluation Kit |[Curiosity PIC32MZ EF 2.0](https://www.microchip.com/Developmenttools/ProductDetails/DM320209) |
 | --- | --- |--- | --- | --- | --- | --- | --- |--- |
