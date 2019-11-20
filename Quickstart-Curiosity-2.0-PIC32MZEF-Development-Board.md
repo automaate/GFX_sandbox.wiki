@@ -4,8 +4,7 @@
 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) This guide describes the basic steps to create a graphics-enabled application using the
-[Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104). In this guide, you will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
-
+[Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104). You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 The demonstration will render the following image on the display:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_running.png)
@@ -21,7 +20,16 @@ This guide is intended for developers who are building applications a custom PIC
 
 <details><summary>What this guide contains</summary>
 <p>
+You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart. Here are the primary steps to create a graphics application for your PIC32MZEF hardware:
 
+1. Create a new project and configure clock for PIC32MZEF.
+    *  Create MPLAB Harmony v3 Project using MPLAB X IDE
+    *  Verify Clock Settings
+2. Configure Harmony components for graphics middleware and drivers
+3. Configure pins for external graphics communication
+4. Generate Code
+5. Add application code to project
+6. Build, program and observe outputs
 </p>
 </details>
 
@@ -107,12 +115,9 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
     * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**pic32_mzef**” to create a **pic32_mzef.X** folder.
-
-> **_NOTE:_** This must be a valid directory name for your operating system.
-
     * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB X IDE.
 
-> **_NOTE:_**  The Path box is read-only. It will update as you make changes to the other entries.
+> **_NOTE:_**  This must be a valid directory name for your operating system. The Path box is read-only. It will update as you make changes to the other entries.
 
     * Click Next to proceed to Configuration Settings.
 
@@ -122,14 +127,13 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
     * **Name**: Enter the configuration name as “pic32_mzef”.
     * **Target Device**: Select “**PIC32MZ2048EFM144**” as the target device.
+    * Click **Finish** to launch the MHC.
 
 > **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
 
-    * After selecting the target device, click **Finish** to launch the MHC.
-
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_newprj4.png)
 
-> **_NOTE:_** The New Project Wizard opens a Configuration Database Setup window to allow you to review the packages that will be used by the current project.
+> **_NOTE:_** The **New Project Wizard** opens a Configuration Database Setup window to allow you to review the packages that will be used by the current project.
 
 6. While the MHC tool launches, it will ask for the packages to be loaded. In the **Load** checkboxes list, select the **gfx**, **core**, and **bsp** packages and unselect all other packages.
 
@@ -159,37 +163,37 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_open.png)
 
-A new tab, Clock Diagram, is opened in the project’s main window.
+A new tab, **Clock Diagram**, is opened in the project’s main window.
 
-2. Click on the Clock Diagram tab, scroll to the right and verify that SYSCLK is set to 200 MHz.
+2. Click on the **Clock Diagram** tab, scroll to the right and verify that SYSCLK is set to 200 MHz.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_setup.png)
 
 ## Configure Software
 
-1. Because this is a Harmony based application, you will need to use the Harmony Core Service Component. 
+1. Because this is a Harmony based application, you will need to use the **Harmony Core Service** Component. 
 
 Under the bottom left tab, **Available Components**, expand **Harmony**.
-Double click or drag and drop **Core** to add the Harmony Core Service to the project graph. When prompted to activate FreeRTOS, click **No**.
+Double click or drag and drop **Core** to add the **Harmony Core Service** to the project graph. When prompted to activate **FreeRTOS**, click **No**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coreselect.png)
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_nortos.png)
 
-2. You will also need the Time System Service.  
+2. You will also need the **Time System Service**.  
 
 > **_NOTE:_** Harmony components lists Current Consumers and Available Consumers when a right click occurs on the circle icons. 
 
-* On the Harmony Core Service component, right click the Core Service icon on Harmony Core Service component, select **Available Consumers**, then select **TIME**.
+* On the **Harmony Core Service** component, right click the Core Service icon on Harmony Core Service component, select **Available Consumers**, then select **TIME**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_timeselect.png)
 
-* On the Time System Service component, right click the TMR icon, select CORE_TIMER(core_timer).
+* On the **Time System Service** component, right click the **TMR** icon, select **CORE_TIMER(core_timer)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coretimer.png)
 
 
-Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use Aria. 
+Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Aria**. 
 
 3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Aria to add the Aria graphics library to the project graph.
 
@@ -209,7 +213,7 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_4301select.png)
 
-8. On the PDA TM4301B component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
+8. On the **PDA TM4301B** component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_mxtselect.png)
 
@@ -235,15 +239,24 @@ If the display needs to be configured, then you will need to launch **Display Ma
 
 ## Configure Hardware
 
-Using the Curiosity PIC32MZ EF 2.0 Development Board schematic obtained from the [user guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf), the following PINs are required for successful graphics communication. Note: the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
+In this step, you will need to connect the PIC32MZ EF to the external touch controller and display modules.
 
-For appropriate pin settings, see **1.11 Graphics Connector/GFX Card Interface** Table 1-9. Graphics Pinout.
+Using the Curiosity PIC32MZ EF 2.0 Development Board schematic obtained from the [user guide](http://ww1.microchip.com/downloads/en/DeviceDoc/Curiosity_PIC32MZEF2.0_Development_Board_Users_Guide_DS70005400A.pdf).
 
-The following images communicate the Pin Description to Port Mapping needed assign the appropriate names in the Pin Settings configuration table. It is helpful that customers create create a similar table of ports for their boards.
+> **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_1.png)
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_2.png)
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_3.png)
+> **_NOTE:_** the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
+
+The pin mapping table below is made available for convenience.
+
+#### Required Pin Settings
+| Ball/Pin Number | Pin ID| Name| Function|Direction|Latch|
+| --- | --- | --- | --- | --- | --- | 
+| B9| RB1 | BSP_MAXTOUCH_CHG | GPIO | In| |
+| M11| RA14 | SCL1 | SCL1 ||
+| N11| RA15 | SDA1 | SDA1 ||
+| M3 | RE3| TM4301B_BACKLIGHT| GPIO| OUT| High|
+
 
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
 
@@ -253,30 +266,7 @@ The following images communicate the Pin Description to Port Mapping needed assi
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/ports_pins_setup.png)
 
-* Scroll down to the RB6 (Pin #37) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INTF_PIN_BACKLIGHT**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
-
-* Scroll down to the RD0 (Pin #104) as shown below. Set **Function** to **GPIO**, set **Name** field to **BSP_MAXTOUCH_CHG**. Set **DIRECTION** to **IN**. Set **LATCH** to **LOW**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_mxtchg.png)
-
-* Scroll down to the RJ14 (Pin #29) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_RESET**. Set **DIRECTION** to **OUT**. Set **LATCH** to **HIGH**.
-
-* Scroll down to the RJ14 (Pin #51) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_HSYNC**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
-
-* Scroll down to the RK1 (Pin #52) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_VSYNC**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
-
-* Scroll down to the RK3 (Pin #53) as shown below. Set **Function** to **GPIO**, set **Name** field to **GFX_DISP_INF_PIN_DE**. Set **DIRECTION** to **OUT**. Set **LATCH** to **LOW**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_pin_reset.png)
-
-* Scroll to the RC3 (Pin #12) as shown below. Set **Function** to **EBIWE**
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_pixelclk.png)
-
-For LCD Data lines 0 - 15, scroll to the (Pin ID). Set **Function** to **EBID<Pin ID#>**
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_connection_lcd15.png)
-
+3. Use the table above to establish your Pin Settings.
 
 ## Generate Code
 
@@ -366,7 +356,7 @@ You are now ready to build the code!
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/make_and_program.png)
 
-The deep-dive should build and program successfully. A compilation error could occur if a pin name is undefined. For example: 
+The application should build and program successfully. A compilation error could occur if a pin name is undefined. For example: 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
 
 The demonstration will display the following UI:
@@ -379,14 +369,13 @@ You observed that the application displayed the home screen. You were able to ch
 
 # Review
 
-You have successfully created a deep-dive application using MPLAB Harmony v3 on Curiosity PIC32MZ EF 2.0. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
+You have successfully created an application using MPLAB Harmony v3 on Curiosity PIC32MZ EF 2.0. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
 
 In this application, you used MPLAB® Harmony Configurator (MHC) to configure Curiosity PIC32MZ EF 2.0. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maXTouch controller.
 
 # Summary
 
 This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a Curiosity PIC32MZ EF 2.0 Development Board with MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
-
 
 Next Steps
 * Learn how to add events to the project: [Adding Event to a Graphics Application ](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Adding-Event-to-a-Graphics-Application)
