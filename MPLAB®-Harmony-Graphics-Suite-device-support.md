@@ -2,7 +2,7 @@
 
 [Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) A pairing of applications and development boards are provided with MPLAB® Harmony Graphics Suite to offer pre-built device support. Customers can use this device support as working reference designs.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) A pairing of applications and development boards are provided with MPLAB® Harmony Graphics Suite to offer pre-built device support examples. Customers can use these examples as working reference designs.
 
 A key enabler for customers is to leverage a working example. MPLAB® Harmony Graphics Suite contains two sets of working examples:  quickstart applications and signature applications. Quickstart applications demonstrate rendering of a simple UI onto a display. Touch is supported on most quickstart applications. Signature applications demonstrate key features or advance capabilities of the Suite.
 
