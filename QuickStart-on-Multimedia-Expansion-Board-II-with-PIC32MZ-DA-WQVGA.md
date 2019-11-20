@@ -141,7 +141,7 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 
 
-### 1.2 Verify Clock Settings
+### Verify Clock Settings
 
 1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
 
@@ -216,11 +216,29 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2c1select.png)
 
+11.  Under the bottom left tab, **Available Components**, expand **Peripherals**. Double click or drag and drop **DDR** to add the DDR Peripheral Library to the project graph.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_ddrselect.png)
+
 On completion, your **Project Graph** window should look similar to the following image:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_project_graph.png)
 
-If the display needs to be configured, then you will need to launch **Display Manager**.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
+### Verify GLCD Settings
+
+1. Select **GLCD ** component, then select **Configuration Options**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_glcdconf.png)
+
+A new window, **Confoguration Options**, is opened in the project’s main window.
+
+2. Verify that **Pixel Clock Divider** is set to 6. This will produce a Pixel Clock of 33MHz.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzda_glcdpixel.png)
+
+> **_NOTE:_** If your display requires a different pixel clock, you can change the divider using GLCD Configuration Options menu.
+
+If the display timing needs to be configured, then you will need to launch **Display Manager**.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_launch_displaymanager.png)
 
