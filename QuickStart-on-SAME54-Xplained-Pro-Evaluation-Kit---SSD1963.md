@@ -42,7 +42,9 @@ You will build a simple application that displays an image and touch button. It 
 
 |Documentation|Description|
 |----|----|
-|[SAM E54 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME54_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf) | User Guide with Schematics|
+|[SAM E54 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/devicedoc/70005321a.pdf) | User Guide with Schematics|
+|[SSD1963 LCD Controller Graphics Card Information Sheet](http://ww1.microchip.com/downloads/en/DeviceDoc/SSD1963_LCD_Controller_%20Graphics_Card_DS50002915A.pdf)|Graphics controller|
+|[WQVGA Display Information Sheet](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4)||
 
 ## Hardware 
 
