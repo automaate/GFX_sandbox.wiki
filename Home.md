@@ -6,7 +6,7 @@
 
 ## License
 
-MPLAB Harmony Graphics Suite is available for free. Read Microchip's MPLAB Harmony v3 Integrated Software Framework non-exclusive [software agreement](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/mplab_harmony_license.md).
+MPLAB Harmony Graphics Suite is available for free. Read the Microchip's MPLAB Harmony v3 Integrated Software Framework non-exclusive [software agreement](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/mplab_harmony_license.md).
 
 ## Download
 [Download](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB Harmony v3 Framework. For information on what is included in a MPLAB Harmony Graphics Suite [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read MPLAB Harmony Graphics Suite [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
