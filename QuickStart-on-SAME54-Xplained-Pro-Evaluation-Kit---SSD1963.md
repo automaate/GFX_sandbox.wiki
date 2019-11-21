@@ -140,7 +140,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 6. While the MHC tool launches, it will ask for the packages to be loaded. In the **Load** checkboxes list, select the **gfx**, **core**, and **bsp** packages and unselect all other packages.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_launch_step.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_launch_step.png)
 
 Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
@@ -233,7 +233,7 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 On completion, your **Project Graph** window should look similar to the following image:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_final_project_view.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_project_graph.png)
 
 If the display needs to be configured, then you will need to launch **Display Manager**.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
 
@@ -254,35 +254,22 @@ The pin mapping table below is made available for convenience.
 #### Required Pin Settings
 | Ball/Pin Number | Pin ID| Name| Function|Direction|Latch|
 | --- | --- | --- | --- | --- | --- | 
-| 91| PA3| TWIHS0_TWD0| TWIHS0_TWD0| | |
-| 77| PA4| TWIHS0_TWCK0| TWIHS0_TWCK0|||
-| 79| PB6| ICE_TMS/SWDIO| TWIHS0_TWD0| | |
-| 89| PB7| ICE_TCK/SWDCLK| TWIHS0_TWCK0|||
-| 49| PA15| EBI_D14| EBI_D14|| |
-| 45| PA16| EBI_D15| EBI_D15| | |
-| 49| PA15| EBI_D14| EBI_D14|| |
-| 11| PC0| EBI_D0| EBI_D0| | |
-| 38| PC1| EBI_D1| EBI_D1|| |
-| 39| PC2| EBI_D2| EBI_D2| | |
-| 40| PC3| EBI_D3| EBI_D3|| |
-| 41| PC4| EBI_D4| EBI_D4| | |
-| 58| PC5| EBI_D5| EBI_D5|| |
-| 54| PC6| EBI_D6| EBI_D6| | |
-| 48| PC7| EBI_D7| EBI_D7|| |
-| 4| PE0| EBI_D8| EBI_D8| | |
-| 6| PE1| EBI_D9| EBI_D9|| |
-| 7| PE2| EBI_D10| EBI_D10| | |
-| 10| PE3| EBI_D11| EBI_D11|| |
-| 27| PE4| EBI_D12| EBI_D12| | |
-| 28| PE5| EBI_D13| EBI_D13| | |
-| 82| PC8| EBI_NWR0/NWE| EBI_NWR0/NWE|||
-| 86| PC9| GFX_DISP_INTF_PIN_BACKLIGHT| GPIO|Out | High|
-| 94| PC30| GFX_DISP_INTF_PIN_DE| GPIO|Out | High|
-| 19| PC11| GFX_DISP_INTF_PIN_RESET| GPIO|Out | High|
-| 15| PC30| GFX_DISP_INTF_PIN_HSYNC| GPIO|Out | High|
-| 67| PD19| GFX_DISP_INTF_PIN_VSYNC| GPIO|Out | High|
-| 71| PD28| BSP_MAXTOUCH_CHG| GPIO|In | |
-
+| 41| PB12| SERCOM4_PAD0| SERCOM4_PAD0| | |
+| 42| PB13| SERCOM4_PAD1| SERCOM4_PAD1|| |
+| 3| PC00| GPIO_PC00| GPIO|Out  |Low  | |
+| 4| PC01| GPIO_PC01| GPIO|Out  |Low  |
+| 7| PC02| GPIO_PC02| GPIO|Out  |Low  |
+| 8| PC03| GPIO_PC03| GPIO|Out  |Low  |
+| 27| PC04| GPIO_PC04| GPIO|Out  |Low  |
+| 28| PC05| GPIO_PC05| GPIO| Out |Low |
+| 29| PC06| GPIO_PC06| GPIO|Out |Low|
+| 30| PC07| GPIO_PC07| GPIO|Out | Low|
+| 11| PB04| GFX_DISP_INTF_PIN_CS| GPIO|Out | High|
+| 19| PB08| GFX_DISP_INTF_PIN_RD| GPIO|Out | High|
+| 20| PB09| GFX_DISP_INTF_PIN_WR| GPIO|Out | High|
+| 83| PB17| GFX_DISP_INTF_PIN_RSDC| GPIO|Out | High|
+| 72| PC18| GFX_DISP_INTF_PIN_RESET| GPIO|Out | High|
+| 70| PC16| BSP_MAXTOUCH_CHG| GPIO|High Impedence| |
 
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
 
@@ -290,7 +277,7 @@ The pin mapping table below is made available for convenience.
 
 2. Select the MHC Pin Settings tab and sort the entries by Port names as shown below.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/ports_pins_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ports_pins_setup.png)
 
 3. Use the table above to establish your Pin Settings.
 
