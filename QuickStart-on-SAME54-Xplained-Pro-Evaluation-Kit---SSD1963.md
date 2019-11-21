@@ -21,7 +21,7 @@ This guide is intended for developers who are building applications a custom SAM
 
 <details><summary>What this guide contains</summary>
 <p>
-You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart. Here are the primary steps to create a graphics application for your SAME70 hardware:
+You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart. Here are the primary steps to create a graphics application for your SAME54 hardware:
 
 1. Create a new project and configure clock for SAME54 .
     *  Create MPLAB Harmony v3 Project using MPLAB X IDE
@@ -74,7 +74,7 @@ If your WQVGA display cable is connected to a interposer board, following these 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_ribbon_cable.png)
 
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the SAM E70 Xplained Ultra Evaluation Kit.
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the SAM E54 Xplained Ultra Evaluation Kit.
 </p>
 </details>
 
@@ -116,7 +116,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 4. In the **Project Settings** window, apply the following settings:
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
-    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**same70**” to create a **same70.X** folder.
+    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**same54**” to create a **same54.X** folder.
     * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB X IDE.
 
 > **_NOTE:_**  This must be a valid directory name for your operating system. The Path box is read-only. It will update as you make changes to the other entries.
@@ -127,7 +127,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 5. Follow the steps below to set the project’s Configuration Settings.
 
-    * **Name**: Enter the configuration name as “same70”.
+    * **Name**: Enter the configuration name as “same54”.
     * **Target Device**: Select “**ATSAME54P20A**” as the target device.
     * Click **Finish** to launch the MHC.
 
@@ -240,9 +240,9 @@ If the display needs to be configured, then you will need to launch **Display Ma
 
 ## Configure Hardware
 
-In this step, you will need to connect the SAME70 to the external touch controller and display modules.
+In this step, you will need to connect the SAME54 to the external touch controller and display modules.
 
-If you are using the SAME70 Xplained Pro Evaluation Kit, please reference the Curiosity SAME54 Xplained Pro Evaluation Kit schematic obtained from the [SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf). 
+If you are using the SAME54 Xplained Pro Evaluation Kit, please reference the Curiosity SAME54 Xplained Pro Evaluation Kit schematic obtained from the [SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf). 
 
 > **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
 
