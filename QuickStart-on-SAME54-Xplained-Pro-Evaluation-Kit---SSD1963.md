@@ -152,7 +152,7 @@ Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
 7. The MHC plugin’s main window for the project will be displayed. This is the initial project graph.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_initial_project_view.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_initial_project_view.png)
 
 8. Before proceeding, set up the compiler toolchain. Click on the **Projects** tab on the top left pane. Right click on the project name **my_board** and go to **Properties**.
 
@@ -170,9 +170,9 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 A new tab, **Clock Diagram**, is opened in the project’s main window.
 
-2. Click on the **Clock Diagram** tab, scroll to the right and verify that the **Processor Clock (HCLK)** and **Master Clock (MCK)** is set to 300 MHz and 150 MHz, respectively.
+2. Click on the **Clock Easy View** tab, scroll to the right and verify that the **Main Clock** is set to 120MHz.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_clock_configuration_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_clock_configuration_setup.png)
 
 ## Configure Software
 
@@ -205,13 +205,13 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_aria_gfxcore.png)
 
-5. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **LCC**.
+5. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **SSD1963**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_lccselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ssd1963select.png)
 
-6. On the **LCC** component, right click **SMC_CS** diamond icon, select **Satisfiers**, and select **SMC**.
+6. On the **SSD1963** component, right click **SMC_CS** diamond icon, select **Satisfiers**, and select **SMC**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_smc_cs_smc.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_parallelportselect.png)
 
 7. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
 
@@ -229,9 +229,9 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_sysinselect.png)
 
-11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **TWIHS0**.
+11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **SERCOM0(sercom0)**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_i2c_twihs0.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/samee54_sercom.png)
 
 On completion, your **Project Graph** window should look similar to the following image:
 
