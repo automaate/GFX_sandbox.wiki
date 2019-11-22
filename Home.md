@@ -1,6 +1,6 @@
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) **MPLAB® Harmony Graphics Suite**
 
-MPLAB® Harmony Graphics Suite is a free fast to market graphics software development environment for [MPLAB Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of devices.
+[MPLAB® Harmony Graphics Suite](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics-Suite) is a free fast to market graphics software development environment for [MPLAB Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of devices.
 
 ## License
 
@@ -118,3 +118,6 @@ If you are familiar with MPLAB Harmony Graphics Suite
    *   [Creating Graphics Application on your board](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
    *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
    *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
+
+
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
