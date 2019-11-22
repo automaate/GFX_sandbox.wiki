@@ -4,7 +4,7 @@
 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) This guide describes the basic steps to create a graphics-enabled application using the
-[SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113). You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
+[SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) connected to a  [WQVGA](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) display. You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
 The demonstration will render the following image on the display:
 
@@ -13,7 +13,7 @@ The demonstration will render the following image on the display:
 <details><summary>Who should use this guide</summary>
 <p>
 
-This guide is intended for developers who are building applications a custom SAME70 board similar to or the same as the [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) and the [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
+This guide is intended for developers who are building applications on a custom SAME70 board similar to or the same as the [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) and the [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
 
 </p>
 </details>
