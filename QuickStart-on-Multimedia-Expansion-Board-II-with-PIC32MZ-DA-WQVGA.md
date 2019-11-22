@@ -274,7 +274,7 @@ The pin mapping table below is made available for convenience.
 
 ##  Add application UI code to project
 
-The UI design is already developed. Use Graphics Composer to insert the design into your project.
+MPLAB Harmony Graphics Suite contains a **pre-build UI design** for verification purposes. Use **Graphics Composer** to insert the **Pre-Build UI Design** into your project.
 
 Launch the **Graphics Composer** from the MHC/Tools Menu:
 
