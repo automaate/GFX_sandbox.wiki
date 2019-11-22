@@ -72,7 +72,6 @@ If these settings are not working your your device, [Send Feedback](https://gith
 
 If you are new to MPLAB Harmony, you should probably start with a MPLAB Harmony tutorial.
 
-MPLAB Harmony Tutorial
 * [Getting Started with MPLAB Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
 * [MPLAB® Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
 * [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
