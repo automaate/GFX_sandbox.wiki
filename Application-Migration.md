@@ -1,8 +1,6 @@
-# Application Migration
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Application Migration
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) A collection of application migration tutorials are provided with MPLAB Harmony Graphics Suite to help users move applications created in earlier versions of MPLAB Harmony Graphics Suite to MPLAB Harmony Graphics Suite 3. 
+A collection of application migration tutorials are provided with MPLAB Harmony Graphics Suite to help users move applications created in earlier versions of MPLAB Harmony Graphics Suite to MPLAB Harmony Graphics Suite 3. 
 
 The applications are part of MPLAB Harmony distributions. Visit the [GFX](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [GFX Apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information on Harmony 3 applications.
 
@@ -43,3 +41,6 @@ If you are familiar with MPLAB Harmony Graphics Suite
    *   [Creating Graphics Application on your board](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
    *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
    *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
+
+
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
