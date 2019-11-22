@@ -1,9 +1,6 @@
-# About this guide
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Quickstart Curiosity 2.0 PIC32MZEF Development Board
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
-
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) This guide describes the basic steps to create a graphics-enabled application using the
+This guide describes the basic steps to create a graphics-enabled application using the
 [Curiosity PIC32MZEF Development Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320104) connected to a  [WQVGA](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
 The demonstration will render the following image on the display:
@@ -380,3 +377,5 @@ This guide provided you training of configuring and using all the fundamental co
 
 Next Steps
 * Learn how to add events to the project: [Adding Event to a Graphics Application ](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Adding-Event-to-a-Graphics-Application)
+
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
