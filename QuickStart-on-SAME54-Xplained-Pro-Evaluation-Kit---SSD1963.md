@@ -285,7 +285,7 @@ The pin mapping table below is made available for convenience.
 
 ##  Add application UI code to project
 
-The UI design is already developed. Use Graphics Composer to insert the design into your project.
+MPLAB Harmony Graphics Suite contains a **pre-build UI design** for verification purposes. Use **Graphics Composer** to insert the **Pre-Build UI Design** into your project.
 
 Launch the **Graphics Composer** from the MHC/Tools Menu:
 
@@ -351,42 +351,37 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 7. Navigate to the Projects tab to view the project tree structure.
 
-8. Build the code by clicking on the **Clean and Build** icon ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/build.png) and verify that the project builds successfully.
+## Build, program and observe outputs
 
-## Add application UI code to project
+1. Connect the Type-A male to mini-B USB cable to micro-B DEBUG USB port to power and debug the SAME54 board.
 
-The UI design is already developed. Use Graphics Composer to insert the design into your project.
+2. Go to **File > Project Properties** and make sure that the EDBG is selected as the debugger under the **Hardware Tools** and XC32 (v2.20) is selected as the **Compiler Toolchain** for XC32.
 
-Launch the **Graphics Composer** from the MHC/Tools Menu:
+3. Clean and build your application by clicking on the **Clean and Build** button as shown below.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Launch%20MHGC.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clean_and_build_icon.png)
 
-* When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
+4. Program your application to the device, by clicking on the **Make and Program** button as shown below.
 
-![Microchip Technology](images/quickstart_gc_newproject.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/make_and_program.png)
 
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
+The application should build and program successfully. A compilation error could occur if a pin name is undefined. For example: 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
+The demonstration will display the following UI:
 
-* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
+## Observations
 
-In the New Project Wizard, for the **Color Mode** step, 
-* Select `RGB_565` 
-* Click **NEXT**.
+You observed that the application displayed the home screen. You were able to change screens and control widgets.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.png)
+## Review
 
-**Memory Size**
+You have successfully created an application using MPLAB Harmony v3 on SAME54 with WQVGA. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
 
-For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
+In this application, you used MPLAB® Harmony Configurator (MHC) to configure SAME54 with WQVGA. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.png)
+## Summary
 
-**Project Type**
-
-For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
+This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAME54 with WQVGA using MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
