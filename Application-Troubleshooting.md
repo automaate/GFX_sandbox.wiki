@@ -1,8 +1,6 @@
-# Application Troubleshooting
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Application Troubleshooting
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) A collection of MPLAB® Harmony Graphics Suite Frequently Asked Questions (FAQs) and answers are provided for additional support on application development.
+A collection of MPLAB® Harmony Graphics Suite Frequently Asked Questions (FAQs) and answers are provided for additional support on application development.
 
 You may encounter an issue in the course of using MPLAB Harmony Graphics Suite. Many issues are resolved once you become more familiar on how MPLAB Harmony Graphics Suite works, while others might require you to dig deeper into the suite.
 
@@ -77,3 +75,6 @@ If you are new to MPLAB Harmony, you should probably start with a MPLAB Harmony 
 * [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
 
 If you are new to MPLAB Harmony Graphics Suite, and want to start developing applications now, you can start by going through the [Creating a New Graphics Application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
+
+
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
