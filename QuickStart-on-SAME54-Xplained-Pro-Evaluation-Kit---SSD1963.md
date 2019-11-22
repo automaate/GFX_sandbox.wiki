@@ -327,7 +327,7 @@ The MHGC window will display the following image:
 
 ## Generate Code
 
-1. When done, before generating code, click Save MHC State as shown below.
+1. When done, before generating code, click **Save MHC State** as shown below.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_state.png)
 
