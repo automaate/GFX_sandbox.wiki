@@ -1,9 +1,6 @@
-# Application Quickstarts
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png)  Application Quickstarts
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
-
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly. These guides were created using [Microchip supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support). Although these guides run on Microchip boards, customers are expected to reference any board and application to quickstart their custom designs.
+A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly. These guides were created using [Microchip supported development boards](https://github.com/automaate/GFX_sandbox/wiki/MPLAB%C2%AE-Harmony-Graphics-Suite-device-support). Although these guides run on Microchip boards, customers are expected to reference any board and application to quickstart their custom designs.
 
 Note: Complete applications are part of each MPLAB Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
@@ -41,3 +38,6 @@ If you are familiar with MPLAB Harmony Graphics Suite
    *   [Creating Graphics Application on your board](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
    *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
    *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
+
+
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
