@@ -172,7 +172,7 @@ A new tab, **Clock Diagram**, is opened in the project’s main window.
 
 ## Configure Software
 
-1. Because this is a Harmony based application, you will need to use the **Harmony Core Service** Component. 
+1. This is a Harmony based application, therefore,  you will need to use the **Harmony Core Service** Component.
 
 Under the bottom left tab, **Available Components**, expand **Harmony**.
 Double click or drag and drop **Core** to add the **Harmony Core Service** to the project graph. When prompted to activate **FreeRTOS**, click **No**.
