@@ -15,8 +15,8 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 <!---
 * [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
 -->
-* [QuickStart on SAME70 Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart----SAME70-Xplained-Pro-Evaluation-Kit)
-* [QuickStart on SAME54 Xplained Pro Evaluation Kit-SSD1963](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-SAME54-Xplained-Pro-Evaluation-Kit---SSD1963)
+* [QuickStart on SAM E70 Xplained Ultra Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-SAME70-Xplained-Ultra-Evaluation-Kit)
+* [QuickStart on SAM E54 Xplained Pro Evaluation Kit-SSD1963](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-SAME54-Xplained-Pro-Evaluation-Kit---SSD1963)
 * [QuickStart on Curiosity 2.0 PIC32MZEF Development Board](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Curiosity-2.0-PIC32MZEF-Development-Board)
 * [QuickStart on Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-Multimedia-Expansion-Board-II-with-PIC32MZ-DA-WQVGA)
 
