@@ -1,9 +1,6 @@
-# About this guide
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) QuickStart SAME70 Xplained Ultra Evaluation Kit
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
-
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) This guide describes the basic steps to create a graphics-enabled application using the
+This guide describes the basic steps to create a graphics-enabled application using the
 [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) connected to a  [WQVGA](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) display. You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
 The demonstration will render the following image on the display:
@@ -442,3 +439,5 @@ In this application, you used MPLAB® Harmony Configurator (MHC) to configure SA
 # Summary
 
 This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAME70 Development Board with MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
+
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
