@@ -1,8 +1,6 @@
-# Application Development Process
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Application Development Process
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process.
+A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/iterative.png)
 
@@ -99,3 +97,4 @@ MPLAB Harmony Tutorial
 
 If you are new to MPLAB Harmony Graphics Suite, and want to start developing applications now, you can start by going through the [Creating a New Graphics Application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
 
+[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
