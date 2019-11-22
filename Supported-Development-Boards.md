@@ -1,4 +1,4 @@
-# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) MPLAB® Harmony Graphics Suite Supported Development Boards
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Supported Development Boards
 
 A pairing of applications and development boards are provided with MPLAB® Harmony Graphics Suite to offer pre-built device support examples. Customers can use these examples as working reference designs.
 
