@@ -45,6 +45,14 @@ https://www.microchip.com/forums/m1098138.aspx
 </p>
 </details>
 
+<details><summary>Why is there no graphic display on MEM-II board using PIC32MZ DA</summary>
+<p>
+It is possible the display black light is not enabled (whether the driver setting or the actual pin is not hooked up).  If that is the case, the frame buffer data may be getting to the display and just not easily visible because the backlight is off.
+
+See: [QuickStart on Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-Multimedia-Expansion-Board-II-with-PIC32MZ-DA-WQVGA) for hardware configuration and pin settings.
+
+</p>
+</details>
 
 ## Next Steps
 
