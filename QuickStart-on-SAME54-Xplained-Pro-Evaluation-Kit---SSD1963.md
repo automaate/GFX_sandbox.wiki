@@ -231,7 +231,7 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **SERCOM0(sercom0)**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/samee54_sercom.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_sercom.png)
 
 On completion, your **Project Graph** window should look similar to the following image:
 
