@@ -5,10 +5,10 @@ A collection of quickstart from Scratch tutorials are provided with MPLAB Harmon
 <!---
 * [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
 -->
-* [QuickStart on SAM E70 Xplained Ultra Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-SAME70-Xplained-Ultra-Evaluation-Kit)
-* [QuickStart on SAM E54 Xplained Pro Evaluation Kit-SSD1963](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-SAME54-Xplained-Pro-Evaluation-Kit---SSD1963)
-* [QuickStart on Curiosity 2.0 PIC32MZEF Development Board](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Curiosity-2.0-PIC32MZEF-Development-Board)
-* [QuickStart on Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-Multimedia-Expansion-Board-II-with-PIC32MZ-DA-WQVGA)
+* [QuickStart from Scratch on SAM E70 Xplained Ultra Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-SAME70-Xplained-Ultra-Evaluation-Kit)
+* [QuickStart from Scratch on SAM E54 Xplained Pro Evaluation Kit-SSD1963](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-SAME54-Xplained-Pro-Evaluation-Kit---SSD1963)
+* [QuickStart from Scratch on Curiosity 2.0 PIC32MZEF Development Board](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Curiosity-2.0-PIC32MZEF-Development-Board)
+* [QuickStart from Scratch on Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-Multimedia-Expansion-Board-II-with-PIC32MZ-DA-WQVGA)
 
 
 ### Next Steps
