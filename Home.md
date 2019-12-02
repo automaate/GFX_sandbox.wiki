@@ -14,9 +14,4 @@ To get started quickly, we recommend learning our [Quickstart Pre-built](https:/
 
 See a list of [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards).
 
-The quickstart pre-built applications are working references to help users get started with graphics for each of our [development boards](https://microchipdeveloper.com/harmony3:mhc-overview#install).
-To build your own application from scratch, we recommend [Quickstart from scratch](https://microchipdeveloper.com/harmony3:mhc-overview#install). The quickstart your own application help users get started with graphics from the ground-up using one of our [development boards](https://microchipdeveloper.com/harmony3:mhc-overview#install) as a reference.
-To quickly establish an appropriate board support configuration, we recommend [Quickstart BSP](https://microchipdeveloper.com/harmony3:mhc-overview#install). 
-
-
 [Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
