@@ -9,7 +9,15 @@ MPLAB Harmony Graphics Suite is available for free. Read the MPLAB Harmony v3 In
 ## Download
 [Download](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB Harmony v3 Framework. For information on what is included in a MPLAB Harmony Graphics Suite [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read MPLAB Harmony Graphics Suite [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
-## Quickstart
+## Getting started
+To get started quickly, we recommend [Quickstart Pre-built](https://microchipdeveloper.com/harmony3:mhc-overview#install).  To build your own application from scratch, we recommend [Quickstart from scratch](https://microchipdeveloper.com/harmony3:mhc-overview#install). To quickly establish an appropriate board support configuration, we recommend [Quickstart BSP](https://microchipdeveloper.com/harmony3:mhc-overview#install).
+
+See a list of [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards).
+
+The quickstart pre-built applications are working references to help users get started with graphics for each of our [development boards](https://microchipdeveloper.com/harmony3:mhc-overview#install).
+To build your own application from scratch, we recommend [Quickstart from scratch](https://microchipdeveloper.com/harmony3:mhc-overview#install). The quickstart your own application help users get started with graphics from the ground-up using one of our [development boards](https://microchipdeveloper.com/harmony3:mhc-overview#install) as a reference.
+To quickly establish an appropriate board support configuration, we recommend [Quickstart BSP](https://microchipdeveloper.com/harmony3:mhc-overview#install). 
+
 Flash a pre-built [quickstart](https://microchip-mplab-harmony.github.io/gfx/00548.html) or a pre-built [signature](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) example. See a list of [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards).
 
 [Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
