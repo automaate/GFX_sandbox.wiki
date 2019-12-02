@@ -18,6 +18,5 @@ The quickstart pre-built applications are working references to help users get s
 To build your own application from scratch, we recommend [Quickstart from scratch](https://microchipdeveloper.com/harmony3:mhc-overview#install). The quickstart your own application help users get started with graphics from the ground-up using one of our [development boards](https://microchipdeveloper.com/harmony3:mhc-overview#install) as a reference.
 To quickly establish an appropriate board support configuration, we recommend [Quickstart BSP](https://microchipdeveloper.com/harmony3:mhc-overview#install). 
 
-Flash a pre-built [quickstart](https://microchip-mplab-harmony.github.io/gfx/00548.html) or a pre-built [signature](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) example. See a list of [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards).
 
 [Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
