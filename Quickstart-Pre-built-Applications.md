@@ -26,15 +26,37 @@ Before you begin you must install the following tools:
 
 ## Step 3: Launch MPLAB Harmony Configurator (MHC).
 1. After the project opens, start the MPLAB Harmony Configurator. In the MPLAB X IDE, select **_`Tools->Embedded->MPLAB Harmony Configurator`_**.
-2. Select the path to the folder containing the MPLAB Harmony framework and click Launch.
+2. Select the path to the folder containing the MPLAB Harmony framework and click **Launch**.
 3. The Configuration Database Setup window opens. Select **[] gfx**, then click Launch.
 4. After MHC is loaded, observe the **Project Graph**
 
 ## Step 4. Generate Source Code
+1. When done, before generating code, click the **Save** icon as shown below.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_step1.png)
+
+2. Save the configuration in its default location when prompted.
+
+3. Click on the **Code Generate** button as shown below to start generating code.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step1.png)
+
+4. Click on the **Generate** button in the **Generate Project** window, keeping the default settings as shown below.
+If prompted for saving the configuration, click **Save**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step2.png)
+
+MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
 
 ## Step 5. Program Device
 
+1. Clean and build your application by clicking on the **Clean and Build** button as shown below.
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clean_and_build_icon.png)
+
+2. Program your application to the device, by clicking on the **Make and Program** button as shown below.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/make_and_program.png)
 
 
 
