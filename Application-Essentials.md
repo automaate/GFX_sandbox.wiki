@@ -245,4 +245,7 @@ If you are familiar with MPLAB Harmony Graphics Suite
    *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
    *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
+
+***
+
+Is this page helpful? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
