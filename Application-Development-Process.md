@@ -86,17 +86,17 @@ Visual inspection of LED lights, backlight, pixel rendering is performed at this
 [Evaluation and Peformance](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
 -->
 
-## Next Steps
+### Next Steps
 
-If you are new to MPLAB Harmony, you should probably start with a MPLAB Harmony tutorial.
+* Learn about our graphics [quickstart guides](https://github.com/automaate/GFX_sandbox/wiki/Application-QuickStart)
 
-MPLAB Harmony Tutorial
-* [Getting Started with MPLAB Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
-* [MPLAB Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
-* [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
+***
 
-If you are new to MPLAB Harmony Graphics Suite, and want to start developing applications now, you can start by going through the [Creating a New Graphics Application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
 
 ***
 
