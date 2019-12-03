@@ -15,8 +15,7 @@ To get started quickly, we recommend learning about our [quickstart pre-built](h
 <!---To check out how a simple quickstart application is built, we recommend learning [quickstart from scratch](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-from-Scratch-Applications). To quickly establish an appropriate board support configuration, we recommend [quickstart board support](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application).
 -->
 
-
-### Next Steps
+***
 
 If you are new to MPLAB Harmony, you should probably start with these tutorials.
 
