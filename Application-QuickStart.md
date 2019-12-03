@@ -44,4 +44,7 @@ If you are familiar with MPLAB Harmony Graphics Suite
    *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
 
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
+
+***
+
+Is this page helpful? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
