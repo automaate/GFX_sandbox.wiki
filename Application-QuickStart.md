@@ -22,7 +22,7 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 * Reference our [pre-built quickstart applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications) projects
 * Build and decompose our [feature applications](https://github.com/automaate/GFX_sandbox/wiki/Feature-Applications) projects
 * Understand our [board support facilities](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application)
-* Learn how to [build new applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
+* Learn how to [build new applications](https://github.com/automaate/GFX_sandbox/wiki/Build-New-Application)
 
 ***
 
