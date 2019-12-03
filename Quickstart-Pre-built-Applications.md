@@ -70,3 +70,6 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 
 
+***
+
+Is this page helpful? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
