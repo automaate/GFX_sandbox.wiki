@@ -20,7 +20,7 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 * [QuickStart on Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-Multimedia-Expansion-Board-II-with-PIC32MZ-DA-WQVGA)
 -->
 * Reference our many [pre-built quickstart applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
-* Build and decompose our [feature applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
+* Build and decompose our [feature applications](https://github.com/automaate/GFX_sandbox/wiki/Feature-Applications)
 * Understand our [board support facilities](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application)
 * Learn how to [build new applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
 
