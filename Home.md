@@ -10,7 +10,7 @@ MPLAB Harmony Graphics Suite is available for free. Read the MPLAB Harmony v3 In
 [Download](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB Harmony v3 Framework. For information on what is included in a MPLAB Harmony Graphics Suite [release version](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/readme.md), please read MPLAB Harmony Graphics Suite [release notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md).
 
 ## Getting started
-To get started quickly, we recommend learning our [quickstart pre-built](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications) applications.  
+To get started quickly, we recommend learning about our [quickstart pre-built](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications) applications.  
 
 <!---To check out how a simple quickstart application is built, we recommend learning [quickstart from scratch](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-from-Scratch-Applications). To quickly establish an appropriate board support configuration, we recommend [quickstart board support](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application).
 -->
