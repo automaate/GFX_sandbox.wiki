@@ -1,6 +1,6 @@
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) **MPLAB® Harmony Graphics Suite**
 
-[MPLAB® Harmony Graphics Suite](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics-Suite) is a free fast to market graphics software development environment for [MPLAB Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of devices.
+[MPLAB® Harmony Graphics Suite](https://github.com/automaate/GFX_sandbox/wiki/MPLAB-Harmony-Graphics-Suite) is a free fast to market graphics software development environment for [MPLAB Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of devices and our [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards).
 
 ## License
 
@@ -15,6 +15,7 @@ To get started quickly, we recommend learning about our [quickstart pre-built](h
 <!---To check out how a simple quickstart application is built, we recommend learning [quickstart from scratch](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-from-Scratch-Applications). To quickly establish an appropriate board support configuration, we recommend [quickstart board support](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application).
 -->
 
-See a list of [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards).
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
+***
+
+Is this page helpful? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
