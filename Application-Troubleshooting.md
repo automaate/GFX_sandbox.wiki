@@ -77,4 +77,7 @@ If you are new to MPLAB Harmony, you should probably start with a MPLAB Harmony 
 If you are new to MPLAB Harmony Graphics Suite, and want to start developing applications now, you can start by going through the [Creating a New Graphics Application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
 
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
+
+***
+
+Is this page helpful? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
