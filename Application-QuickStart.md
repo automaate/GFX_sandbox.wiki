@@ -10,7 +10,7 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 * Detailed Pin Configuration
 * Recommended Peripheral and external device communication
 
-# QuickStart Tutorials
+# QuickStart Guides
 
 <!---
 * [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
@@ -19,10 +19,10 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 * [QuickStart on Curiosity 2.0 PIC32MZEF Development Board](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Curiosity-2.0-PIC32MZEF-Development-Board)
 * [QuickStart on Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-Multimedia-Expansion-Board-II-with-PIC32MZ-DA-WQVGA)
 -->
-* [Learn about our pre-built applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
-* [Learn about our feature applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
-* [Learn about our board support facilities](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application)
-* [Learn about building new applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
+* Reference our many [pre-built quickstart applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
+* Build and decompose our [feature applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
+* Understand our [board support facilities](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application)
+* Learn how to [build new applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications)
 
 
 ### Next Steps
