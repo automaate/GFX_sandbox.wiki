@@ -2,20 +2,21 @@
 
 A MPLAB Harmony Graphics Suite application includes a set of software, configuration, and pin settings that are specific to the silicon and peripherals used on the board. These items are provided by MPLAB Harmony Configurator interface in the form of components and setting menus.
 
-## What does this guide do?
-For MPLAB Harmony Graphics Suite we use MHC's **Board Support Package** components and **Graphics Templates** components to establish the necessary hardware-specifc macros, middleware, drivers, libraries and pin configuration sufficient enough to display pixels on the display. These components automatically configures the project specific for Microchip[supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards).
+## What is board support?
 
-## What does this guide do?
+For MPLAB Harmony Graphics Suite we use MHC's **Board Support Package** components and Graphics **Templates** components to establish the necessary hardware-specifc macros, middleware, drivers, libraries and pin configuration sufficient enough to display pixels on the display. These components will automatically configure the project specific to a Microchip[supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards).
 
-This guide will walk you through a automatic and manual board support activity. In the end, you will know how to establish the your project to display pixels on your hardware.
+## What if I am using my custom board?
+
+This guide will walk you through a automatic and manual board support activity. In the end, you will know how to configure a project to display pixels on your hardware. You are welcome to use any of your development boards and applications as reference.
  
 ## When is a board support needed?
 
-User will need to create a new board support after creating a new or modifying an existing hardware design.
+User will need to create a new board support after creating a new or modifying an existing hardware design. Whether you're creating or modifying you will need to use MHC to establish the support and generate the appropriate code.
 
-Whether you're creating or modifying you will need to use MHC to establish the support and generate the appropriate code.
+## Requirements
 
-Before you begin you must install the following tools:
+Before you begin you must have the following tools:
 
 * [MPLAB X IDE](https://microchipdeveloper.com/mplabx:installation)
 * [XC32 C compiler](https://microchipdeveloper.com/xc32:installation)
