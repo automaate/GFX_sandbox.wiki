@@ -1,10 +1,10 @@
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Quickstart Prebuilt Applications
 
-Quickstart prebuilt applications lets you get started with MPLAB Harmony Graphics Suite in about 30 seconds. These applications should give you a ready-made starting point for writing your own graphics apps with MPLAB Harmony Graphics Suite.
+Feature applications lets you get started with MPLAB Harmony Graphics Suite features in about 30 seconds. These applications should give you a ready-made starting point for writing your own UI application with MPLAB Harmony Graphics Suite.
 
-## Signature Examples
+## Feature Examples
 
-The following table below lists [ signature and feature applications](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html).
+The following table below lists [feature applications](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html).
 
 | Applications | [SAM E54 Xplained Pro](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) | [SAM E70 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME70-XPLD) | [SAM A5D2 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/atsama5d2c-xult) |[Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) |SAM 9x60 Evaluation Kit|[Curiosity PIC32MZ EF 2.0](https://www.microchip.com/Developmenttools/ProductDetails/DM320209) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -31,19 +31,19 @@ Before you begin you must install the following tools:
 * [MPLAB® Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview)
 * [Development board](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards)
 
-## Step 1: Get the quickstart app
+## Step 1: Get a feature app
 
-1. Clone the [Harmony v3 GFX](https://github.com/Microchip-MPLAB-Harmony/gfx.git) repository.
+1. Clone the [Harmony v3 GFX](https://github.com/Microchip-MPLAB-Harmony/gfx_apps.git) repository.
 
-> git clone https://github.com/Microchip-MPLAB-Harmony/gfx.git
+> git clone https://github.com/Microchip-MPLAB-Harmony/gfx_apps.git
 
-## Step 2: Import the quickstart app
+## Step 2: Import the feature app
 
 1. Open the MPLAB X IDE and select **File->Open Project**
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/existingproj1.png)
 
-2. Navigate to the **`apps`/`aria_quickstart/firmware`** and select one of the MPLAB X quickstart projects. Then click **Open Project** button.
+2. Navigate to the **`apps`/`aria_<feature?/firmware`** and select one of the MPLAB X feature projects. Then click **Open Project** button.
 3. Under **Projects** Right-click project name, select **Set as Main Project**.
 
 ## Step 3: Launch MPLAB Harmony Configurator (MHC)
