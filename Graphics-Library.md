@@ -1,11 +1,6 @@
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Graphics Library
 
-# Summary
-
-The MPLAB® Harmony Graphics Suite graphics library provides the API for rendering optimized graphics on Microchip 32-bit PIC and SAM devices.
-
-# Description
-
-The MPLAB® Harmony Graphics Suite provides a graphics library API for creation, management, behaviors, and event handling of graphical elements. The library provides what is needed to create embedded GUI with interactive elements, smooth visual effects and low memory footprint. 
+The MPLAB® Harmony Graphics Suite graphics library provides the API for rendering optimized graphics on Microchip 32-bit PIC and SAM devices. It provides facilities for the creation, management, behaviors, and event handling of graphical elements. The library provides what is needed to create embedded GUI with interactive elements, smooth visual effects and with low memory footprint. 
 
 The MPLAB Harmony Graphics Suite contains the following graphics libraries:
 
@@ -24,3 +19,14 @@ _MHC>Tools>Graphics Composer_
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_graphics_library_mhgc.png)
 
+***
+
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
+
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
+
+***
+
+Is this page helpful? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
