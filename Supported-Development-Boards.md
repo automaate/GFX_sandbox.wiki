@@ -22,11 +22,11 @@ The following table below lists [ quickstart applications](https://microchip-mpl
 | [legato_quickstart](https://microchip-mplab-harmony.github.io/gfx/00003.html)            |   |   | x | x |   | x | x | x |
 
 
-## Signature Examples
+## Feature Examples
 Feature applications demonstrate key features, advance capabilities, or offer a signature 'look n feel'.
 
 
-The following table below lists [ signature and feature applications](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html).
+The following table below lists [feature applications](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html).
 
 | Applications | [SAM E54 Xplained Pro](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) | [SAM E70 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME70-XPLD) | [SAM A5D2 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/atsama5d2c-xult) |[Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) |SAM 9x60 Evaluation Kit|[Curiosity PIC32MZ EF 2.0](https://www.microchip.com/Developmenttools/ProductDetails/DM320209) |
 | --- | --- | --- | --- | --- | --- | --- |
