@@ -66,6 +66,28 @@ If these settings are not working your your device, [Send Feedback](https://gith
 </p>
 </details>
 
+<details><summary>Why is my screen freezing and then fading? laWidget_SetScheme</summary>
+<p>
+
+If your screen display freezes or seems to fade away it may be a result of a memory leak during screen transitions.
+
+If trying to initiate screen change and scheme change from application code.  Every time the application requests some changes to the screen be it a screen change or scheme change, the requests get put in a draw queue for the library to process.  The draw queue uses dynamically allocated memory from the heap to perform.
+
+Since the actual drawing of the pixels on screen takes the library some time, if the change events are fired at a high enough frequency, the draw queue backlog grows and eventually all the heap memory can be used up or become too fragmented.  This is probably what is causing the crash.
+
+The reason laWidget_SetScheme causes this and laContext_SetActiveScreen does not is because laWidget_SetScheme asks the library to apply draw change to the widget and all of its child widget, which can be a large queue while SetActiveScheme is a single item.
+
+There are two ways to solve this:
+
+1) Use the best practice of using laContext_IsDrawing in DISPLAY_Tasks to safe guard every SetActiveScreen and SetScheme calls.  This way the application is not overwhelming the graphics library.
+
+2) Increase the heap size to mitigate against crash from over usage and memory fragmentation.
+
+If this is not helpful, [Send Feedback](https://github.com/automaate/GFX_sandbox/issues).
+
+</p>
+</details>
+
 ***
 
 If you are new to MPLAB Harmony, you should probably start with these tutorials:
