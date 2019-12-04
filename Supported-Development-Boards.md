@@ -9,7 +9,7 @@ Customers can use these examples as working reference designs.
 
 ## Quickstart Examples
 
-Quickstart applications demonstrate rendering of a simple UI onto a display. Touch is supported on most quickstart applications. 
+Quickstart applications demonstrate rendering of a simple UI onto a display. Touch is supported on most quickstart applications. With an exception for aria_flash, which is a utility application to support external quickstart assets.
 
 The following table below lists [ quickstart applications](https://microchip-mplab-harmony.github.io/gfx/00548.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx/00548.html).
 
