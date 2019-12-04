@@ -1,16 +1,16 @@
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) **Quickstart Board Support Application**
 
-MPLAB Harmony Graphics Suite board support is an activity that produces application software which runs on a specific hardware platform with a display.  MPLAB Harmony Configurator is the tool that helps to produce the board support software application.
+MPLAB Harmony Graphics Suite board support is an activity that produces application software which runs on a specific hardware platform using a graphics display.  MPLAB Harmony Configurator is the tool that helps to produce the board support software application.
 
 ## What is board support?
 
 For applications running on Microchip [supported graphics development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards) we use: **Board Support Packages (BSPs)** and **Templates**  components to establish the necessary hardware-specifc macros, middleware, drivers, libraries and pin configuration sufficient enough to display pixels on the display. These components are designed to automatically configure the project specific to the schematic for each of the supported graphics development boards.
 
-The schematic we used for the SAM E70 Xplained Ultra Evaluation kit is found in the [ SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf)
+The schematic we used when creating applications for for the SAM E70 Xplained Ultra Evaluation kit is found in the [ SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf)
 
 ## When is a board support needed?
 
-Users will need to create a new board support after creating a new or modifying an existing hardware design. Our developers create board support components for any new graphics development kit or display. Whether you're creating or modifying you will need to use MHC along with a schematic to establish the support and generate the appropriate code.
+Users will need a board support after creating a new or modifying an existing hardware design. Our developers create board support components for any new graphics development kit or display. Whether you're creating or modifying you will need to use MHC along with a schematic to establish the support and generate the appropriate code.
 
 ## What if I am using my custom board?
 
@@ -27,6 +27,9 @@ Before you begin you must have the following tools:
 * [MPLAB® Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview)
 * [Development board](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards)
 
+<details><summary>Step 1: Create a new MPLAB Harmony v3 project
+</summary>
+<p>
 ## Step 1: Create a new MPLAB Harmony v3 project
 
 1. Select **File > New Project** from the main IDE menu.
@@ -100,6 +103,12 @@ A new tab, **Clock Diagram**, is opened in the project’s main window.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_clock_configuration_setup.png)
 
+</p>
+</details>
+
+<details><summary>Step 2: Create using MHC Board Support Packages (BSPs) and Graphics Templates</summary>
+<p>
+
 ## Step 3. Generic Board Support
 
 ### Automatic PIN configuration
@@ -116,22 +125,6 @@ A Board Support Package Component automatically adds to the Pin Settings table:
 
 1. Under the bottom left Available Components tab, expand **Board Support Packages**.
 Double click or drag and drop **SAM E70 Xplained Ultra BSP** to add the board support component the SAM E70 development kit to the project graph.
-
-### Manual PIN configuration
-
-1. Configure SWITCH Button.  
-
-In MPLAB® Harmony Configurator (MHC), select the Pin Settings tab and then scroll down to 64 in the Pin Number column and configure the PORT pin PA11 as a Parallel Input/Output (PIO) interrupt pin for switch functionality as shown below. The internal pull-up is enabled to avoid false edge detection as there is no external pull-up on the SAM E70 Xplained Ultra Evaluation Kit.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/switch_pin_configuration.png)
-
-2. Configure LED PIN
-
-Select the MHC Pin Settings tab and then scroll down to 73 in the Pin Number column. Configure the PORT pin PA5 as an output pin for LED functionality as shown below.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/led_pin_configuration.png)
-
-> **_NOTE:_** The LED on the SAM E70 Xplained Pro board is active low. Configure the LED in default OFF state by configuring the latch value to logic "High".
 
 ## Step 4: Graphics Templates Board Support 
 
@@ -154,7 +147,143 @@ Under the bottom left tab, **Available Components**, expand **Graphics**. Double
 |PC19| GFX_DISP_INTF_PIN_VSYNC| GPIO| Out| High|     From the schematic pin PC13 is mapped to display data enable. |
 |PD28| GFX_DISP_INTF_PIN_VSYNC| GPIO| In| n/a|     From the schematic pin PD28 is mapped to touch controller interrupt |
 
-### Manual Component and Pin configuration
+
+</p>
+</details>
+
+<details><summary>Step 3: Generate Code</summary>
+<p>
+
+## Step 3: Generate Code
+
+1. When pin configuration is done, before generating code, click Save MHC State as shown below.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_step1.png)
+
+2. Save the configuration in its default location when prompted.
+
+3. Click on the Code Generate button as shown below to start generating code.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step1.png)
+
+4. Click on the Generate button in the Generate Project window, keeping the default settings.
+If prompted for saving the configuration, click Save.
+
+5. As the code is generated, the MPLAB® Harmony Configurator (MHC) displays the progress as shown below.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step3.png)
+
+6.  Examine the generated code .
+
+The MHC will include all the MPLAB® Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
+
+7. Navigate to the Projects tab to view the project tree structure.
+
+8. Build the code by clicking on the Clean and Build icon ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/build_icon.png) and verify that the project builds successfully. At this point, you are ready to start implementing your application code.
+
+</p>
+</details>
+
+
+<details><summary>Step 1: Create a new MPLAB Harmony v3 project
+</summary>
+<p>
+## Step 1: Create a new MPLAB Harmony v3 project
+
+1. Select **File > New Project** from the main IDE menu.
+
+2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_creation_setup.png)
+
+> **_NOTE:_** If **32-Bit MPLAB Harmony 3 Project** selection is not displayed, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
+
+3. In the **Framework Path** edit box, browse to the folder you downloaded the framework to. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
+
+> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_path_setup.png)
+
+4. In the **Project Settings** window, apply the following settings:
+
+    * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
+    * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**same70**” to create a **same70.X** folder.
+    * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB X IDE.
+    * Click **Next** to proceed to Configuration Settings.
+
+> **_NOTE:_** **Folder** must be a valid directory name for your operating system. The **Path** box is read-only. It will update as you make changes to the other entries.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/sam70_newprj3.png)
+
+5. Follow the steps below to set the project’s Configuration Settings.
+
+    * **Name**: Enter the configuration name as “same70”.
+    * **Target Device**: Select “**ATSAME70Q21B**” as the target device.
+    * Click **Finish** to launch the MHC.
+
+> **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/sam70_newprj4.png)
+
+> **_NOTE:_** The **New Project Wizard** opens a Configuration Database Setup window to allow you to review the packages that will be used by the current project.
+
+6. While the MHC tool launches, it will ask for the packages to be loaded. In the **Load** checkboxes list, select the **gfx**, **core**, and **bsp** packages and unselect all other packages.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_launch_step.png)
+
+Click **Launch** to launch the MHC Configurator tool with the selected packages.
+
+* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
+
+7. The MHC plugin’s main window for the project will be displayed. This is the initial project graph.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_initial_project_view.png)
+
+8. Before proceeding, set up the compiler toolchain. Click on the **Projects** tab on the top left pane. Right click on the project name **my_board** and go to **Properties**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_view.png)
+
+Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Click on **Apply** and then click on **OK**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_xc32_setup.png)
+
+## Step 2: Verify Clock Settings
+
+1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_open.png)
+
+A new tab, **Clock Diagram**, is opened in the project’s main window.
+
+2. Click on the **Clock Diagram** tab, scroll to the right and verify that the **Processor Clock (HCLK)** and **Master Clock (MCK)** is set to 300 MHz and 150 MHz, respectively.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_clock_configuration_setup.png)
+
+</p>
+</details>
+
+
+
+<details><summary>Step 2: Create without MHC Board Support Packages (BSPs) and Graphics Templates</summary>
+<p>
+
+
+1. Configure SWITCH Button.  
+
+In MPLAB® Harmony Configurator (MHC), select the Pin Settings tab and then scroll down to 64 in the Pin Number column and configure the PORT pin PA11 as a Parallel Input/Output (PIO) interrupt pin for switch functionality as shown below. The internal pull-up is enabled to avoid false edge detection as there is no external pull-up on the SAM E70 Xplained Ultra Evaluation Kit.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/switch_pin_configuration.png)
+
+2. Configure LED PIN
+
+Select the MHC Pin Settings tab and then scroll down to 73 in the Pin Number column. Configure the PORT pin PA5 as an output pin for LED functionality as shown below.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/led_pin_configuration.png)
+
+> **_NOTE:_** The LED on the SAM E70 Xplained Pro board is active low. Configure the LED in default OFF state by configuring the latch value to logic "High".
+
 
 ## Configure Software
 
@@ -278,8 +407,13 @@ The pin mapping table below is made available for convenience.
 
 3. Use the table above to establish your Pin Settings.
 
+</p>
+</details>
 
-## Step 5: Generate Code
+<details><summary>Step 3: Generate Code</summary>
+<p>
+
+## Step 3: Generate Code
 
 1. When pin configuration is done, before generating code, click Save MHC State as shown below.
 
@@ -305,6 +439,11 @@ The MHC will include all the MPLAB® Harmony library files and generate the code
 7. Navigate to the Projects tab to view the project tree structure.
 
 8. Build the code by clicking on the Clean and Build icon ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/build_icon.png) and verify that the project builds successfully. At this point, you are ready to start implementing your application code.
+
+</p>
+</details>
+
+
 
 ***
 ## Next Steps
