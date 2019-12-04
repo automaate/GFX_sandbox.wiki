@@ -19,10 +19,10 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 * [QuickStart on Curiosity 2.0 PIC32MZEF Development Board](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Curiosity-2.0-PIC32MZEF-Development-Board)
 * [QuickStart on Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-Multimedia-Expansion-Board-II-with-PIC32MZ-DA-WQVGA)
 -->
-* Reference our [pre-built quickstart applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications) projects
-* Build and decompose our [feature applications](https://github.com/automaate/GFX_sandbox/wiki/Feature-Applications) projects
-* Understand our [board support facilities](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application)
-* Learn how to [build new applications](https://github.com/automaate/GFX_sandbox/wiki/Build-New-Application)
+* Get started quickly running [pre-built quickstart applications](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Pre-built-Applications) projects
+* Check out features and signature UIs with [feature applications](https://github.com/automaate/GFX_sandbox/wiki/Feature-Applications) projects
+* Create your own [board support application](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application)
+* Learn how to [build new applications](https://github.com/automaate/GFX_sandbox/wiki/Build-New-Application) quickly
 
 ***
 
