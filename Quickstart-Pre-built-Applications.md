@@ -31,8 +31,8 @@ Before you begin you must install the following tools:
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/existingproj1.png)
 
-2. Navigate to the **`apps`/`aria_quickstart/firmware`** and select one of the MPLAB X quickstart projects. Then click **Open Project** button.
-3. Under **Projects** Right-click project name, select **Set as Main Project**.
+2. Navigate to the **`apps`/`aria_quickstart/firmware`** and select one of the [MPLAB X quickstart projects](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps/aria_quickstart/firmware). Then click **Open Project** button.
+3. Under **Projects**, right-click project name, select **Set as Main Project**.
 
 ## Step 3: Launch MPLAB Harmony Configurator (MHC)
 1. After the project opens, start the MPLAB Harmony Configurator. In the MPLAB X IDE, select **_`Tools->Embedded->MPLAB Harmony Configurator`_**.
