@@ -1,10 +1,6 @@
-# Summary
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) MPLAB® Harmony Configurator (MHC)
 
-The MPLAB® Harmony Configurator (MHC) tool is provided to assist in the development of a Harmony application.
-
-# Description
-
-The MPLAB® Harmony Configurator (MHC) makes it much easier to use the Harmony framework. This menu-driven and graphical user interface is an MPLAB® X IDE plug-in module that extends the functionality of the IDE. It takes care of the overhead and overall structure of Harmony based projects, allowing you to focus on generating the code for your specific application.
+The MPLAB® Harmony Configurator (MHC) tool is provided to assist in the development of a Harmony application. It makes it much easier to use the Harmony framework. This menu-driven and graphical user interface is an MPLAB® X IDE plug-in module that extends the functionality of the IDE. It takes care of the overhead and overall structure of Harmony based projects, allowing you to focus on generating the code for your specific application.
 
 ### The Configurator supports:
 * Adding of Components to project.
