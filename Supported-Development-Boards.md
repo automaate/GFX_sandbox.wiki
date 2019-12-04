@@ -1,10 +1,13 @@
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Supported Development Boards
 
-Working applications on productized development boards are a key enabler for customers. MPLAB Harmony Graphics Suite contains two sets of working examples:  quickstart applications and feature applications. Quickstart applications demonstrate rendering of a simple UI onto a display. Touch is supported on most quickstart applications. Feature applications demonstrate key features, advance capabilities, or offer a signature 'look n feel'.
+Working applications on productized development boards are a key enabler for customers. MPLAB Harmony Graphics Suite contains two sets of working examples:  quickstart applications and feature applications. 
+
 
 The tables below are a pairing of applications and development boards are provided with MPLAB® Harmony Graphics Suite to offer pre-built device support examples. Customers can use these examples as working reference designs.
 
 ## Quickstart Examples
+
+Quickstart applications demonstrate rendering of a simple UI onto a display. Touch is supported on most quickstart applications. 
 
 The following table below lists [ quickstart applications](https://microchip-mplab-harmony.github.io/gfx/00548.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx/00548.html).
 
@@ -18,6 +21,8 @@ The following table below lists [ quickstart applications](https://microchip-mpl
 
 
 ## Signature Examples
+Feature applications demonstrate key features, advance capabilities, or offer a signature 'look n feel'.
+
 
 The following table below lists [ signature and feature applications](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html).
 
