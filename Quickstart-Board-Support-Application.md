@@ -1,19 +1,23 @@
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) **Quickstart Board Support Application**
 
-A MPLAB Harmony Graphics Suite application includes a set of software, configuration, and pin settings that are specific to the silicon and peripherals used on the board. These items are provided by MPLAB Harmony Configurator interface in the form of components and setting menus.
+MPLAB Harmony Graphics Suite board support is an activity that produces application software which runs on a specific hardware platform with a display.  MPLAB Harmony Configurator is the tool that helps to produce the board support software application.
 
 ## What is board support?
 
-For MPLAB Harmony Graphics Suite we use MHC's **Board Support Package** components and Graphics **Templates** components to establish the necessary hardware-specifc macros, middleware, drivers, libraries and pin configuration sufficient enough to display pixels on the display. These components will automatically configure the project specific to a Microchip[supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards).
+For applications running on Microchip [supported graphics development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards) we use: **Board Support Packages (BSPs)** and **Templates**  components to establish the necessary hardware-specifc macros, middleware, drivers, libraries and pin configuration sufficient enough to display pixels on the display. These components are designed to automatically configure the project specific to the schematic for each of the supported graphics development boards.
+
+The schematic we used for the SAM E70 Xplained Ultra Evaluation kit is found in the [ SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf)
+
+## When is a board support needed?
+
+Users will need to create a new board support after creating a new or modifying an existing hardware design. Our developers create board support components for any new graphics development kit or display. Whether you're creating or modifying you will need to use MHC along with a schematic to establish the support and generate the appropriate code.
 
 ## What if I am using my custom board?
 
-This guide will walk you through a automatic and manual board support activity. In the end, you will know how to configure a project to display pixels on your hardware. You are welcome to use any of your development boards and applications as reference.
+If you are using a non supported board (your custom board), you will need a schematic. Schematics are the key to designing, building, and troubleshooting your graphics board support application. Understanding how to read and follow schematics is a fundamental foundation when creating your board support.
+
+> **_NOTE:_** Please reference Microchip develop kit board support steps when creating your custom board support
  
-## When is a board support needed?
-
-User will need to create a new board support after creating a new or modifying an existing hardware design. Whether you're creating or modifying you will need to use MHC to establish the support and generate the appropriate code.
-
 ## Requirements
 
 Before you begin you must have the following tools:
