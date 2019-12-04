@@ -46,4 +46,14 @@ The following table below lists [feature applications](https://microchip-mplab-h
 | [legato_monitor](https://microchip-mplab-harmony.github.io/gfx_apps/00014.html)          | x |   |   |   | | |
 | [legato_showcase](https://microchip-mplab-harmony.github.io/gfx_apps/00016.html)         | x |   |   |   | | |
 
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
+***
+
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
+
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
+
+***
+
+Is this page helpful? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
