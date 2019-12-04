@@ -88,22 +88,14 @@ Apps included in a release have no special status other than to run on Microchip
 * [Getting started with Graphics Library](https://github.com/automaate/GFX_sandbox/wiki/Graphics-Library)
 * [Getting started with Display Manager](https://github.com/automaate/GFX_sandbox/wiki/Display-Manager)
 
-### Next Steps
+***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials.
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
-* [Getting Started with MPLAB Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
-* [MPLAB Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
-* [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
 
-If you are new to MPLAB Harmony Graphics Suite, you should probably start with these tutorials.
-* [Getting Started with MPLAB Harmony Graphics Suite](https://github.com/automaate/GFX_sandbox/wiki/Application-Development-Process)
-* [Creating a New Graphics Application in MHC](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
+***
 
-
-If you are familiar with MPLAB Harmony Graphics Suite
-   *   [Creating Graphics Application on your board](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
-   *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
-   *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
-
-[Send Feedback](https://github.com/automaate/GFX_sandbox/issues)
+Is this page helpful? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
