@@ -1,4 +1,4 @@
-# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Build New Application
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Build a New Application
 
 A collection of guides are provided with MPLAB Harmony Graphics Suite to help users create new applications. These guides were created using Microchip [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards). Although these guides run on Microchip boards, customers are expected to reference any board and application for their custom designs.
 
