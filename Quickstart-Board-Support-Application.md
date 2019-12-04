@@ -183,7 +183,7 @@ The MHC will include all the MPLAB® Harmony library files and generate the code
 </p>
 </details>
 
-## Tutorial 2: Manually Create a Board Support Application Using Harmony BSP and Graphics Templates
+## Tutorial 2: Manually Create a Board Support Application
 
 <details><summary>Step 1: Create a new MPLAB Harmony v3 project
 </summary>
