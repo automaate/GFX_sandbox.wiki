@@ -12,7 +12,7 @@ The schematic used to create the BSP and Template for the SAM E70 Xplained Ultra
 
 ## When is a board support needed?
 
-A board support needed after creating a new or modifying an existing hardware design. Our developers create a BSP and graphics template for any new graphics development kit or display. Whether you're creating or modifying a board you will need to use MHC along with a schematic to establish the support and generate the appropriate code.
+A board support is needed after creating a new or modifying an existing hardware design. Our developers create a BSP and graphics template for any new graphics development kit or display. Whether you're creating or modifying a board you will need to use MHC along with a schematic to establish the support and generate the appropriate code.
 
 ## What if I am using my custom board?
 
@@ -29,12 +29,11 @@ Before you begin you must have the following tools:
 * [MPLAB® Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview)
 * [Development board](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards)
 
-## Create a Board Support Application Using Harmony BSP and Graphics Templates
+## Tutorial 1: Automatically Create a Board Support Application Using Harmony BSP and Graphics Templates
 
 <details><summary>Step 1: Create a new MPLAB Harmony v3 project
 </summary>
 <p>
-## Step 1: Create a new MPLAB Harmony v3 project
 
 1. Select **File > New Project** from the main IDE menu.
 
@@ -113,8 +112,6 @@ A new tab, **Clock Diagram**, is opened in the project’s main window.
 <details><summary>Step 2: Create using MHC Board Support Packages (BSPs) and Graphics Templates</summary>
 <p>
 
-## Step 3. Generic Board Support
-
 ### Automatic PIN configuration
 
 A Board Support Package Component automatically adds to the Pin Settings table:
@@ -158,8 +155,6 @@ Under the bottom left tab, **Available Components**, expand **Graphics**. Double
 <details><summary>Step 3: Generate Code</summary>
 <p>
 
-## Step 3: Generate Code
-
 1. When pin configuration is done, before generating code, click Save MHC State as shown below.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_step1.png)
@@ -188,11 +183,11 @@ The MHC will include all the MPLAB® Harmony library files and generate the code
 </p>
 </details>
 
+## Tutorial 2: Manually Create a Board Support Application Using Harmony BSP and Graphics Templates
 
 <details><summary>Step 1: Create a new MPLAB Harmony v3 project
 </summary>
 <p>
-## Step 1: Create a new MPLAB Harmony v3 project
 
 1. Select **File > New Project** from the main IDE menu.
 
@@ -268,11 +263,9 @@ A new tab, **Clock Diagram**, is opened in the project’s main window.
 </p>
 </details>
 
-## Manually create a Board Support Application Using Harmony BSP and Graphics Templates
 
 <details><summary>Step 2: Create without MHC Board Support Packages (BSPs) and Graphics Templates</summary>
 <p>
-
 
 1. Configure SWITCH Button.  
 
@@ -416,8 +409,6 @@ The pin mapping table below is made available for convenience.
 
 <details><summary>Step 3: Generate Code</summary>
 <p>
-
-## Step 3: Generate Code
 
 1. When pin configuration is done, before generating code, click Save MHC State as shown below.
 
