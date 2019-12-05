@@ -2,8 +2,7 @@
 
 Working applications on productized development boards are a key enabler for customers. MPLAB Harmony Graphics Suite contains two sets of working examples:  **quickstart applications** and **feature applications**. 
 
-
-The tables below are a pairing of applications and development boards are provided with MPLAB® Harmony Graphics Suite to offer pre-built device support examples. 
+The tables below are a pairing of working applications and development boards. Customers are encourage to reference these for their designs.
 
 Customers can use these examples as working reference designs.
 
