@@ -1,34 +1,21 @@
-# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Build a New Application
-
-A collection of guides are provided with MPLAB Harmony Graphics Suite to help users create new applications. These guides were created using Microchip [supported development boards](https://github.com/automaate/GFX_sandbox/wiki/Supported-Development-Boards). Although these guides run on Microchip boards, customers are free to reference any board and application for their custom designs.
-
-Note: Complete applications are part of each MPLAB Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
-
-### We Demonstrate
-* Preferred Harmony Practices
-* Example Board Support Package (BSP)
-* Detailed Pin Configuration
-* Recommended Peripheral and external device communication
-
-# Build New Application Guides
-
-<!---
-* [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
--->
-* [QuickStart on SAM E70 Xplained Ultra Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-SAME70-Xplained-Ultra-Evaluation-Kit)
-* [QuickStart on SAM E54 Xplained Pro Evaluation Kit-SSD1963](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-SAME54-Xplained-Pro-Evaluation-Kit---SSD1963)
-* [QuickStart on Curiosity 2.0 PIC32MZEF Development Board](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Curiosity-2.0-PIC32MZEF-Development-Board)
-* [QuickStart on Multimedia Expansion Board II with PIC32MZ DA](https://github.com/automaate/GFX_sandbox/wiki/QuickStart-on-Multimedia-Expansion-Board-II-with-PIC32MZ-DA-WQVGA)
+| Applications | [SAM E54 Curiosity Ultra](https://www.microchip.com/Developmenttools/ProductDetails/DM320210) | [SAM E70 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME70-XPLD) | [SAM A5D2 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/atsama5d2c-xult) |[Multimedia Expansion Board II EF](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) | [Multimedia Expansion Board II DA](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) |[SAM9X60-EK Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/DT100126)|[Curiosity PIC32MZ EF 2.0](https://www.microchip.com/Developmenttools/ProductDetails/DM320209) |
+| --- | --- | --- | --- | --- | --- | --- | -- |
+| aria_adventure          |   |   |   |   | x | | |
+| aria_benchmark          | x | x | x |   | x | x | |
+| aria_dashboard          |   |   | x |   | x | x | |
+| aria_image_viewer       |   |   |   |   | x |   | |
+| aria_infotainment       |   |   |   |   | x | | |
+| aria_mxt_configure      |   |   |   |   | x | | |
+| aria_oven_controller    |   | x |   |   | x | | |
+| aria_radial_menu        |   |   |   |   | x | | |
+| aria_showcase           |   | x |   |   | x | | |
+| aria_showcase_reloaded  |   | x |   |   | x | | |
+| aria_thermostat         |   |   |   |   | x | |x |
+| aria_weather_forecast   |   | x |   |   | x | | |
+| legato_adventure        | x | x |   |   | x | | |
+| legato_benchmark        | x | x |   |   |   | | |
+| legato_monitor          | x |   |   |   |   | | |
+| legato_showcase         | x |   |   |   |   | | |
+| legato_cooker           | x |   |   |   |   | | |
 
 
-***
-
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
-
-* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
-* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
-* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
-
-***
-
-Is this page helpful? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
