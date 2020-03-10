@@ -1,8 +1,8 @@
-# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Application Essentials
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Driver Essentials
 
-MPLAB Harmony Graphics Suite is a embedded graphics library development tool for Microchip devices. It contains programmable elements found in most embedded graphics libraries.
+MPLAB Harmony Graphics Suite is the Harmony graphics driver development tool for Microchip devices. It contains programmable elements found in most embedded graphics drivers.
 
-If you are new to designing or developing embedded graphics, this guide provides definitions of basic concepts found in most discussions.
+If you are new to designing or developing Harmony graphics drivers, this guide provides definitions of basic concepts found in most discussions.
 
 <details><summary>Essentials</summary>
 <p>
