@@ -13,7 +13,7 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 * Recommended Peripheral and external device communication
 
 # QuickStart Drivers Guides
-* [Generate a Display Driver for SSD1963 Controller](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Third-Party-Display-Module)
+* Quickstart [Display Driver for SSD1963 Controller](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Third-Party-Display-Module)
 
 ***
 
