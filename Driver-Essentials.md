@@ -1,21 +1,26 @@
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Driver Essentials
 
-MPLAB Harmony Graphics Suite contains driver support for external 3rd-party graphics controllers as well as PIC32 and SAM on-chip peripheral graphics controllers. This article discusses the graphics display controller.
+MPLAB Harmony Graphics Suite contains driver support for PIC32 and SAM peripheral on-chip hardware graphics controllers, direct-drive software graphics controllers and 3rd-party off-chip hardware graphics controllers. This article discusses the essentials of the graphics display driver framework and the pre-built graphics drivers used in applications on Microchip [supported development boards](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Supported-Development-Boards).
 
-When rendering to the display module, the default behavior for Legato graphics library is to render its widgets into scratch buffer memory, while the driver is responsible for putting the contents of the scratch buffer onto the screen. The library typically uses the `blitBuffer `API for this operation.
+For other 3rd-Party display controllers, use the MPLAB Harmony Graphics Suite graphics driver generator to create an appropriate Harmony driver. See [Generate my display driver.](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Supported-Development-Boards)
 
-With MPLAB Harmony Graphics Suite graphics driver generator, it\ is able to generate drivers for a variety of LCD graphics controllers using configurable elements.
+## Essentials of the Graphics Display Driver
 
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/driver.png)
 
-The figure above shows the layers of the driver library stack. APIs are provided at the graphics driver interface level
-(the GFX Driver API), the graphics display driver level (the Driver API) and at the display hardware interface
-(the Display Hardware Interface API).   All type definitions, labels, macros, and helper functions can be found in the `gfx_driver.h` file.
-
-The Graphics Driver Interface defines a common abstraction API to the graphics library. Definitions for a display driver and gpu processor controllers are provided as function pointers. The graphics library does not need to reference the driver directly, but only need to reference the common abstraction API. 
+The figure above shows the layers of the driver library stack. APIs are provided at each layer to access functionality which includes the graphics driver interface level(the GFX Driver API), the graphics display driver level (the Driver API) and at the display hardware interface (the Display Hardware Interface API).   All type definitions, labels, macros, and helper functions can be found in the `gfx_driver.h` file.
 
 <details><summary>Essentials</summary>
 <p>
+When using the Legato graphics library, the sole access mechanism to the driver is the gfx_driver function pointer.
+
+The Graphics Driver Interface defines a common abstraction API to the graphics library. Definitions for a display driver and gpu processor controllers are provided as function pointers. The graphics library does not need to reference the driver directly, but only need to reference the common abstraction API. 
+
+
+When rendering to the display module, the default behavior for the graphics driver is to read Legato graphics library is to render its widgets into scratch buffer memory, while the driver is responsible for putting the contents of the scratch buffer onto the screen. The library typically uses the `blitBuffer `API for this operation.
+
+
+
 The display driver API includes the functions supported by a specific display controller or graphics processing unit. It contains the API which connects the common abstraction to the driver implementation. It is not required that all drivers implement all API ofthe graphics driver interface.
 
 The Graphics Driver implements the functions defined by the Graphics Driver Interface. It provides a structure of functions for which it implements in its header. If the controller is not capable of a particular function, then the function is not implemented. The structure of functions uses a well-known reference by the graphics library.
