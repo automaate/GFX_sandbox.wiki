@@ -6,4 +6,4 @@
    *   [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
 * Driver Guides
    *   [Essentials](https://github.com/automaate/GFX_sandbox/wiki/Driver-Essentials)
-   *   [Process](https://github.com/automaate/GFX_sandbox/wiki/Application-Development-Process)
+   *   [QuickStart](https://github.com/automaate/GFX_sandbox/wiki/Driver-Quickstart)
