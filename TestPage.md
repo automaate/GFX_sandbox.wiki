@@ -1,16 +1,16 @@
-# ![Microchip Technology](images/mhgs.png) QuickStart on SAME54 Xplained Pro Evaluation Kit with Curiosity Pro Board
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) QuickStart on SAME54 Xplained Pro Evaluation Kit with Curiosity Pro Board
 
 This guide describes the basic steps to create a graphics-enabled application using the
 [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) connected to a [maxTouch Curiosity Pro](https://www.microchip.com/Developmenttools/ProductDetails/AC320007) display. You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to legato_quickstart.
 
 The demonstration will render the following image on the display:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/wiki/images/deep-dive_running.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_running.png)
 
 <details><summary>Who should use this guide</summary>
 <p>
 
-This guide is intended for developers who are building applications on a custom SAME54 board similar to or the same as the [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) and the [ maxTouch Curiosity Pro (AC320007](https://www.microchip.com/Developmenttools/ProductDetails/AC320007).
+This guide is intended for developers who are building applications on a custom SAME54 board similar to or the same as the [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) and the [ maxTouch Curiosity Pro (AC320007)](https://www.microchip.com/Developmenttools/ProductDetails/AC320007).
 
 </p>
 </details>
@@ -40,15 +40,15 @@ You will build a simple application that displays an image and touch button. It 
 |Documentation|Description|
 |----|----|
 |[SAM E54 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/devicedoc/70005321a.pdf) | User Guide with Schematics|
-|[maXTouch Curiosity Pro Users Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/maXTouch_Curiosity_Pro_Users_Guide_DS70005414B.pdf)||
+|[maXTouch Curiosity Pro Users Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/maXTouch_Curiosity_Pro_Users_Guide_DS70005414B.pdf)|User Guide with Schematics|
 
 ## Hardware 
 
 |Hardware|Description|
 |----|----|
-| [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113)|Development Board |
-| [maxTouch Curiosity Pro (AC320007](https://www.microchip.com/Developmenttools/ProductDetails/AC320007). | maXTouch® Curiosity Pro |
-| Standard USB A to micro-B cable| PC debugging connector. |
+| [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113)| Development Board |
+| [maxTouch Curiosity Pro (AC320007](https://www.microchip.com/Developmenttools/ProductDetails/AC320007) | maXTouch® Curiosity Pro |
+| Standard USB A to micro-B cable| PC debugging connector |
 
 > **_NOTE:_** The SAM E54 Xplained Ultra Evaluation Kit includes an on-board Embedded Debugger (EDBG), which requires no additional hardware to get started. For programming/debugging, the EDBG connects to the host PC through the USB micro-B connector on the SAM E54 Xplained Ultra Evaluation Kit.
 
@@ -88,7 +88,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 
 2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
 
-![Microchip Technology](images/project_creation_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_creation_setup.png)
 
 > **_NOTE:_** If **32-Bit MPLAB Harmony 3 Project** selection is not displayed, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
 
@@ -96,7 +96,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 
 > **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
 
-![Microchip Technology](images/project_path_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_path_setup.png)
 
 4. In the **Project Settings** window, apply the following settings:
 
@@ -107,7 +107,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 
 > **_NOTE:_**  This must be a valid directory name for your operating system. The Path box is read-only. It will update as you make changes to the other entries.
 
-![Microchip Technology](images/sam54_newprj3.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/sam54_newprj3.png)
 
 5. Follow the steps below to set the project’s Configuration Settings.
 
@@ -117,44 +117,44 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 
 > **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
 
-![Microchip Technology](images/sam54_newprj4.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/sam54_newprj4.png)
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
-![Microchip Technology](images/cnga_launching_configurator.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
 
 6. **Configuration Database Setup.**
 * Click **Launch**.
 
-![Microchip Technology](images/same54_config_db_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_config_db_setup.png)
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
-![Microchip Technology](images/cnga_launching_configurator.PNG)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
 
 7. The MHC plugin’s main window for the project will be displayed. This is the initial project graph.
 
-![Microchip Technology](images/same54_initial_project_view.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_initial_project_view.png)
 
 8. Before proceeding, set up the compiler toolchain. Click on the **Projects** tab on the top left pane. Right click on the project name **my_board** and go to **Properties**.
 
-![Microchip Technology](images/project_view.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/project_view.png)
 
 Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Click on **Apply** and then click on **OK**.
 
-![Microchip Technology](images/same54_xc32_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_xc32_setup.png)
 
 ## Verify Clock Settings
 
 1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
 
-![Microchip Technology](images/clock_configuration_open.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_open.png)
 
 A new tab, **Clock Diagram**, is opened in the project’s main window.
 
 2. Click on the **Clock Easy View** tab, scroll to the right and verify that the **Main Clock** is set to 120MHz.
 
-![Microchip Technology](images/same54_clock_configuration_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_clock_configuration_setup.png)
 
 ## Configure Software
 
@@ -163,9 +163,9 @@ A new tab, **Clock Diagram**, is opened in the project’s main window.
 Under the bottom left tab, **Available Components**, expand **Harmony**.
 Double click or drag and drop **Core** to add the **Harmony Core Service** to the project graph. When prompted to activate **FreeRTOS**, click **No**.
 
-![Microchip Technology](images/pic32_mzef_mebii_coreselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_coreselect.png)
 
-![Microchip Technology](images/pic32_mzef_mebii_nortos.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_nortos.png)
 
 2. You will also need the **Time System Service**.  
 
@@ -173,11 +173,11 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 * On the **Harmony Core Service** component, right click the Core Service icon on Harmony Core Service component, select **Available Consumers**, then select **TIME**.
 
-![Microchip Technology](images/pic32_mzef_mebii_timeselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_timeselect.png)
 
 * On the **Time System Service** component, right click the **TMR** icon, select **CORE_TIMER(core_timer)**.
 
-![Microchip Technology](images/same70_time_tc0.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_time_tc0.png)
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Aria**. 
 
@@ -185,43 +185,43 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 4. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
 
-![Microchip Technology](images/same70_aria_gfxcore.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_aria_gfxcore.png)
 
 5. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **SSD1963**.
 
-![Microchip Technology](images/same54_ssd1963select.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ssd1963select.png)
 
 6. On the **SSD1963** component, right click **SMC_CS** diamond icon, select **Satisfiers**, and select **SMC**.
 
-![Microchip Technology](images/same54_parallelportselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_parallelportselect.png)
 
 7. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
 
-![Microchip Technology](images/pic32_mzef_mebii_4301select.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_4301select.png)
 
 8. On the **PDA TM4301B** component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
 
-![Microchip Technology](images/pic32_mzef_mebii_mxtselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_mxtselect.png)
 
 9. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
 
-![Microchip Technology](images/pic32_mzef_mebii_i2cselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_i2cselect.png)
 
 10. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
 
-![Microchip Technology](images/pic32_mzef_mebii_sysinselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_sysinselect.png)
 
 11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **SERCOM0(sercom0)**.
 
-![Microchip Technology](images/same54_sercomselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_sercomselect.png)
 
 On completion, your **Project Graph** window should look similar to the following image:
 
-![Microchip Technology](images/same54_project_graph.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_project_graph.png)
 
 If the display needs to be configured, then you will need to launch **Display Manager**.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
 
-![Microchip Technology](images/deep-dive_launch_displaymanager.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_launch_displaymanager.png)
 
 ## Configure Hardware
 
@@ -257,11 +257,11 @@ The pin mapping table below is made available for convenience.
 
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
 
-![Microchip Technology](images/open_pin_configuration.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/open_pin_configuration.png)
 
 2. Select the MHC Pin Settings tab and sort the entries by Port names as shown below.
 
-![Microchip Technology](images/same54_ports_pins_setup.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ports_pins_setup.png)
 
 3. Use the table above to establish your Pin Settings.
 
@@ -271,61 +271,61 @@ MPLAB Harmony Graphics Suite contains a **pre-build UI design** for verification
 
 Launch the **Graphics Composer** from the MHC/Tools Menu:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Launch%20MHGC.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Launch%20MHGC.png)
 
 * When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
 
-![Microchip Technology](images/quickstart_gc_newproject.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_gc_newproject.png)
 
 ![Important](images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 
 * In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 
 In the New Project Wizard, for the **Color Mode** step, 
 * Select `RGB_565` 
 * Click **NEXT**.
 
-![Microchip Technology](images/cnga_color_mode.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.png)
 
 **Memory Size**
 
 For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
 
-![Microchip Technology](images/cnga_memory_size.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.png)
 
 **Project Type**
 
 For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
 
-![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
 
 The MHGC window will display the following image:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
 
 ## Generate Code
 
 1. When done, before generating code, click **Save MHC State** as shown below.
 
-![Microchip Technology](images/save_mhc_state.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_state.png)
 
 2. Save the configuration in its default location when prompted.
 
 3. Generate the code as shown below.
 
-![Microchip Technology](images/generate_code_step1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step1.png)
 
 4. Click on the Generate button in the Generate Project window, keeping the default settings as shown below. If prompted for saving the configuration, click Save.
 
-![Microchip Technology](images/generate_code_step2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step2.png)
 
 5. As the code is generated, MHC displays the progress as shown below.
 
-![Microchip Technology](images/generate_code_step3.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step3.png)
 
 6. Examine the generated code.
 
@@ -341,18 +341,18 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 3. Clean and build your application by clicking on the **Clean and Build** button as shown below.
 
-![Microchip Technology](images/clean_and_build_icon.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clean_and_build_icon.png)
 
 4. Program your application to the device, by clicking on the **Make and Program** button as shown below.
 
-![Microchip Technology](images/make_and_program.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/make_and_program.png)
 
 The application should build and program successfully. A compilation error could occur if a pin name is undefined. For example: 
-![Microchip Technology](images/deep-dive_undefined_pin.png) 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_undefined_pin.png) 
 
 The demonstration will display the following UI:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Final%20Display.png)
 
 ## Observations
 
