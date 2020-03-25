@@ -158,7 +158,7 @@ A new tab, **Clock Diagram**, is opened in the project’s main window. Click on
 
 3. Verify that **GCLK1** is set to 120MHz.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_clock_configuration_setup1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_clock_configuration_setup2.png)
 
 ## Configure Software
 
@@ -183,17 +183,17 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_time_tc0.png)
 
-* Under the bottom left tab, **Available Components**, expand **Peripherals/TC**. Double click or drag and drop TC4 to add the TC4 peripheral to the project graph.
+* Under the bottom left tab, **Available Components**, expand **Peripherals/TC**. Double click or drag and drop **TC4** to add the **TC4** peripheral to the project graph.
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Legato**. 
 
-3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Legato to add the Legato graphics library to the project graph.
+3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop `Legato` to add the **Legato** graphics library to the project graph.
 
 4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE ILI9488**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ili9488select.png)
 
-5. On the **Confirm Component Auto-Activation** dialog, click YES to activate the **GFX Core LE** component.
+5. On the **Confirm Component Auto-Activation** dialog, click **YES** to activate the **GFX Core LE** component.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_gfx_core_le_activate.png)
 
@@ -205,7 +205,7 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_mxt_curiosity_pro_select.png)
 
-8. On the **maXTouch Curiosity Pro** component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
+8. On the **maXTouch Curiosity Pro** component, right click **Touch Pane**l diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_mxt_controller_select.png)
 
@@ -221,13 +221,13 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_sercom4_select.png)
 
-12. Under the bottom left tab, **Available Components**, expand **Peripherals>CCL**. Double click or drag and drop CCL to add the CCL component to the project graph.
+12. Under the bottom left tab, **Available Components**, expand **Peripherals>CCL**. Double click or drag and drop **CCL** to add the **CCL** component to the project graph.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_cclselect.png)
 
 On completion, your **Project Graph** window should look similar to the following image:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_boosted_project_graph.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_boosted_project_graph.PNG)
 
 ## Configure Components
 
