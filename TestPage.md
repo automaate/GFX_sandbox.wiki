@@ -18,7 +18,7 @@ This guide is intended for developers who are building applications on a custom 
 
 <details><summary>What this guide contains</summary>
 <p>
-You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart. Here are the primary steps to create a graphics application for your SAME54 hardware:
+You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to legato_quickstart. Here are the primary steps to create a graphics application for your SAME54 hardware:
 
 1. Create a new project and configure clock for SAME54 .
     *  Create MPLAB Harmony v3 Project using MPLAB X IDE
@@ -273,7 +273,7 @@ If you are using the SAME54 Xplained Pro Evaluation Kit, please reference the Cu
 
 > **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
 
-> **_NOTE:_** the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
+> **_NOTE:_** the drv_maxtouch and drv_ili94888 drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
 The pin mapping table below is made available for convenience.
 
@@ -297,8 +297,9 @@ On the **Welcome Dialog**, select `Load`
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_load_existing_project.png)
 
-Use the existing design at:
-Navigate to <_harmony_root_>\gfx\apps\legato_quickstart\firmware\src\config\ili9488_rgb565_e54_cult_parallel\ili9488_rgb565_e54_cult_parallel_design.zip
+Use the existing design at the following location:
+
+*  <_harmony_root_>`\gfx\apps\legato_quickstart\firmware\src\config\ili9488_rgb565_e54_cult_parallel\ili9488_rgb565_e54_cult_parallel_design.zip`
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_load_project_file.png)
 
@@ -315,8 +316,6 @@ Navigate to <_harmony_root_>\gfx\apps\legato_quickstart\firmware\src\config\ili9
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step1.png)
 
 4. Click on the Generate button in the Generate Project window, keeping the default settings as shown below. If prompted for saving the configuration, click Save.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step2.png)
 
 5. As the code is generated, MHC displays the progress as shown below.
 
