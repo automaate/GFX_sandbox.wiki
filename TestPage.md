@@ -150,11 +150,15 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clock_configuration_open.png)
 
-A new tab, **Clock Diagram**, is opened in the project’s main window.
+A new tab, **Clock Diagram**, is opened in the project’s main window. Click on the **Clock Easy View** tab
 
-2. Click on the **Clock Easy View** tab, scroll to the right and verify that the **Main Clock** is set to 120MHz.
+2. Verify that the **Main Clock** is set to 120MHz.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_clock_configuration_setup.png)
+
+3. Verify that **GCLK1** is set to 120MHz.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_clock_configuration_setup1.png)
 
 ## Configure Software
 
@@ -167,7 +171,7 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_nortos.png)
 
-2. You will also need the **Time System Service**.  
+2. You will also need the **Time System Service**. Two timers will be used for maXTouch and display interface.
 
 > **_NOTE:_** Harmony components lists Current Consumers and Available Consumers when a right click occurs on the circle icons. 
 
@@ -179,29 +183,31 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_time_tc0.png)
 
-Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Aria**. 
+* Under the bottom left tab, **Available Components**, expand **Peripherals/TC**. Double click or drag and drop TC4 to add the TC4 peripheral to the project graph.
 
-3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Aria to add the Aria graphics library to the project graph.
+Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Legato**. 
 
-4. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
+3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Legato to add the Legato graphics library to the project graph.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_aria_gfxcore.png)
+4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE ILI9488**.
 
-5. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **SSD1963**.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ili9488select.png)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ssd1963select.png)
+5. On the **Confirm Component Auto-Activation** dialog, click YES to activate the **GFX Core LE** component.
 
-6. On the **SSD1963** component, right click **SMC_CS** diamond icon, select **Satisfiers**, and select **SMC**.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_gfx_core_le_activate.png)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_parallelportselect.png)
+6. On the **LE ILI9488** component, right click **Parallel Display Interface**, select **Satisfiers**, and select **LE Parallel (Port Group)**.
 
-7. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_portgroup_select.png)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_4301select.png)
+7. On the **LE ILI9488** component, right click **Graphics Display**, select **Satisfiers**, and select **maXTouch Curiosity Pro**.
 
-8. On the **PDA TM4301B** component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_mxt_curiosity_pro_select.png)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_mxtselect.png)
+8. On the **maXTouch Curiosity Pro** component, right click **Touch Panel** diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_mxt_controller_select.png)
 
 9. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
 
@@ -211,17 +217,17 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/pic32_mzef_mebii_sysinselect.png)
 
-11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **SERCOM0(sercom0)**.
+11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **SERCOM4(sercom4)**.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_sercomselect.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_sercom4_select.png)
+
+12. Under the bottom left tab, **Available Components**, expand **Peripherals>CCL**. Double click or drag and drop CCL to add the CCL component to the project graph.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_cclselect.png)
 
 On completion, your **Project Graph** window should look similar to the following image:
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_project_graph.png)
-
-If the display needs to be configured, then you will need to launch **Display Manager**.  For this tutorial, Display Managing is not required. See Getting started with Display Manager for more information.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/deep-dive_launch_displaymanager.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_boosted_project_graph.png)
 
 ## Configure Hardware
 
