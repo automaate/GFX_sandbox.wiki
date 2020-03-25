@@ -229,9 +229,45 @@ On completion, your **Project Graph** window should look similar to the followin
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_boosted_project_graph.png)
 
-## Configure Hardware
+## Configure Components
 
-In this step, you will need to connect the SAME54 to the external touch controller and display modules.
+### NVMCTRL
+
+Click on **NVMCTRL** component to view the Configuration Options. Use the default options.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_nvmctrl_settings.png)
+
+Click on **EVSYS** component to view the Configuration Options. Ensure **EVSYS MODULE SETTINGS** and **EVSYS User SETTINGS** options are set as follows:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_evsys_settings1.png)
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_evsys_settings2.png)
+
+Click on **System** component to view the Configuration Options. Ensure **DMA(DMAC)** options are set as follows:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_dma_settings.png)
+
+Click on **CCL** component to view the Configuration Options. Ensure **CCL** options are set as follows:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ccl_options.png)
+
+Click on **LE ILI9488** component to view the Configuration Options. Ensure **LE ILI9488** options are set as follows:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ili9488_options.png)
+
+Click on **TC4** component to view the Configuration Options. Ensure **TC4** options are set as follows:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_tc4_options.png)
+
+Click on **LE Parallel** component to view the Configuration Options. Ensure **LE Parallel** options are set as follows:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_leparallel_options.png)
+
+Click on **SERCOM4** component to view the Configuration Options. Ensure **SERCOM4** options are set as follows:
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_sercom4_options.png)
+
+## Configure Pins
 
 If you are using the SAME54 Xplained Pro Evaluation Kit, please reference the Curiosity SAME54 Xplained Pro Evaluation Kit schematic obtained from the [SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf). 
 
@@ -241,77 +277,30 @@ If you are using the SAME54 Xplained Pro Evaluation Kit, please reference the Cu
 
 The pin mapping table below is made available for convenience.
 
-#### Required Pin Settings
-| Ball/Pin Number | Pin ID| Name| Function|Direction|Latch|
-| --- | --- | --- | --- | --- | --- | 
-| 41| PB12| SERCOM4_PAD0| SERCOM4_PAD0| | |
-| 42| PB13| SERCOM4_PAD1| SERCOM4_PAD1|| |
-| 3| PC00| GPIO_PC00| GPIO|Out  |Low  | |
-| 4| PC01| GPIO_PC01| GPIO|Out  |Low  |
-| 7| PC02| GPIO_PC02| GPIO|Out  |Low  |
-| 8| PC03| GPIO_PC03| GPIO|Out  |Low  |
-| 27| PC04| GPIO_PC04| GPIO|Out  |Low  |
-| 28| PC05| GPIO_PC05| GPIO| Out |Low |
-| 29| PC06| GPIO_PC06| GPIO|Out |Low|
-| 30| PC07| GPIO_PC07| GPIO|Out | Low|
-| 11| PB04| GFX_DISP_INTF_PIN_CS| GPIO|Out | High|
-| 19| PB08| GFX_DISP_INTF_PIN_RD| GPIO|Out | High|
-| 20| PB09| GFX_DISP_INTF_PIN_WR| GPIO|Out | High|
-| 83| PB17| GFX_DISP_INTF_PIN_RSDC| GPIO|Out | High|
-| 72| PC18| GFX_DISP_INTF_PIN_RESET| GPIO|Out | High|
-| 70| PC16| BSP_MAXTOUCH_CHG| GPIO|High Impedence| |
-
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/open_pin_configuration.png)
 
-2. Select the MHC Pin Settings tab and sort the entries by Port names as shown below.
+2. Use the images below to establish your Pin Settings.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_ports_pins_setup.png)
-
-3. Use the table above to establish your Pin Settings.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_pin_settings1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_pin_settings2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_pin_settings3.png)
 
 ##  Add application UI code to project
 
-MPLAB Harmony Graphics Suite contains a **pre-build UI design** for verification purposes. Use **Graphics Composer** to insert the **Pre-Build UI Design** into your project.
+Launch **Legato Graphics Composer** from the MHC/Tools Menu:
 
-Launch the **Graphics Composer** from the MHC/Tools Menu:
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_launch_le_composer.png)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Launch%20MHGC.png)
+On the **Welcome Dialog**, select `Load`
 
-* When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_load_existing_project.png)
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_gc_newproject.png)
+Use the existing design at:
+Navigate to <_harmony_root_>\gfx\apps\legato_quickstart\firmware\src\config\ili9488_rgb565_e54_cult_parallel\ili9488_rgb565_e54_cult_parallel_design.zip
 
-![Important](images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
-
-* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20Create%20New%20Design.png)
-
-In the New Project Wizard, for the **Color Mode** step, 
-* Select `RGB_565` 
-* Click **NEXT**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_color_mode.png)
-
-**Memory Size**
-
-For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_memory_size.png)
-
-**Project Type**
-
-For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
-
-The MHGC window will display the following image:
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_load_project_file.png)
 
 ## Generate Code
 
@@ -366,13 +355,13 @@ You observed that the application displayed the home screen. You were able to ch
 
 ## Review
 
-You have successfully created an application using MPLAB Harmony v3 on SAME54 with WQVGA. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
+You have successfully created an application using MPLAB Harmony v3 on SAME54 with Curiosity Pro Board. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the Curiosity Pro Board. The application also took user from the display module.
 
-In this application, you used MPLAB® Harmony Configurator (MHC) to configure SAME54 with WQVGA. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
+In this application, you used MPLAB® Harmony Configurator (MHC) to configure SAME54 with Curiosity Pro Board. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
 
 ## Summary
 
-This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAME54 with WQVGA using MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
+This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAME54 with Curiosity Pro Boardusing MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
 
 ***
