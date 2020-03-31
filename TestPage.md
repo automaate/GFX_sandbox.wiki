@@ -182,7 +182,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 > **_NOTE:_** The LE SSD1963 Display Driver component is not required. If it is displayed on the Project Graphic, you must remove it.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/same70_ssd1963_project_view_remove.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_ssd1963_project_view_remove.png)
 
 
 ## Create the SSD1963 Display Driver
@@ -195,40 +195,40 @@ To create a SSD1963 compliant driver set Configuration Options using the LE Exte
 
 > **_NOTE:_** Use default values unless otherwise directed.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_external_controller_options_ssd1963_wvga.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_external_controller_options_ssd1963_wvga.png)
 
 ### Base Driver
 
 Use the following image to set your `Base Driver` options.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_base.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_base.png)
 
 ### Display Settings
 
 Use the following image to set your `Display Settings` options
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_display.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_display.png)
 
 ### Reset Settings
 
 Use the following image to set your `Reset Settings` options
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_reset.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_reset.png)
 
 ### Initialization Settings
 
 Use the following image to set your `Initialization Settings` options
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_init.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_init.png)
 
 ### Init Command Settings
 
 Use the following images to set your `Init Command Settings` options
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_cmd[0-4).png)
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_cmd[5-6).png)
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_cmd[7-9).png)
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_cmd[10-11).png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_cmd[0-4).png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_cmd[5-6).png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_cmd[7-9).png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_cmd[10-11).png)
 
 ### Blit Buffer Function Settings
 
@@ -239,18 +239,18 @@ Use the following images to set your `Blit Buffer Function Settings` options
 ## Step 4. Generate Source Code
 1. When done, before generating code, click the **Save** icon as shown below.
 
-![Microchip Technology](images/save_mhc_step1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_step1.png)
 
 2. Save the configuration in its default location when prompted.
 
 3. Click on the **Code Generate** button as shown below to start generating code.
 
-![Microchip Technology](images/generate_code_step1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step1.png)
 
 4. Click on the **Generate** button in the **Generate Project** window, keeping the default settings as shown below.
 If prompted for saving the configuration, click **Save**.
 
-![Microchip Technology](images/generate_code_step2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step2.png)
 
 MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
 
@@ -258,8 +258,8 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 1. Clean and build your application by clicking on the **Clean and Build** button as shown below.
 
-![Microchip Technology](images/clean_and_build_icon.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clean_and_build_icon.png)
 
 2. Program your application to the device, by clicking on the **Make and Program** button as shown below.
 
-![Microchip Technology](images/make_and_program.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/make_and_program.png)
