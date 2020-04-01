@@ -45,6 +45,7 @@ You will build a simple application and generate a SSD1963 display driver that d
 |----|----|
 |[SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf) | User Guide with Schematics|
 |[SSD1963 datasheet](http://www.solomon-systech.com/en/page/datasheet-request/)| Request a Solomon Systech SSD1963 datasheet|
+|[High-Performance WQVGA Display Module with maXTouch® Information Sheet](http://ww1.microchip.com/downloads/en/DeviceDoc/50002627B.pdf)|Display Information Sheet|
 
 ## Hardware
 
@@ -100,7 +101,7 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 
 SAM E70 Xplained Ultra board configuration is simply a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below:
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/https://github.com/automaate/GFX_sandbox/blob/master/images.png)
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/https://github.com/automaate/GFX_sandbox/blob/master/images/same70_ssd1963_hd.png)
 
 **Configure the 4.3” WQVGA Display**
 * Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
@@ -121,7 +122,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
     * From the File pull-down menu, select **New Project**. This will display the New Project dialog window.
     * Proceed to **Creating New Project Tutorial Steps**
 
-## Creating New Project Tutorial Steps
+## Create a New Project
 
 1. **Choose Project**
 
@@ -135,7 +136,7 @@ In the MPLAB X IDE, select **File > New Project**. Select **Microchip Embedded**
 
 Enter the framework path pf your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation. Select **Convert to Relative Path for Configuration** and click **Next**.
 
-![Important](images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
+![Important](images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button selection is not required.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_manageframework.png)
 
@@ -147,11 +148,11 @@ Choose a location for the MPLAB X IDE project configuration (or just keep the de
 
 4. **Configuration Settings**
 
-Select the name and target device for your project and click **Finish**.
+Select the name and target device `ATSAME70Q21B` for your project and click **Finish**.
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) Select for **Target Device:** drop down, `ATSAME70Q21B`.
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_config_seetings.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_config_settings.png)
 
 When **Finish** is clicked, your new project will open in the IDE and the MPLAB Harmony Configurator will automatically start. Keep the default values in the Configuration Database Setup window and click the **Launch** button.
 
@@ -169,9 +170,9 @@ The final project graph must look like the following.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_ssd1963_project_view_remove.png)
 
-## Creating the SSD1963 Display Driver
+## Create the SSD1963 Display Driver for [High-Performance WQVGA Display Module with maXTouch®](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005-4)
 
-To create a SSD1963 compliant driver set Configuration Options using the LE External Controller component. See image below. You will need to enter values for: 
+To create a SSD1963 compliant driver set controller and display specific **Configuration Options** using the **LE External Controller** component. See image below. You will need to enter values for: 
 * Base Driver
 * Display Settings
 * Initialization Settings
@@ -218,23 +219,23 @@ Use the following images to set your `Init Command Settings` options
 
 Use the following images to set your `Blit Buffer Function Settings` options
 
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_blit.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_blit.png)
 
 ##  Add application UI design to project
 
 1. Launch **Legato Graphics Composer** from the MHC/Tools Menu:
 
-![Microchip Technology](images/same54_launch_le_composer.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_launch_le_composer.png)
 
 2. On the **Welcome Dialog**, select `Load`
 
-![Microchip Technology](images/same54_load_existing_project.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_load_existing_project.png)
 
 Use an existing design at the following location:
 
 *  <_harmony_root_>`\gfx\apps\legato_quickstart\firmware\src\config\ssd1963_rgb565_mxt_e70\ssd1963_rgb565_mxt_e70_design.zip`
 
-![Microchip Technology](images/same54_load_project_file.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same54_load_project_file.png)
 
 ## Generate Source Code
 1. Before generating code, click the **Save** icon as shown below.
