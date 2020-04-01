@@ -89,14 +89,14 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 # Getting Started
 
 To get started with this tutorial, you should:
-1. Install MHC
-2. Configure hardware
-3. Run MPLABX
+*  Install MHC
+*  Configure Hardware
+*  Run MPLABX
 
-## Install MHC
+1. **Install MHC**
 To install MHC, follow the [Harmony V3 MHC installation guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Upon completion, proceed to **Configure Hardware** steps below.
 
-## Configure Hardware
+2. **Configure Hardware**
 
 SAM E70 Xplained Ultra board configuration is simply a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below:
 
@@ -115,7 +115,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board.
 
-## Run MPLABX
+3. **Run MPLABX**
 
 * **Launch the MPLAB X IDE**.
     * From the File pull-down menu, select **New Project**. This will display the New Project dialog window.
@@ -125,60 +125,41 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 1. **Choose Project**
 
-* In Categories: window, Click **Microchip Embedded**
-* In Projects window, Click **32-bit MPLAB Harmony Project**
-* Click **Next**.
+In the MPLAB X IDE, select **File > New Project**. Select **Microchip Embedded** and select **32-bit MPLAB Harmony 3 Project** and click **Next**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_chooseproject.png)
 
 ![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
 2. **Framework Selection**
-* Set **Framework Path:** to your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation.
-* Select **Convert to Relative Path for Configuration**
-* Click **Next**.
+
+Enter the framework path pf your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation. Select **Convert to Relative Path for Configuration** and click **Next**.
 
 ![Important](images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_manageframework.png)
 
 2. **Project Settings**
-* The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
-* Set **Folder:** field to `same70`. This will be the name of the MPLAB X project folder configured for SAM E70.
-* Set **Name:** field to `my_project`. This will be the name of your application displayed in MPLAB X.
-* Click **Next**.
+
+Choose a location for the MPLAB X IDE project configuration (or just keep the default name). Select the folder and name for your project and click **Next**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_name_location.png)
 
 3. **Configuration Settings**
-* Set **Name:** field to `same70`. This will create a same70 folder for configuration settings.
-* Select for **Device Family:** drop down, `ATSAM`.
-* Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family.
-* Select for **Target Device:** drop down, `ATSAME70Q21B`.
-* Click **Finish**.
 
-![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
+Select the name and target device for your project and click **Finish**.
+
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) Select for **Target Device:** drop down, `ATSAME70Q21B`.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_config_seetings.png)
 
-* When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.png)
-
-4. **Configuration Database Setup**
-* Click **Launch**
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_config_db_setup.png)
-
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/cnga_launching_configurator.PNG)
+When **Finish** is clicked, your new project will open in the IDE and the MPLAB Harmony Configurator will automatically start. Keep the default values in the Configuration Database Setup window and click the **Launch** button.
 
 The MHC plugin’s main window for the project will be displayed. This is the initial project graph.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_initial_project_view.png)
 
- The final project graph must look like the following.
+The final project graph must look like the following.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_ssd1963_project_view.png)
 
@@ -186,8 +167,7 @@ The MHC plugin’s main window for the project will be displayed. This is the in
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_ssd1963_project_view_remove.png)
 
-
-5. ## Create the SSD1963 Display Driver
+# Creating the SSD1963 Display Driver
 
 To create a SSD1963 compliant driver set Configuration Options using the LE External Controller component. See image below. You will need to enter values for: 
 * Base Driver
@@ -199,31 +179,31 @@ To create a SSD1963 compliant driver set Configuration Options using the LE Exte
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_external_controller_options_ssd1963_wvga.png)
 
-### Base Driver
+1.  **Base Driver**
 
 Use the following image to set your `Base Driver` options.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_base.png)
 
-### Display Settings
+2. **Display Settings**
 
 Use the following image to set your `Display Settings` options
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_display.png)
 
-### Reset Settings
+3. **Reset Settings**
 
 Use the following image to set your `Reset Settings` options
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_reset.png)
 
-### Initialization Settings
+4. **Initialization Settings**
 
 Use the following image to set your `Initialization Settings` options
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_init.png)
 
-### Init Command Settings
+5. **Init Command Settings**
 
 Use the following images to set your `Init Command Settings` options
 
@@ -232,19 +212,19 @@ Use the following images to set your `Init Command Settings` options
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_cmd[7-9).png)
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/le_eco_ssd1963_wvga_cmd[10-11).png)
 
-### Blit Buffer Function Settings
+6. **Blit Buffer Function Settings**
 
 Use the following images to set your `Blit Buffer Function Settings` options
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/image/le_eco_ssd1963_wvga_blit.png)
 
-##  Add application UI design to project
+#  Add application UI design to project
 
-6. Launch **Legato Graphics Composer** from the MHC/Tools Menu:
+1. Launch **Legato Graphics Composer** from the MHC/Tools Menu:
 
 ![Microchip Technology](images/same54_launch_le_composer.png)
 
-On the **Welcome Dialog**, select `Load`
+2. On the **Welcome Dialog**, select `Load`
 
 ![Microchip Technology](images/same54_load_existing_project.png)
 
@@ -254,8 +234,8 @@ Use an existing design at the following location:
 
 ![Microchip Technology](images/same54_load_project_file.png)
 
-## Step 4. Generate Source Code
-1. When done, before generating code, click the **Save** icon as shown below.
+# Generate Source Code
+1. Before generating code, click the **Save** icon as shown below.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_step1.png)
 
@@ -272,7 +252,7 @@ If prompted for saving the configuration, click **Save**.
 
 MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
 
-## Step 5. Program Device
+# Program Device
 
 1. Clean and build your application by clicking on the **Clean and Build** button as shown below.
 
