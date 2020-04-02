@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Migrate aria_quickstart v2.06 to 3.04 pic32mz_ef_sk_meb2
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Migrate aria_quickstart v2.06 to 3.04 pic32mz_ef_sk_meb2
 
 This guide describes the basic steps necessary to migrate a Aria graphics library based application to
 use the Legato graphics libary.
@@ -71,7 +71,7 @@ SAM E70 Xplained Ultra Evaluation Kit is connected to the display using the disp
 
 ![](https://github.com/automaate/GFX_sandbox/blob/master/deep_dive_e70_connect.png)
 
-![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the SAM E70 Xplained Ultra Evaluation Kit.
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the SAM E70 Xplained Ultra Evaluation Kit.
 </p>
 </details>
 
@@ -107,20 +107,20 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 
 SAM E70 Xplained Ultra board configuration is simply a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below:
 
-![](images/same70_ssd1963_hd.png)
+![](https://github.com/automaate/GFX_sandbox/blob/master/images/same70_ssd1963_hd.png)
 
 **Configure the 4.3” WQVGA Display**
 * Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
 
-![Microchip Technology](images/quickstart_e70_display_back.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_display_back.png)
 
 * Release the ribbon cable from the interposer board.
 * Release the black clamp on the E70’s J2 connector and turn the display over.
 * Insert the ribbon cable into J2 and close the clamp.
 
-![Microchip Technology](images/quickstart_e70_ribbon_cable.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/quickstart_e70_ribbon_cable.png)
 
-![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board.
+![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board.
 
 3. **Run MPLABX**
 
@@ -131,7 +131,7 @@ Select **aria_qs_e70_xu_tm4301b.X** and click **Open**.
 
 4. **Launch MHC**
 
-![Microchip Technology](images/wiki_launch_mhc.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/wiki_launch_mhc.png)
 
 
 # Aria to Legato Migration Tutorial
@@ -140,93 +140,93 @@ Select **aria_qs_e70_xu_tm4301b.X** and click **Open**.
 
 Select the **Aria Graphics Library** component, click **X** to remove
 
-![Microchip Technology](images/aria_legato_remove_aria.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_remove_aria.png)
 
 
 Select **Yes** when prompted "Are you sure you want to decativate these components?".
 
-![Microchip Technology](images/aria_legato_confirm_aria_remove.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_confirm_aria_remove.png)
 
 
 Select the **GFX Core** component, click **X** to remove.
 
-![Microchip Technology](images/aria_legato_remove_gfx_core.png)
+![Microchip Technology]https://github.com/automaate/GFX_sandbox/blob/master/(images/aria_legato_remove_gfx_core.png)
 
 
 Select the **LCC Display Driver** component, click **X** to remove.
 
-![Microchip Technology](images/aria_legato_remove_lcc.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_remove_lcc.png)
 
 
 Add **Legato Graphics Library** component to the project graph view. Under **Available Components**
 expand **Graphics/Middleware** and select **Legato**.
 
-![Microchip Technology](images/aria_legato_add_legato.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_add_legato.png)
 
 
 Connect **Legato Graphics Library** component to **LE LCC Display Driver** component. Right click
 Display Driver on the **Legato Graphics Library** component. Under **Satisfiers**, select
 **LE LCC**.
 
-![Microchip Technology](images/aria_legato_connect_lcc.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_connect_lcc.png)
 
 
 Select **Yes** when prompted "Are you sure you want to activate these components?".
 
-![Microchip Technology](images/aria_legato_add_gfxcore.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_add_gfxcore.png)
 
 
 Connect **Legato Graphics Library** component to **PDA TM4301B** component. Right click
 **Graphics Display** on the **Legato Graphics Library** component. Under **Satisfiers**, select
 **PDA TM4301B**.
 
-![Microchip Technology](images/aria_legato_connect_wqvga.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_connect_wqvga.png)
 
 
 Connect **LE LCC** component to **SMC** component. Right click
 **SMC_SC** on the **LE LCC** component. Under **Satisfiers**, select
 **SMC**.
 
-![Microchip Technology](images/aria_legato_connect_wqvga.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_connect_wqvga.png)
 
 
 Configure backlight settings for the **LE LCC** component. Set Peripheral, Instance and Channel
 as illustrated below:
 
-![Microchip Technology](images/aria_legato_config_backlight.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_config_backlight.png)
 
 
 Connect **LE LCC** component to **TMR 1** component. Right click
 **TMR** on the **LE LCC** component. Under **Satisfiers**, select
 **TC1**.
 
-![Microchip Technology](images/aria_legato_connect_tmr1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_connect_tmr1.png)
 
 
 Configure channel0 settings for the **TMR** component. Enable **Channel 0**
 and set **Operating Mode** as illustrated below:
 
-![Microchip Technology](images/aria_legato_config_backlight.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_config_backlight.png)
 
 The completed project view is illustrated below:
 
-![Microchip Technology](images/aria_legato_final_project_view.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_final_project_view.png)
 
 ## Generate Source Code
 1. Before generating code, click the **Save** icon as shown below.
 
-![Microchip Technology](images/save_mhc_step1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/save_mhc_step1.png)
 
 2. Save the configuration in its default location when prompted.
 
 3. Click on the **Code Generate** button as shown below to start generating code.
 
-![Microchip Technology](images/generate_code_step1.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step1.png)
 
 4. Click on the **Generate** button in the **Generate Project** window, keeping the default settings as shown below.
 If prompted for saving the configuration, click **Save**.
 
-![Microchip Technology](images/generate_code_step2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/generate_code_step2.png)
 
 MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
 
@@ -234,11 +234,11 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 1. Clean and build your application by clicking on the **Clean and Build** button as shown below.
 
-![Microchip Technology](images/clean_and_build_icon.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/clean_and_build_icon.png)
 
 2. Program your application to the device, by clicking on the **Make and Program** button as shown below.
 
-![Microchip Technology](images/make_and_program.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/make_and_program.png)
 
 
 
