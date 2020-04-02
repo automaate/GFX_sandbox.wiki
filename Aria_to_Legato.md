@@ -1,10 +1,8 @@
-# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Migrate aria_quickstart v2.06 to 3.04 pic32mz_ef_sk_meb2
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Migrate aria_qs_e70_xu_tm4301b.X Application to Legato
 
-This guide describes the basic steps necessary to migrate a Aria graphics library based application to
-use the Legato graphics libary.
+This guide describes the basic steps necessary to migrate v3.6 aria_qs_e70_xu_tm4301b.X to Legato. This is a migration example of an Aria graphics library based application to use the Legato graphics library.
 
-This guide uses the SAM E70 Xplained Ultra Evaluation Kit connected to a WVGA display. You will
-build a simple application that displays an image and touch button. It starts with the creation
+This guide uses the [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) connected to [WQVGA Display Module](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). You will build a simple application that displays an image and touch button. It starts with the creation
 of a new MPLAB® project and finishes with a graphics application equivalent to legato_quickstart.
 
 The demonstration will render the following image on the display:
@@ -15,12 +13,12 @@ The demonstration will render the following image on the display:
 <p>
 
 # Objective
-This guide is intended for developers who want to migrate an Aria-based application to Legato.
+This guide is intended for developers who want to migrate an application from the Aria graphics library to the Legato
+graphics library.
 
-This guide will remove an existing Aria Graphics Libary Component and replace
+In this guide you will remove an existing Aria Graphics Library Component and replace
 it with the Legato Graphics Library component. It will also make appropriate connections
 to associated display driver dependencies.
-
 
 This application will be flashed on the [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113).
 
@@ -126,7 +124,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 Launch the MPLAB X IDE. From the File pull-down menu, select **Open Project**.
 This will display the **Open Project** dialog window. Navigate to
-to C:\<YourHarmonyRoot3\gfx\apps\aria_quickstart\firmware
+<C:\<YourHarmonyRoot3\gfx\apps\aria_quickstart\firmware>
 Select **aria_qs_e70_xu_tm4301b.X** and click **Open**.
 
 4. **Launch MHC**
@@ -150,7 +148,7 @@ Select **Yes** when prompted "Are you sure you want to decativate these componen
 
 Select the **GFX Core** component, click **X** to remove.
 
-![Microchip Technology]https://github.com/automaate/GFX_sandbox/blob/master/(images/aria_legato_remove_gfx_core.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/(images/aria_legato_remove_gfx_core.png)
 
 
 Select the **LCC Display Driver** component, click **X** to remove.
@@ -158,14 +156,14 @@ Select the **LCC Display Driver** component, click **X** to remove.
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_remove_lcc.png)
 
 
-Add **Legato Graphics Library** component to the project graph view. Under **Available Components**
+Add **Legato Graphics Library** component to the project graph view. Expand **Available Components**
 expand **Graphics/Middleware** and select **Legato**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_add_legato.png)
 
 
 Connect **Legato Graphics Library** component to **LE LCC Display Driver** component. Right click
-Display Driver on the **Legato Graphics Library** component. Under **Satisfiers**, select
+Display Driver on the **Legato Graphics Library** component. Expand **Satisfiers**, select
 **LE LCC**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_connect_lcc.png)
@@ -177,14 +175,14 @@ Select **Yes** when prompted "Are you sure you want to activate these components
 
 
 Connect **Legato Graphics Library** component to **PDA TM4301B** component. Right click
-**Graphics Display** on the **Legato Graphics Library** component. Under **Satisfiers**, select
+**Graphics Display** on the **Legato Graphics Library** component. Expand **Satisfiers**, select
 **PDA TM4301B**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_connect_wqvga.png)
 
 
 Connect **LE LCC** component to **SMC** component. Right click
-**SMC_SC** on the **LE LCC** component. Under **Satisfiers**, select
+**SMC_SC** on the **LE LCC** component. Expand **Satisfiers**, select
 **SMC**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_connect_wqvga.png)
@@ -197,7 +195,7 @@ as illustrated below:
 
 
 Connect **LE LCC** component to **TMR 1** component. Right click
-**TMR** on the **LE LCC** component. Under **Satisfiers**, select
+**TMR** on the **LE LCC** component. Expand **Satisfiers**, select
 **TC1**.
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/aria_legato_connect_tmr1.png)
