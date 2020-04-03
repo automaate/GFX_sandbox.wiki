@@ -5,15 +5,16 @@ Suite to help users develop graphics drivers using the MPLAB Harmony Graphics Su
 development process.
 
 The MPLAB Harmony Graphics Suite offers display driver and touch driver development
-support. The **LE External Controller** component is used to create a display driver for
-a specific class of display controllers. The **Generic Touch Controller** component is used
-to create a touch driver for specific class of touch controllers.
+support. 
 
-The MPLAB Harmony Graphics Suite generates display drivers for SS1962 and ili9488 and touch
-drivers.
+Supported Display Drivers
+* LE GLCD
+* LE ILI9488
+* LE LCC
+* LE SSD1936
+* LE External Controller
 
-
-# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/driver_development_support.png)
+The LE GLCD, and LCC are integrated, pre-coded and only require configuration.  The LE External Controller is a generic component capable of creating a SSD1963 or ILI9488 display driver or a driver from a similar class of display controller. The user of the LE External Controller component has configuration options to create the necessary initialization, blitting, and backlight routines.
 
 
 A basic understanding of these components are helpful when creating drivers for
@@ -22,7 +23,8 @@ other display and touch drivers.
 
 # Driver Development Information
 
-* [Application-Components](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Components)
+* [Display Driver Information](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Display-Driver-Support)
+* [Touch Driver Information](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Touch-Driver-Support)
 
 ### Next Steps
 
