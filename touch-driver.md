@@ -13,15 +13,9 @@ is pre-coded and can be configured for various display sizes. No code is require
 It uses a i2C interface for communication in conjunction with a GPIO input for CHG
 line interrupt-style touch notification.
 
+## Generic touch screen controllers
 
-# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png)
-It supports
-an I2C connection to the touch controller and Interrupt call
-# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png)
-
-# Generic touch screen controllers (SSD1963, ili9488)
-
-The Suite also contains support for specfic classes of third-party external touch controllers.
+The Suite also contains support for specific classes of third-party external touch controllers.
 The code for these controllers are generated from configuration input through MHC's Generic Touch Driver
 component. The user supplies
 
