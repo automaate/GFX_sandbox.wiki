@@ -2,7 +2,7 @@
 
 MPLAB Harmony Graphics Suite contains the following touch screen driver support:
 * Micrchip maXTouch® touch screen controllers
-* Generic touch screen controllers (SSD1963, ili9488)
+* Generic touch screen controllers
 * Peripheral touch controller
 * Resistive touch
 
@@ -12,6 +12,8 @@ is pre-coded and can be configured for various display sizes. No code is require
 
 It uses a i2C interface for communication in conjunction with a GPIO input for CHG
 line interrupt-style touch notification.
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/touch_driver_maxtouch_component.png)
 
 ## Generic touch screen controllers
 
