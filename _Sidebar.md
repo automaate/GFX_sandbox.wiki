@@ -6,5 +6,5 @@
    *   [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
 * Driver Guides
    *   [Essentials](https://github.com/automaate/GFX_sandbox/wiki/Driver-Essentials)
-   *   [Process](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Driver-Development-Process)
+   *   [Process](https://github.com/automaate/GFX_sandbox/wiki/Driver-Development-Process)
    *   [QuickStart](https://github.com/automaate/GFX_sandbox/wiki/Driver-Quickstart)
