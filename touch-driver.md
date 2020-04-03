@@ -7,11 +7,20 @@ MPLAB Harmony Graphics Suite contains the following touch screen driver support:
 * Resistive touch
 
 ## Microchip maXTouch controller driver
-The Suite contains integrated support for Microchip’s maXTouch® Touchscreen Controllers. The driver
-is pre-coded and can be configured for various display sizes. No code is required.
+The Suite contains integrated support for Microchip’s maXTouch® Touchscreen Controllers.
 
-It uses a i2C interface for communication in conjunction with a GPIO input for CHG
-line interrupt-style touch notification.
+Touch-enabled graphics on maXTouch® powered Touch Display Modules
+maXTouch Curiosity Pro include:
+* PDA TM4301B 4.3” WQVGA Touch Module
+* PDA TM5000 5” WVGA Touch Module
+* PDA TM7000 7” WVGA Touch Module
+
+The driver is pre-coded and can be configured for various display sizes. No coding is required.
+
+* Asynchronous or Synchronous operation
+* Polling or interrupt event notification
+* Set extent of display
+* i2C interface for command communication
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/touch_driver_maxtouch_component.png)
 
@@ -19,20 +28,14 @@ line interrupt-style touch notification.
 
 The Suite also contains support for specific classes of third-party external touch controllers.
 The code for these controllers are generated from configuration input through MHC's Generic Touch Driver
-component. The user supplies
-
-**Generic Touch Controller Driver Generator** can be used to generate driver
+component. 
 for certain third-party touch controllers:
 * Uses I2C interface for setup and reading touch data
 * Uses [Command] + [Data] writes for initial setup
 * Sends an interrupt signal for valid touch
 * Touch Event and Position data can be obtained in a single atomic I2C read transaction
 
-
-![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png)
-
-
-## Using the Generic Touch Controller Driver Generator
+### Using the Generic Touch Controller Driver Generator
 
 1. Add the driver component to the project like a regular Touch Controller driver
 Input > Generic Touch Controller
@@ -45,19 +48,19 @@ Add Input System Service Component
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/touch_driver_gtc_i2c.png)
 
 
-## Configuring the Generic Touch Controller Driver Generator
+### Configuring the Generic Touch Controller Driver Generator
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/touch_driver_gtc_config.png)
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/touch_driver_gtc_config2.png)
 
 
-## Generated Generic Touch Controller Driver
+### Generated Generic Touch Controller Driver
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/touch_driver_gtc_options.png)
 
 
-## Generating a Stub Touch Controller Driver
+### Generating a Stub Touch Controller Driver
 
 If the target touch controller has an unsupported touch data format, set Generate Touch Data Function to ‘Stub’
 
@@ -71,22 +74,7 @@ This will generate an empty drv_touch_process_data() definition that must be com
 
 The function must extract the touch event and position from the touch data and call the appropriate SYS_INP_Inject* function.
 
-
-
-
-
-![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) Resistive Touch is supported in Harmony 2 is currently under
-development for Harmony 3
-
-Touch-enabled graphics on maXTouch® powered Touch Display Modules
-maXTouch Curiosity Pro include:
-* PDA TM4301B 4.3” WQVGA Touch Module
-* PDA TM5000 5” WVGA Touch Module
-* PDA TM7000 7” WVGA Touch Module
-
-
-
-
+![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png)  Resistive Touch is supported in Harmony 2 is currently under development for Harmony 3.  Peripheral touch is also under development in Harmony 3.
 
 ***
 
