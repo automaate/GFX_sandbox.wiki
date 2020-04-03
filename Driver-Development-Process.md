@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Driver Development Process
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Driver Development Process
 
 A collection of driver development tutorials are provided with MPLAB Harmony Graphics
 Suite to help users develop graphics drivers using the MPLAB Harmony Graphics Suite
@@ -10,10 +10,10 @@ a specific class of display controllers. The **Generic Touch Controller** compon
 to create a touch driver for specific class of touch controllers.
 
 The MPLAB Harmony Graphics Suite generates display drivers for SS1962 and ili9488 and touch
-drivers for ...
+drivers.
 
 
-# ![Microchip Technology](images/driver_development_support.png)
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/driver_development_support.png)
 
 
 A basic understanding of these components are helpful when creating drivers for
