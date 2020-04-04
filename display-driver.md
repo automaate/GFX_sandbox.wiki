@@ -1,22 +1,19 @@
-# ![Microchip Technology](images/mhgs.png) Display Driver Support
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Display Driver Support
 
-MPLAB Harmony Graphics Suite contains the following display driver support:
-* Microchip MZ DA [GLCD](https://www.microchip.com/design-centers/32-bit/pic-32-bit-mcus/pic32mz-da-family)
-* Microchip MCU direct-drive LCC
-* External Controllers (eg. SSD1963, ili9488)
+MPLAB Harmony Graphics Suite contains the following display driver support for the following
+display controllers:
+* [Microchip Graphics LCD (GLCD) Controller](http://ww1.microchip.com/downloads/en/DeviceDoc/54_GLCD_60001379A.pdf)
+* [Low-Cost Controllerless (LCC)](http://ww1.microchip.com/downloads/en/AppNotes/00001387C.pdf)
+* External Third-Party Controllers
 
-## Microchip MZ DA GLCD driver
-The Suite contains integrated support for Microchip’s MZ DA GLCD Controller. Through the GLCD Controller 
-component, a driver is configured and generated for various display sizes. No coding is required.
+## Microchip Graphics LCD (GLCD) Controller
+The Suite contains integrated support for GLCD. Using the GLCD MHC component and its configurations options a GLCD driver is made available for various display sizes. No coding is required.
 
+## Low-Cost Controllerless (LCC)
+The Suite contains integrated support for LCC. Using the LCC MHC component and its configurations options a LCC driver is made available for various display sizes. No coding is required.
 
-## Microchip MCU direct-drive LCC
-
-## External Controllers
-
-The Suite also contains support for specific classes of third-party external display controllers.
-The code for these controllers are generated from configuration input through MHC's External Controller
-component. 
+## External Third-party Controllers
+The Suite contains integrated support for a class of external controllers. Using the External Controller MHC component and its configurations options a SSD1963 or IlI9488 driver is made available for various display sizes. No coding is required. The user must be able to reference appropriate command set of the third-party controller's datasheet.
 
 ### Supporting Third-Party Display Modules
 
@@ -38,11 +35,9 @@ Generate a custom driver for a class of Display Controller Chips. Examples are I
 
 For other Display Controllers, it can generate a skeleton driver that ties to the graphics library.
 
-
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_generator.png)
 
-
-## Using the External Controller Driver Generator
+### Using the External Controller Driver Generator
 
 Add the driver component to the project like a regular external controller driver
 * Graphics > Driver > External Controller (Aria)
@@ -50,23 +45,21 @@ Add the driver component to the project like a regular external controller drive
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_component.png)
 
-Like a regular external controller driver
 * Connect External Controller Driver component to library 
 * Connect the appropriate Display Interface component (SPI or Parallel)
 
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_interface.png)
 
-
-# Configuring the External Controller Driver Generator
+### Configuring the External Controller Driver Generator
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_display_config.png)
 
-# Generated Custom Driver
+### Generated Custom Driver
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_config.png)
 
-# Generating a Stub Display Controller Driver
+### Generating a Stub Display Controller Driver
 
 If the target external display controller has an unsupported pixel transfer protocol, set Generate Mode to ‘Stub’
 
@@ -77,7 +70,7 @@ This will generate stub pixel transfer functions definitions that must be comple
 
 ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_pixel2.png)
 
-![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png)  #error is added for enforcement. Remove or disable #error when definition is completed.
+> **_NOTE:_**  #error is added for enforcement. Remove or disable #error when definition is completed.
 
 
 ***
@@ -87,3 +80,5 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials:
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
 * [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
+
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).
