@@ -1,83 +1,83 @@
 # ![Microchip Technology](images/mhgs.png) Display Driver Support
 
 MPLAB Harmony Graphics Suite contains the following display driver support:
-* Microchip MZ DA GLCD 
+* Microchip MZ DA [GLCD](https://www.microchip.com/design-centers/32-bit/pic-32-bit-mcus/pic32mz-da-family)
 * Microchip MCU direct-drive LCC
 * External Controllers (eg. SSD1963, ili9488)
 
 ## Microchip MZ DA GLCD driver
-The Suite contains integrated support for Microchip’s MZ DA GLCD Controller. The driver
-is pre-coded and can be configured for various display sizes. No code is required.
-
-# Generic touch screen controllers (SSD1963, ili9488)
-
-The Suite also contains support for specfic classes of third-party external touch controllers.
-The code for these controllers are generated from configuration input through MHC's Generic Touch Driver
-component. The user supplies
-
-**Generic Touch Controller Driver Generator** can be used to generate driver
-for certain third-party touch controllers:
-* Uses I2C interface for setup and reading touch data
-* Uses [Command] + [Data] writes for initial setup
-* Sends an interrupt signal for valid touch
-* Touch Event and Position data can be obtained in a single atomic I2C read transaction
+The Suite contains integrated support for Microchip’s MZ DA GLCD Controller. Through the GLCD Controller 
+component, a driver is configured and generated for various display sizes. No coding is required.
 
 
-![Microchip Technology](images/mhgs.png)
+## Microchip MCU direct-drive LCC
+
+## External Controllers
+
+The Suite also contains support for specific classes of third-party external display controllers.
+The code for these controllers are generated from configuration input through MHC's External Controller
+component. 
+
+### Supporting Third-Party Display Modules
+
+Third-Party Display Modules
+* Different resolutions 
+* Different Interfaces
+* Different Display Controller vendors
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_display_module.png)
 
 
-## Using the Generic Touch Controller Driver Generator
+### The External Controller Driver Generator
 
-1. Add the driver component to the project like a regular Touch Controller driver
-Input > Generic Touch Controller
+Generate a custom driver for a class of Display Controller Chips. Examples are ILI9488, SSD1963, ST7796S and SSD1351
+* That uses a SPI 4-line or Parallel (16- or 8-bit) 8080 interface
+* That uses [command] + [data] writes for setup and frame data
+* That writes frame data using Column/Row addressing
+* Supports 16-bit RGB565 color mode
 
-![Microchip Technology](images/touch_driver_gtc.png)
-
-2. Add and connect the I2C Driver and the appropriate Peripheral Library for I2C
-Add Input System Service Component
-
-![Microchip Technology](images/touch_driver_gtc_i2c.png)
+For other Display Controllers, it can generate a skeleton driver that ties to the graphics library.
 
 
-## Configuring the Generic Touch Controller Driver Generator
-
-![Microchip Technology](images/touch_driver_gtc_config.png)
-
-![Microchip Technology](images/touch_driver_gtc_config2.png)
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_generator.png)
 
 
-## Generated Generic Touch Controller Driver
+## Using the External Controller Driver Generator
 
-![Microchip Technology](images/touch_driver_gtc_options.png)
+Add the driver component to the project like a regular external controller driver
+* Graphics > Driver > External Controller (Aria)
+* Graphics > Driver > LE External Controller (Legato)
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_component.png)
 
-## Generating a Stub Touch Controller Driver
-
-If the target touch controller has an unsupported touch data format, set Generate Touch Data Function to ‘Stub’
-
-![Microchip Technology](images/touch_driver_gtc_event_settings.png)
-
-This will generate an empty drv_touch_process_data() definition that must be completed manually.
-
-![Microchip Technology](images/touch_driver_gtc_process.png)
-
-The function must extract the touch event and position from the touch data and call the appropriate SYS_INP_Inject* function.
+Like a regular external controller driver
+* Connect External Controller Driver component to library 
+* Connect the appropriate Display Interface component (SPI or Parallel)
 
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_interface.png)
 
 
+# Configuring the External Controller Driver Generator
 
-![Note](images/Important%20Star.png) Resistive Touch is supported in Harmony 2 is currently under
-development for Harmony 3
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_display_config.png)
 
-Touch-enabled graphics on maXTouch® powered Touch Display Modules
-maXTouch Curiosity Pro include:
-* PDA TM4301B 4.3” WQVGA Touch Module
-* PDA TM5000 5” WVGA Touch Module
-* PDA TM7000 7” WVGA Touch Module
+# Generated Custom Driver
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_config.png)
+
+# Generating a Stub Display Controller Driver
+
+If the target external display controller has an unsupported pixel transfer protocol, set Generate Mode to ‘Stub’
+
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_pixel1.png)
+
+This will generate stub pixel transfer functions definitions that must be completed manually.
 
 
+![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/display_driver_pixel2.png)
 
+![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png)  #error is added for enforcement. Remove or disable #error when definition is completed.
 
 
 ***
@@ -87,7 +87,3 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials:
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
 * [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
-
-***
-
-**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).
