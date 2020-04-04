@@ -5,6 +5,8 @@ display controllers:
 * [Microchip Graphics LCD (GLCD) Controller](http://ww1.microchip.com/downloads/en/DeviceDoc/54_GLCD_60001379A.pdf)
 * [Low-Cost Controllerless (LCC)](http://ww1.microchip.com/downloads/en/AppNotes/00001387C.pdf)
 * External Third-Party Controllers
+  * [ILI9488](http://www.ilitek.com/index.aspx?lang=US)
+  * [SSD1963](http://www.solomon-systech.com/)
 
 ## Microchip Graphics LCD (GLCD) Controller
 The Suite contains integrated support for GLCD. Using the GLCD MHC component and its configurations options a GLCD driver is made available for various display sizes. No coding is required.
