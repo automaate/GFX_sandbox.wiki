@@ -29,7 +29,7 @@ other display and touch drivers.
 # Driver Development Information
 
 * [Display Driver Information](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Display-Driver-Support)
-* [Touch Driver Information](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Touch-Driver-Support)
+* [Touch Driver Information](https://github.com/automaate/GFX_sandbox/wiki/touch-driver)
 
 ### Next Steps
 
