@@ -33,6 +33,19 @@ other display and touch drivers.
 * [Display Driver Information](https://github.com/automaate/GFX_sandbox/wiki/display-driver)
 * [Touch Driver Information](https://github.com/automaate/GFX_sandbox/wiki/touch-driver)
 
+
+***
+
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
+
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
+
+***
+
+**Is this page helpful**? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
+
 ### Next Steps
 
 * Learn about our graphics [quickstart guides](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-QuickStart)
