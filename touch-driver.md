@@ -74,7 +74,7 @@ This will generate an empty drv_touch_process_data() definition that must be com
 
 The function must extract the touch event and position from the touch data and call the appropriate SYS_INP_Inject* function.
 
-![Note](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png)  Resistive Touch is supported in Harmony 2 is currently under development for Harmony 3.  Peripheral touch is also under development in Harmony 3.
+> **_NOTE:_**   Resistive Touch is supported in Harmony 2 is currently under development for Harmony 3.  Peripheral touch is also under development in Harmony 3.
 
 ***
 
