@@ -1,6 +1,6 @@
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Display Driver Support
 
-MPLAB Harmony Graphics Suite contains the following display driver support for the following
+MPLAB Harmony Graphics Suite contains display driver support for the following
 display controllers:
 * [Microchip Graphics LCD (GLCD) Controller](http://ww1.microchip.com/downloads/en/DeviceDoc/54_GLCD_60001379A.pdf)
 * [Low-Cost Controllerless (LCC)](http://ww1.microchip.com/downloads/en/AppNotes/00001387C.pdf)
