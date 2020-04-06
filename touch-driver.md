@@ -12,7 +12,7 @@ The Suite contains integrated support for Microchip’s maXTouch® Touchscreen C
 Touch-enabled graphics on maXTouch® powered Touch Display Modules
 maXTouch Curiosity Pro include:
 * [4.3" WQVGA Display Module with maXTouch® Technology](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005-4)
-* [5.0" WVGA PCAP Display Board] (https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)
+* [5.0" WVGA PCAP Display Board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)
 * [7” WVGA Touch Module](http://www.pdaatl.com/doc/tm7000b.pdf)
 
 The driver is pre-coded and can be configured for various display sizes. No coding is required.
