@@ -17,6 +17,8 @@ The Suite contains integrated support for LCC. Using the LCC MHC component and i
 ## External Third-party Controllers
 The Suite contains integrated support for a class of external controllers. Using the External Controller MHC component and its configurations options a SSD1963 or IlI9488 driver is made available for various display sizes. No coding is required. The user must be able to reference appropriate command set of the third-party controller's datasheet.
 
+* Quickstart [Display Driver for SSD1963 Controller](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Third-Party-Display-Module)
+
 ### Supporting Third-Party Display Modules
 
 Third-Party Display Modules
