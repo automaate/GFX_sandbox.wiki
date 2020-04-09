@@ -1,45 +1,51 @@
-[MPLAB® Harmony Graphics Suite](00410.html) \> [Examples and
-Demonstrations](00545.html)
+Legato Applications        
 
-  ------------------------------- ------------------------------------------------ ---------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  MPLAB® Harmony Graphics Suite   [Contents](contents.html) | [Home](00410.html)   [Previous](03042.html) | [Up](00410.html) | [Next](03084.html)   [Documentation Feedback](mailto:docerrors@microchip.com&subject=MPLAB%20Harmony%20Documentation%20Feedback%20(Topic%20ID:%20Graphics%20Demonstrations%20Topic%20Title:%20Examples%20and%20Demonstrations)&body=Thank%20you%20for%20your%20feedback!%20Please%20include%20a%20description%20of%20your%20feedback,%20and%20indicate%20whether%20you%20are%20reporting%20an%20an%20error%20in%20the%20documentation%20or%20an%20enhancement.)\
-                                                                                                                                                     [Microchip Support](http://support.microchip.com)
-  ------------------------------- ------------------------------------------------ ---------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[MPLABÂ® Harmony Graphics Suite](00410.html) > [Examples and Demonstrations](00545.html) > [Legato Applications](00544.html)
 
-Examples and Demonstrations
+MPLABÂ® Harmony Graphics Suite
 
-This section provides example quickstart and utility applications
-available in the MPLAB Harmony Graphics Suite. These graphics
-applications are found under apps folder the MPLAB Harmony
-[![](indicator_external_link.gif)gfx](#) repository. They are meant to
-be either a quickstart solution or utility application. 
+[Contents](contents.html) | [Home](00410.html)
 
- 
+[Previous](00010.html) | [Up](00545.html) | [Next](00003.html)
 
-Visit MPLAB Harmony [![](indicator_external_link.gif)gfx\_apps](#) for
-applications which are demonstrations of features, best practices, or
-signature UI illustration. 
+[Documentation Feedback](mailto:docerrors@microchip.com&subject=MPLAB Harmony Documentation Feedback (Topic ID: Graphics Demonstration Legato Topic Title: Legato Applications)&body=Thank you for your feedback! Please include a description of your feedback, and indicate whether you are reporting an an error in the documentation or an enhancement.)  
+[Microchip Support](http://support.microchip.com)
 
- 
-
-All MPLAB Harmony Graphics Suite applications provide functionality that
-customers can use immediately in their solution.
+Legato Applications
 
 Topics
 
-  ------------------------------------ ----------------------------------------------------------------------------------------------------------------
-  Name                                 Description 
-  [Naming Conventions](03084.html)     This topic describes naming convention of projects, configurations, applications and the other file elements. 
-  [Aria Applications](00543.html)      Examples and demonstrations using Aria graphics library. 
-  [Legato Applications](00544.html)    Examples and demonstrations using Legato graphics library. 
-  [Blank Applications](00046.html)     Examples and demonstrations using no (blank) graphics library. 
-  ------------------------------------ ----------------------------------------------------------------------------------------------------------------
+Name 
 
-[MPLAB® Harmony Graphics Suite](00410.html) \> [Examples and
-Demonstrations](00545.html)
+Description 
 
-  ------------------------------- ------------------------------------------------ ---------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  MPLAB® Harmony Graphics Suite   [Contents](contents.html) | [Home](00410.html)   [Previous](03042.html) | [Up](00410.html) | [Next](03084.html)   [Documentation Feedback](mailto:docerrors@microchip.com&subject=MPLAB%20Harmony%20Documentation%20Feedback%20(Topic%20ID:%20Graphics%20Demonstrations%20Topic%20Title:%20Examples%20and%20Demonstrations)&body=Thank%20you%20for%20your%20feedback!%20Please%20include%20a%20description%20of%20your%20feedback,%20and%20indicate%20whether%20you%20are%20reporting%20an%20an%20error%20in%20the%20documentation%20or%20an%20enhancement.)\
-                                                                                                                                                     [Microchip Support](http://support.microchip.com)
-  ------------------------------- ------------------------------------------------ ---------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[legato\_quickstart](00003.html) 
 
+This demonstration provides a touch-enabled starting point for the legato graphics library.
+
+![](aria_quickstart_screen.png)
+
+[legato\_quickstart\_ext\_res](02680.html) 
+
+  
+This demonstration provides a touch-enabled starting point for reading images, string, and multiple fonts from both internal and external non-volatile memory (NVM).  
+ 
+
+![](aria_quickstart_x_r_e70_xu_tm4301b_run1.png) 
+
+[legato\_flash](02658.html) 
+
+The legato\_flash demonstration application serves as an external memory programmer to flash the off-chip non-volatile memory .
+
+![](legato_fl_e54_cult_cpro_parallel.X_ui1.png)
+
+[MPLABÂ® Harmony Graphics Suite](00410.html) > [Examples and Demonstrations](00545.html) > [Legato Applications](00544.html)
+
+MPLABÂ® Harmony Graphics Suite
+
+[Contents](contents.html) | [Home](00410.html)
+
+[Previous](00010.html) | [Up](00545.html) | [Next](00003.html)
+
+[Documentation Feedback](mailto:docerrors@microchip.com&subject=MPLAB Harmony Documentation Feedback (Topic ID: Graphics Demonstration Legato Topic Title: Legato Applications)&body=Thank you for your feedback! Please include a description of your feedback, and indicate whether you are reporting an an error in the documentation or an enhancement.)  
+[Microchip Support](http://support.microchip.com)
