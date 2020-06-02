@@ -10,9 +10,9 @@ Replace the attached .jar files in following locations, relaunch MHC and regener
 
 
 1. Download [plugins.jar](https://www.microchip.com/forums/download.axd?file=0;1141825).
-2. replace gfx\middleware\aria\library\plugins\libaria.jar.
-3. replace gfx\middleware\aria\library\plugins\lib\gac.jar.
-4. replace gfx\middleware\aria\hal\plugins\displaymanager.jar.
+2. Replace gfx\middleware\aria\library\plugins\libaria.jar.
+3. Replace gfx\middleware\aria\library\plugins\lib\gac.jar.
+4. Replace gfx\middleware\aria\hal\plugins\displaymanager.jar.
 5. Exit and relaunch MHC.
 6. Regenerate code.
 
