@@ -2,7 +2,7 @@
 
 When communicating about changes and errata after a feature release we use this GFX Issues and Errata post-release communication page, where the software team communicates post-release issue discoveries to users as an extension of the current release notes.
 
-As a result, a collection of MPLAB® Harmony Graphics Suite issues and errata are provided for additional for the current release.
+Found here, are a collection of MPLAB® Harmony Graphics Suite issues and errata are provided for additional for the current release.
 
 In addition to this page, specific troubleshooting FAQs are available at [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting).
 
