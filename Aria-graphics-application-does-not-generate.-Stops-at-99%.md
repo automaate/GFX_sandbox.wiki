@@ -9,12 +9,12 @@ Option 1:  Use MHC v3.4.0 and replace graphics jar files.
 Replace the attached .jar files in following locations, relaunch MHC and regenerate?
 
 
-1. Download [plugins.jar](https://www.microchip.com/forums/download.axd?file=0;1141825)
-2. replace gfx\middleware\aria\library\plugins\libaria.jar
-3. replace gfx\middleware\aria\library\plugins\lib\gac.jar
-4. replace gfx\middleware\aria\hal\plugins\displaymanager.jar
-5. Exit and relaunch MHC
-6. Regenerate code
+1. Download [plugins.jar](https://www.microchip.com/forums/download.axd?file=0;1141825).
+2. replace gfx\middleware\aria\library\plugins\libaria.jar.
+3. replace gfx\middleware\aria\library\plugins\lib\gac.jar.
+4. replace gfx\middleware\aria\hal\plugins\displaymanager.jar.
+5. Exit and relaunch MHC.
+6. Regenerate code.
 
 Option 2. Use MHC v3.3.5 by reverting back to previous MHC release.
 
