@@ -1,5 +1,9 @@
+## Issue
+
 There is a known issue when using MHC v3.4.0 to generate code for Aria applications.
 Users may experience that the percentage indicator on the progress bar reaches 99% but not continue.
+
+## Resolution
 
 This post is provided to offer two options to resolve this issue.
 
