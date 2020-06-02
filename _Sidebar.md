@@ -8,3 +8,5 @@
    *   [Essentials](https://github.com/automaate/GFX_sandbox/wiki/Driver-Essentials)
    *   [Process](https://github.com/automaate/GFX_sandbox/wiki/Driver-Development-Process)
    *   [QuickStart](https://github.com/automaate/GFX_sandbox/wiki/Driver-Quickstart)
+* Post Release Guides
+   *   [Errata](GFX-Issues-and-Errata)
