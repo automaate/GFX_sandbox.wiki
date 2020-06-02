@@ -24,7 +24,7 @@ Replace the attached .jar files in following locations, relaunch MHC and regener
 **Option 2**. Use MHC v3.3.5 by reverting back to previous MHC release.
 
 Use the Harmony content manager to downgrade the MHC release v3.4.0 to previous release v.3.3.5. See:
-https://github.com/Microc...ny/contentmanager/wiki for content manager tutorial.
+[Content manager](https://github.com/Microchip-MPLAB-Harmony/contentmanager/wiki) for content manager tutorial.
 
 1. Navigate to MHC and select v3.3.5 from selection dropdown.
 2. Install MHC.
