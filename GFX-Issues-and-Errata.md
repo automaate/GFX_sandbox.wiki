@@ -1,4 +1,4 @@
-# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Application Troubleshooting
+# ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) GFX Issues and Errata
 
 When communicating about changes and errata after a feature release we use this GFX Issues and Errata post-release communication page, where the software team communicates post-release issue discoveries to users as an extension of the current release notes.
 
