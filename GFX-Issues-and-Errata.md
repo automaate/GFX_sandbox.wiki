@@ -1,9 +1,8 @@
 # ![Microchip Technology](https://github.com/automaate/GFX_sandbox/blob/master/images/mhgs.png) Post GFX v3.6.0 Issues and Errata
 
-When communicating about changes and errata after a feature release we use this GFX Issues and Errata post-release communication page, where the software team communicates post-release issue discoveries to users as an extension of the current release notes.
+When communicating about issues and errata after a feature release we use this GFX Issues and Errata post-release communication page, where the software team communicates post-release issue discoveries to users as an extension of the current release notes.
 
 Found here, are a collection of MPLAB® Harmony Graphics Suite issues and errata are provided for additional support on the current release.
-
 
 
 ## GFX v3.6.0 Post Release Errata
