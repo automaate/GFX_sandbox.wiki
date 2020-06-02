@@ -4,9 +4,14 @@ When communicating about changes and errata after a feature release we use this 
 
 Found here, are a collection of MPLAB® Harmony Graphics Suite issues and errata are provided for additional support on the current release.
 
-In addition to this page, specific troubleshooting FAQs are available at [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting).
 
+
+## GFX v3.6.0 Post Release Errata
 * [Aria graphics application does not generate. Stops at 99%](Aria-graphics-application-does-not-generate.-Stops-at-99%25)
+
+***
+
+In addition to this page, specific troubleshooting FAQs are available at [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting).
 
 ***
 
